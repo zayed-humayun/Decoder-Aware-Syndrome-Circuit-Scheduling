@@ -1,0 +1,9 @@
+{
+ "condition": "bb72_common_repaired_p0.003_w1",
+ "table": "one",
+ "passes": 100,
+ "rounds": 3,
+ "control_retries": 255,
+ "unsolved": 342,
+ "seconds": 78
+}

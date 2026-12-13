@@ -1,0 +1,40 @@
+{
+ "code": "bb72",
+ "layout": "common",
+ "order": "repaired",
+ "p": 0.003,
+ "idle": 0.1,
+ "shots_per_basis": 50000,
+ "seed": 0,
+ "chunk": 500,
+ "first_passes": 100,
+ "trial_passes": 60,
+ "candidates": 50,
+ "puzzle": {
+  "sx": [
+   3,
+   0,
+   null,
+   1,
+   5,
+   2,
+   4
+  ],
+  "sz": [
+   1,
+   5,
+   2,
+   4,
+   null,
+   3,
+   0
+  ],
+  "rounds": 6,
+  "detectors": 252,
+  "faults": 2232,
+  "connections": 7344,
+  "edge_classes": 204,
+  "heaviest_row": 33
+ },
+ "wall_seconds": 123
+}

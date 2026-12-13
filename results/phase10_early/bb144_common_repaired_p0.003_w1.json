@@ -1,0 +1,12 @@
+{
+ "condition": "bb144_common_repaired_p0.003_w1",
+ "chip": "spacemit_a100",
+ "limits": [
+  30,
+  60
+ ],
+ "batches": 3,
+ "rounds": 3,
+ "stuck": 3447,
+ "seconds": 131
+}

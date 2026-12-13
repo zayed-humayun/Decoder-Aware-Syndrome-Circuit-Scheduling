@@ -1,0 +1,9 @@
+{
+ "condition": "bb144_common_repaired_p0.003_w0",
+ "table": "mixed",
+ "passes": 100,
+ "rounds": 3,
+ "control_retries": 505,
+ "unsolved": 12,
+ "seconds": 26
+}

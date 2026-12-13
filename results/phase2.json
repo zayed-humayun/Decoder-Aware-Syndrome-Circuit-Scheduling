@@ -1,0 +1,1187 @@
+[
+ {
+  "code": "bb72",
+  "circuit": "published",
+  "rounds": 6,
+  "steps_per_round": 8,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 2232.0,
+   "connections": 7776.0,
+   "connections_to_store": 216.0,
+   "pattern_kept": 1.0,
+   "largest_row": 35,
+   "bp_solved_within_100": 0.9522388059701492,
+   "bp_solved_within_30": 0.8694492753623189,
+   "mean_iterations_cap_100": 15.221290504001729
+  },
+  "accuracy": {
+   "failure_per_round": 0.005938147721090581,
+   "failure_per_round_low": 0.005305503913028753,
+   "failure_per_round_high": 0.006645224637145342,
+   "failure_per_experiment": 0.035104131516331294,
+   "shots": 34000,
+   "failures": 602,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 7776,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      25
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      16
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 62,
+     "base_edges": 216,
+     "edges_to_store": 216,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 17250,
+     "failures": 302,
+     "failure_rate": 0.017507246376811593,
+     "failure_rate_low": 0.01565474618028063,
+     "failure_rate_high": 0.01957460239563304,
+     "bp_converged": 16921,
+     "bp_converged_wrong": 154,
+     "bp_solved": 0.9809275362318841,
+     "bp_solved_within_100": 0.952,
+     "bp_solved_within_30": 0.8708985507246377,
+     "mean_iterations_cap_100": 15.115536231884057,
+     "mean_iterations": 37.66985507246377,
+     "decode_ms_per_shot": 1.9148527718261639,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 7776,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      16
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      25
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 62,
+     "base_edges": 216,
+     "edges_to_store": 216,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 16750,
+     "failures": 300,
+     "failure_rate": 0.01791044776119403,
+     "failure_rate_low": 0.01600965375343779,
+     "failure_rate_high": 0.02003232482179239,
+     "bp_converged": 16415,
+     "bp_converged_wrong": 157,
+     "bp_solved": 0.98,
+     "bp_solved_within_100": 0.9524776119402985,
+     "bp_solved_within_30": 0.868,
+     "mean_iterations_cap_100": 15.327044776119402,
+     "mean_iterations": 39.12931343283582,
+     "decode_ms_per_shot": 2.2406056127762364,
+     "max_iter": 1000
+    }
+   }
+  }
+ },
+ {
+  "code": "bb72",
+  "circuit": "same length, other order A",
+  "rounds": 6,
+  "steps_per_round": 8,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 2232.0,
+   "connections": 7776.0,
+   "connections_to_store": 216.0,
+   "pattern_kept": 1.0,
+   "largest_row": 35,
+   "bp_solved_within_100": 0.952158357771261,
+   "bp_solved_within_30": 0.870325513196481,
+   "mean_iterations_cap_100": 15.236245356793745
+  },
+  "accuracy": {
+   "failure_per_round": 0.00630594439045018,
+   "failure_per_round_low": 0.005633677763203115,
+   "failure_per_round_high": 0.007057296329921026,
+   "failure_per_experiment": 0.037244183773216144,
+   "shots": 32000,
+   "failures": 601,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 7776,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      25
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      16
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 62,
+     "base_edges": 216,
+     "edges_to_store": 216,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 16500,
+     "failures": 301,
+     "failure_rate": 0.018242424242424244,
+     "failure_rate_low": 0.01630971519781676,
+     "failure_rate_high": 0.020399410755015945,
+     "bp_converged": 16160,
+     "bp_converged_wrong": 156,
+     "bp_solved": 0.9793939393939394,
+     "bp_solved_within_100": 0.9510909090909091,
+     "bp_solved_within_30": 0.868909090909091,
+     "mean_iterations_cap_100": 15.24339393939394,
+     "mean_iterations": 39.115272727272725,
+     "decode_ms_per_shot": 2.251252893091298,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 7776,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      16
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      25
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 62,
+     "base_edges": 216,
+     "edges_to_store": 216,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 15500,
+     "failures": 300,
+     "failure_rate": 0.01935483870967742,
+     "failure_rate_low": 0.017302028658197667,
+     "failure_rate_high": 0.021645840881439532,
+     "bp_converged": 15179,
+     "bp_converged_wrong": 152,
+     "bp_solved": 0.9792903225806452,
+     "bp_solved_within_100": 0.9532258064516129,
+     "bp_solved_within_30": 0.871741935483871,
+     "mean_iterations_cap_100": 15.229096774193549,
+     "mean_iterations": 38.31909677419355,
+     "decode_ms_per_shot": 2.2483432427738257,
+     "max_iter": 1000
+    }
+   }
+  }
+ },
+ {
+  "code": "bb72",
+  "circuit": "same length, other order B",
+  "rounds": 6,
+  "steps_per_round": 8,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 2232.0,
+   "connections": 7776.0,
+   "connections_to_store": 216.0,
+   "pattern_kept": 1.0,
+   "largest_row": 35,
+   "bp_solved_within_100": 0.9538623548922056,
+   "bp_solved_within_30": 0.8703557213930349,
+   "mean_iterations_cap_100": 15.095699419568822
+  },
+  "accuracy": {
+   "failure_per_round": 0.005824538763174014,
+   "failure_per_round_low": 0.0052044212183283145,
+   "failure_per_round_high": 0.006517578610040431,
+   "failure_per_experiment": 0.034442288557213874,
+   "shots": 34750,
+   "failures": 603,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 7776,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      25
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      16
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 62,
+     "base_edges": 216,
+     "edges_to_store": 216,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 18000,
+     "failures": 303,
+     "failure_rate": 0.016833333333333332,
+     "failure_rate_low": 0.01505440776626995,
+     "failure_rate_high": 0.01881845190163559,
+     "bp_converged": 17656,
+     "bp_converged_wrong": 159,
+     "bp_solved": 0.9808888888888889,
+     "bp_solved_within_100": 0.9548888888888889,
+     "bp_solved_within_30": 0.8736666666666667,
+     "mean_iterations_cap_100": 14.840055555555555,
+     "mean_iterations": 37.56933333333333,
+     "decode_ms_per_shot": 2.1164401688889587,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 7776,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      16
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      25
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 62,
+     "base_edges": 216,
+     "edges_to_store": 216,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 16750,
+     "failures": 300,
+     "failure_rate": 0.01791044776119403,
+     "failure_rate_low": 0.01600965375343779,
+     "failure_rate_high": 0.02003232482179239,
+     "bp_converged": 16400,
+     "bp_converged_wrong": 152,
+     "bp_solved": 0.9791044776119403,
+     "bp_solved_within_100": 0.9528358208955224,
+     "bp_solved_within_30": 0.867044776119403,
+     "mean_iterations_cap_100": 15.35134328358209,
+     "mean_iterations": 39.03976119402985,
+     "decode_ms_per_shot": 1.9988581328356874,
+     "max_iter": 1000
+    }
+   }
+  }
+ },
+ {
+  "code": "bb72",
+  "circuit": "X checks then Z checks, same order for all checks",
+  "rounds": 6,
+  "steps_per_round": 15,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 2232.0,
+   "connections": 9072.0,
+   "connections_to_store": 252.0,
+   "pattern_kept": 1.0,
+   "largest_row": 41,
+   "bp_solved_within_100": 0.6845714285714286,
+   "bp_solved_within_30": 0.47714285714285715,
+   "mean_iterations_cap_100": 48.43742857142857
+  },
+  "accuracy": {
+   "failure_per_round": 0.06805974291811134,
+   "failure_per_round_low": 0.06130993949808494,
+   "failure_per_round_high": 0.07543704986987232,
+   "failure_per_experiment": 0.3448685714285714,
+   "shots": 3500,
+   "failures": 667,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 9072,
+     "max_row_weight": 41,
+     "max_col_weight": 9,
+     "row_weight_first_layer": [
+      13
+     ],
+     "row_weight_middle_layer": [
+      41
+     ],
+     "row_weight_last_layer": [
+      34
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 62,
+     "base_edges": 252,
+     "edges_to_store": 252,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 1750,
+     "failures": 345,
+     "failure_rate": 0.19714285714285715,
+     "failure_rate_low": 0.17917481068177196,
+     "failure_rate_high": 0.21643765511901644,
+     "bp_converged": 1463,
+     "bp_converged_wrong": 136,
+     "bp_solved": 0.836,
+     "bp_solved_within_100": 0.6851428571428572,
+     "bp_solved_within_30": 0.48114285714285715,
+     "mean_iterations_cap_100": 48.10628571428571,
+     "mean_iterations": 229.57257142857142,
+     "decode_ms_per_shot": 13.975504790857874,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 9072,
+     "max_row_weight": 41,
+     "max_col_weight": 9,
+     "row_weight_first_layer": [
+      34
+     ],
+     "row_weight_middle_layer": [
+      41
+     ],
+     "row_weight_last_layer": [
+      13
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 62,
+     "base_edges": 252,
+     "edges_to_store": 252,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 1750,
+     "failures": 322,
+     "failure_rate": 0.184,
+     "failure_rate_low": 0.166544071440649,
+     "failure_rate_high": 0.2028402560835698,
+     "bp_converged": 1438,
+     "bp_converged_wrong": 114,
+     "bp_solved": 0.8217142857142857,
+     "bp_solved_within_100": 0.684,
+     "bp_solved_within_30": 0.47314285714285714,
+     "mean_iterations_cap_100": 48.76857142857143,
+     "mean_iterations": 237.59142857142857,
+     "decode_ms_per_shot": 14.30304995028564,
+     "max_iter": 1000
+    }
+   }
+  }
+ },
+ {
+  "code": "bb72",
+  "circuit": "X checks then Z checks, random order per check",
+  "rounds": 6,
+  "steps_per_round": 19,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 2232.0,
+   "connections": 7734.0,
+   "connections_to_store": 7734.0,
+   "pattern_kept": 0.364247311827957,
+   "largest_row": 42,
+   "bp_solved_within_100": 0.5081666666666667,
+   "bp_solved_within_30": 0.3865,
+   "mean_iterations_cap_100": 60.2645
+  },
+  "accuracy": {
+   "failure_per_round": 0.15937496552770003,
+   "failure_per_round_low": 0.14437949275075812,
+   "failure_per_round_high": 0.17533774679827818,
+   "failure_per_experiment": 0.6471306666666667,
+   "shots": 1750,
+   "failures": 707,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 7644,
+     "max_row_weight": 39,
+     "max_col_weight": 9,
+     "row_weight_first_layer": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "row_weight_middle_layer": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39
+     ],
+     "row_weight_last_layer": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      35
+     ],
+     "pattern_kept": 0.3548387096774194,
+     "has_full_pattern": false,
+     "base_patterns": null,
+     "base_edges": null,
+     "edges_to_store": 7644,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 750,
+     "failures": 314,
+     "failure_rate": 0.4186666666666667,
+     "failure_rate_low": 0.3838608559690643,
+     "failure_rate_high": 0.45430143170516335,
+     "bp_converged": 479,
+     "bp_converged_wrong": 108,
+     "bp_solved": 0.6386666666666667,
+     "bp_solved_within_100": 0.49733333333333335,
+     "bp_solved_within_30": 0.384,
+     "mean_iterations_cap_100": 60.64,
+     "mean_iterations": 415.5,
+     "decode_ms_per_shot": 21.65775933066713,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 252,
+     "faults": 2232,
+     "distinct_patterns": 2232,
+     "undetectable_faults": 0,
+     "edges": 7824,
+     "max_row_weight": 42,
+     "max_col_weight": 9,
+     "row_weight_first_layer": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ],
+     "row_weight_middle_layer": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      42
+     ],
+     "row_weight_last_layer": [
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "pattern_kept": 0.3736559139784946,
+     "has_full_pattern": false,
+     "base_patterns": null,
+     "base_edges": null,
+     "edges_to_store": 7824,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 1000,
+     "failures": 393,
+     "failure_rate": 0.393,
+     "failure_rate_low": 0.3631922950067575,
+     "failure_rate_high": 0.4236266612907302,
+     "bp_converged": 656,
+     "bp_converged_wrong": 122,
+     "bp_solved": 0.656,
+     "bp_solved_within_100": 0.519,
+     "bp_solved_within_30": 0.389,
+     "mean_iterations_cap_100": 59.889,
+     "mean_iterations": 401.377,
+     "decode_ms_per_shot": 21.586659154999325,
+     "max_iter": 1000
+    }
+   }
+  }
+ },
+ {
+  "code": "bb144",
+  "circuit": "published",
+  "rounds": 12,
+  "steps_per_round": 8,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 8784.0,
+   "connections": 30672.0,
+   "connections_to_store": 426.0,
+   "pattern_kept": 1.0,
+   "largest_row": 35,
+   "bp_solved_within_100": 0.87425,
+   "bp_solved_within_30": 0.6015625,
+   "mean_iterations_cap_100": 35.71825
+  },
+  "accuracy": {
+   "failure_per_round": 0.0003231936710224037,
+   "failure_per_round_low": 0.0001983830644884943,
+   "failure_per_round_high": 0.0005279637752239053,
+   "failure_per_experiment": 0.0038714374999999634,
+   "shots": 16000,
+   "failures": 31,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 936,
+     "faults": 8784,
+     "distinct_patterns": 8784,
+     "undetectable_faults": 0,
+     "edges": 30672,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      25
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      16
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 122,
+     "base_edges": 426,
+     "edges_to_store": 426,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 8000,
+     "failures": 12,
+     "failure_rate": 0.0015,
+     "failure_rate_low": 0.0008582869429635309,
+     "failure_rate_high": 0.0026202426671177084,
+     "bp_converged": 7678,
+     "bp_converged_wrong": 0,
+     "bp_solved": 0.95975,
+     "bp_solved_within_100": 0.876625,
+     "bp_solved_within_30": 0.6025,
+     "mean_iterations_cap_100": 35.378,
+     "mean_iterations": 84.7045,
+     "decode_ms_per_shot": 39.99230951225013,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 936,
+     "faults": 8784,
+     "distinct_patterns": 8784,
+     "undetectable_faults": 0,
+     "edges": 30672,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      16
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      25
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 122,
+     "base_edges": 426,
+     "edges_to_store": 426,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 8000,
+     "failures": 19,
+     "failure_rate": 0.002375,
+     "failure_rate_low": 0.0015210195335362009,
+     "failure_rate_high": 0.0037066701298874233,
+     "bp_converged": 7671,
+     "bp_converged_wrong": 0,
+     "bp_solved": 0.958875,
+     "bp_solved_within_100": 0.871875,
+     "bp_solved_within_30": 0.600625,
+     "mean_iterations_cap_100": 36.0585,
+     "mean_iterations": 87.670375,
+     "decode_ms_per_shot": 40.380230153874884,
+     "max_iter": 1000
+    }
+   }
+  }
+ },
+ {
+  "code": "bb144",
+  "circuit": "same length, other order A",
+  "rounds": 12,
+  "steps_per_round": 8,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 8784.0,
+   "connections": 30672.0,
+   "connections_to_store": 426.0,
+   "pattern_kept": 1.0,
+   "largest_row": 35,
+   "bp_solved_within_100": 0.8740625,
+   "bp_solved_within_30": 0.6000624999999999,
+   "mean_iterations_cap_100": 35.73425
+  },
+  "accuracy": {
+   "failure_per_round": 0.00042754299265113094,
+   "failure_per_round_low": 0.00027834778286195405,
+   "failure_per_round_high": 0.0006566807158929766,
+   "failure_per_experiment": 0.005118468749999994,
+   "shots": 16000,
+   "failures": 41,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 936,
+     "faults": 8784,
+     "distinct_patterns": 8784,
+     "undetectable_faults": 0,
+     "edges": 30672,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      25
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      16
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 122,
+     "base_edges": 426,
+     "edges_to_store": 426,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 8000,
+     "failures": 22,
+     "failure_rate": 0.00275,
+     "failure_rate_low": 0.0018168084892662946,
+     "failure_rate_high": 0.004160521197018352,
+     "bp_converged": 7668,
+     "bp_converged_wrong": 0,
+     "bp_solved": 0.9585,
+     "bp_solved_within_100": 0.875625,
+     "bp_solved_within_30": 0.599625,
+     "mean_iterations_cap_100": 35.660125,
+     "mean_iterations": 86.136875,
+     "decode_ms_per_shot": 41.059231802375166,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 936,
+     "faults": 8784,
+     "distinct_patterns": 8784,
+     "undetectable_faults": 0,
+     "edges": 30672,
+     "max_row_weight": 35,
+     "max_col_weight": 6,
+     "row_weight_first_layer": [
+      16
+     ],
+     "row_weight_middle_layer": [
+      35
+     ],
+     "row_weight_last_layer": [
+      25
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 122,
+     "base_edges": 426,
+     "edges_to_store": 426,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 8000,
+     "failures": 19,
+     "failure_rate": 0.002375,
+     "failure_rate_low": 0.0015210195335362009,
+     "failure_rate_high": 0.0037066701298874233,
+     "bp_converged": 7671,
+     "bp_converged_wrong": 0,
+     "bp_solved": 0.958875,
+     "bp_solved_within_100": 0.8725,
+     "bp_solved_within_30": 0.6005,
+     "mean_iterations_cap_100": 35.808375,
+     "mean_iterations": 87.51075,
+     "decode_ms_per_shot": 43.11858078612488,
+     "max_iter": 1000
+    }
+   }
+  }
+ },
+ {
+  "code": "bb144",
+  "circuit": "X checks then Z checks, same order for all checks",
+  "rounds": 12,
+  "steps_per_round": 15,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 8784.0,
+   "connections": 35856.0,
+   "connections_to_store": 498.0,
+   "pattern_kept": 1.0,
+   "largest_row": 41,
+   "bp_solved_within_100": 0.354,
+   "bp_solved_within_30": 0.06866666666666665,
+   "mean_iterations_cap_100": 83.56633333333335
+  },
+  "accuracy": {
+   "failure_per_round": 0.02065535573578281,
+   "failure_per_round_low": 0.01638372390402454,
+   "failure_per_round_high": 0.025944968038300376,
+   "failure_per_experiment": 0.22155733333333327,
+   "shots": 1250,
+   "failures": 145,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 936,
+     "faults": 8784,
+     "distinct_patterns": 8784,
+     "undetectable_faults": 0,
+     "edges": 35856,
+     "max_row_weight": 41,
+     "max_col_weight": 9,
+     "row_weight_first_layer": [
+      13
+     ],
+     "row_weight_middle_layer": [
+      41
+     ],
+     "row_weight_last_layer": [
+      34
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 122,
+     "base_edges": 498,
+     "edges_to_store": 498,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 750,
+     "failures": 82,
+     "failure_rate": 0.10933333333333334,
+     "failure_rate_low": 0.0889587474405072,
+     "failure_rate_high": 0.13368961794553677,
+     "bp_converged": 504,
+     "bp_converged_wrong": 1,
+     "bp_solved": 0.672,
+     "bp_solved_within_100": 0.352,
+     "bp_solved_within_30": 0.06533333333333333,
+     "mean_iterations_cap_100": 83.58666666666667,
+     "mean_iterations": 440.328,
+     "decode_ms_per_shot": 299.27693640800015,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 936,
+     "faults": 8784,
+     "distinct_patterns": 8784,
+     "undetectable_faults": 0,
+     "edges": 35856,
+     "max_row_weight": 41,
+     "max_col_weight": 9,
+     "row_weight_first_layer": [
+      34
+     ],
+     "row_weight_middle_layer": [
+      41
+     ],
+     "row_weight_last_layer": [
+      13
+     ],
+     "pattern_kept": 1.0,
+     "has_full_pattern": true,
+     "base_patterns": 122,
+     "base_edges": 498,
+     "edges_to_store": 498,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 500,
+     "failures": 63,
+     "failure_rate": 0.126,
+     "failure_rate_low": 0.09973485690292784,
+     "failure_rate_high": 0.1579683577581879,
+     "bp_converged": 347,
+     "bp_converged_wrong": 2,
+     "bp_solved": 0.694,
+     "bp_solved_within_100": 0.356,
+     "bp_solved_within_30": 0.072,
+     "mean_iterations_cap_100": 83.546,
+     "mean_iterations": 425.332,
+     "decode_ms_per_shot": 291.1490842580006,
+     "max_iter": 1000
+    }
+   }
+  }
+ },
+ {
+  "code": "bb144",
+  "circuit": "X checks then Z checks, random order per check",
+  "rounds": 12,
+  "steps_per_round": 19,
+  "noise": {
+   "p_cnot": 0.003,
+   "p_idle": 0.003,
+   "p_prep": 0.003,
+   "p_meas": 0.003
+  },
+  "cost": {
+   "faults": 8784.0,
+   "connections": 30564.0,
+   "connections_to_store": 30564.0,
+   "pattern_kept": 0.3620218579234973,
+   "largest_row": 44,
+   "bp_solved_within_100": 0.11399999999999999,
+   "bp_solved_within_30": 0.028,
+   "mean_iterations_cap_100": 94.79599999999999
+  },
+  "accuracy": {
+   "failure_per_round": 0.0988098650162127,
+   "failure_per_round_low": 0.08251889324841888,
+   "failure_per_round_high": 0.11705849951239011,
+   "failure_per_experiment": 0.7130559999999999,
+   "shots": 500,
+   "failures": 231,
+   "bases": "X+Z"
+  },
+  "per_basis": {
+   "X": {
+    "structure": {
+     "detectors": 936,
+     "faults": 8784,
+     "distinct_patterns": 8784,
+     "undetectable_faults": 0,
+     "edges": 30624,
+     "max_row_weight": 42,
+     "max_col_weight": 9,
+     "row_weight_first_layer": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+     ],
+     "row_weight_middle_layer": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ],
+     "row_weight_last_layer": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "pattern_kept": 0.3469945355191257,
+     "has_full_pattern": false,
+     "base_patterns": null,
+     "base_edges": null,
+     "edges_to_store": 30624,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 250,
+     "failures": 128,
+     "failure_rate": 0.512,
+     "failure_rate_low": 0.45032599170719884,
+     "failure_rate_high": 0.5733107959588102,
+     "bp_converged": 55,
+     "bp_converged_wrong": 0,
+     "bp_solved": 0.22,
+     "bp_solved_within_100": 0.104,
+     "bp_solved_within_30": 0.032,
+     "mean_iterations_cap_100": 95.3,
+     "mean_iterations": 827.228,
+     "decode_ms_per_shot": 526.9871428799997,
+     "max_iter": 1000
+    }
+   },
+   "Z": {
+    "structure": {
+     "detectors": 936,
+     "faults": 8784,
+     "distinct_patterns": 8784,
+     "undetectable_faults": 0,
+     "edges": 30504,
+     "max_row_weight": 44,
+     "max_col_weight": 9,
+     "row_weight_first_layer": [
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36
+     ],
+     "row_weight_middle_layer": [
+      26,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      44
+     ],
+     "row_weight_last_layer": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "pattern_kept": 0.3770491803278688,
+     "has_full_pattern": false,
+     "base_patterns": null,
+     "base_edges": null,
+     "edges_to_store": 30504,
+     "time_pattern_kept": 1.0
+    },
+    "decoding": {
+     "shots": 250,
+     "failures": 103,
+     "failure_rate": 0.412,
+     "failure_rate_low": 0.35276744141611227,
+     "failure_rate_high": 0.4738961156998214,
+     "bp_converged": 71,
+     "bp_converged_wrong": 0,
+     "bp_solved": 0.284,
+     "bp_solved_within_100": 0.124,
+     "bp_solved_within_30": 0.024,
+     "mean_iterations_cap_100": 94.292,
+     "mean_iterations": 790.856,
+     "decode_ms_per_shot": 529.3586545200016,
+     "max_iter": 1000
+    }
+   }
+  }
+ }
+]

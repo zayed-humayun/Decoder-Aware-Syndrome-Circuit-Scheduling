@@ -1,0 +1,1997 @@
+{
+ "runs": {},
+ "graded": {
+  "published layout|0.003": {
+   "circuit": "published layout",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 216.0,
+    "pattern_kept": 1.0,
+    "largest_row": 35,
+    "bp_solved_within_100": 0.9513583333333333,
+    "bp_solved_within_30": 0.8697,
+    "mean_iterations_cap_100": 15.284175000000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.005769348605125124,
+    "failure_per_round_low": 0.005428857037188872,
+    "failure_per_round_high": 0.006130934527499465,
+    "failure_per_experiment": 0.034120634999999955,
+    "shots": 120000,
+    "failures": 2065,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 63,
+     "7": 64,
+     "8": 93,
+     "9": 19,
+     "10": 38,
+     "11": 7,
+     "12": 8,
+     "13": 2,
+     "14": 4,
+     "15": 1,
+     "16": 1
+    },
+    "Z": {
+     "6": 62,
+     "7": 56,
+     "8": 92,
+     "9": 26,
+     "10": 36,
+     "11": 8,
+     "12": 8,
+     "13": 3,
+     "14": 6,
+     "16": 2,
+     "17": 1
+    }
+   }
+  },
+  "start|published|0.003": {
+   "circuit": "start|published",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 216.0,
+    "pattern_kept": 1.0,
+    "largest_row": 35,
+    "bp_solved_within_100": 0.9464250000000001,
+    "bp_solved_within_30": 0.86275,
+    "mean_iterations_cap_100": 15.836575
+   },
+   "accuracy": {
+    "failure_per_round": 0.006320427800252104,
+    "failure_per_round_low": 0.005963547569881156,
+    "failure_per_round_high": 0.006698378714541153,
+    "failure_per_experiment": 0.03732837555555546,
+    "shots": 120000,
+    "failures": 2261,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 63,
+     "7": 64,
+     "8": 93,
+     "9": 19,
+     "10": 38,
+     "11": 7,
+     "12": 8,
+     "13": 2,
+     "14": 4,
+     "15": 1,
+     "16": 1
+    },
+    "Z": {
+     "6": 62,
+     "7": 56,
+     "8": 92,
+     "9": 26,
+     "10": 36,
+     "11": 8,
+     "12": 8,
+     "13": 3,
+     "14": 6,
+     "16": 2,
+     "17": 1
+    }
+   }
+  },
+  "start|smaller puzzle|0.003": {
+   "circuit": "start|smaller puzzle",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9498500000000001,
+    "bp_solved_within_30": 0.8911583333333333,
+    "mean_iterations_cap_100": 13.151291666666667
+   },
+   "accuracy": {
+    "failure_per_round": 0.0066130843379764714,
+    "failure_per_round_low": 0.006247790309606871,
+    "failure_per_round_high": 0.006999436474081411,
+    "failure_per_experiment": 0.03902826833333328,
+    "shots": 120000,
+    "failures": 2365,
+    "bases": "X+Z"
+   },
+   "fooled_by": 5,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "5": 10,
+     "6": 68,
+     "7": 50,
+     "8": 94,
+     "9": 23,
+     "10": 32,
+     "11": 5,
+     "12": 12,
+     "14": 4,
+     "16": 1,
+     "18": 1
+    },
+    "Z": {
+     "5": 15,
+     "6": 62,
+     "7": 45,
+     "8": 105,
+     "9": 25,
+     "10": 25,
+     "11": 4,
+     "12": 8,
+     "13": 6,
+     "14": 2,
+     "16": 3
+    }
+   }
+  },
+  "symmetric|smaller puzzle|1|0.003": {
+   "circuit": "symmetric|smaller puzzle|1",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9395083333333334,
+    "bp_solved_within_30": 0.8676999999999999,
+    "mean_iterations_cap_100": 15.200358333333334
+   },
+   "accuracy": {
+    "failure_per_round": 0.006852433687310255,
+    "failure_per_round_low": 0.006480416426114077,
+    "failure_per_round_high": 0.007245498783947424,
+    "failure_per_experiment": 0.04041666666666677,
+    "shots": 120000,
+    "failures": 2450,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 35,
+     "7": 39,
+     "8": 108,
+     "9": 28,
+     "10": 47,
+     "11": 5,
+     "12": 23,
+     "13": 4,
+     "14": 6,
+     "16": 1,
+     "17": 1,
+     "18": 2,
+     "21": 1
+    },
+    "Z": {
+     "6": 60,
+     "7": 46,
+     "8": 95,
+     "9": 20,
+     "10": 42,
+     "11": 10,
+     "12": 12,
+     "13": 3,
+     "14": 10,
+     "16": 2
+    }
+   }
+  },
+  "prophunt|smaller puzzle|10|0.003": {
+   "circuit": "prophunt|smaller puzzle|10",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 9,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7548.0,
+    "connections_to_store": 7548.0,
+    "pattern_kept": 0.9368279569892473,
+    "largest_row": 36,
+    "bp_solved_within_100": 0.8576,
+    "bp_solved_within_30": 0.7457499999999999,
+    "mean_iterations_cap_100": 26.481975
+   },
+   "accuracy": {
+    "failure_per_round": 0.02228393639431836,
+    "failure_per_round_low": 0.021454908428948594,
+    "failure_per_round_high": 0.02314353343393094,
+    "failure_per_experiment": 0.12647265750000003,
+    "shots": 80000,
+    "failures": 5229,
+    "bases": "X+Z"
+   },
+   "fooled_by": 5,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 61,
+     "7": 54,
+     "8": 93,
+     "9": 24,
+     "10": 40,
+     "11": 8,
+     "12": 9,
+     "13": 3,
+     "14": 4,
+     "15": 1,
+     "16": 3
+    },
+    "Z": {
+     "5": 5,
+     "6": 61,
+     "7": 50,
+     "8": 82,
+     "9": 33,
+     "10": 32,
+     "11": 10,
+     "12": 12,
+     "13": 8,
+     "14": 2,
+     "16": 3,
+     "17": 1,
+     "18": 1
+    }
+   }
+  },
+  "prophunt|published|4|0.003": {
+   "circuit": "prophunt|published|4",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 8,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 7776.0,
+    "pattern_kept": 0.9731182795698925,
+    "largest_row": 36,
+    "bp_solved_within_100": 0.914825,
+    "bp_solved_within_30": 0.8134250000000001,
+    "mean_iterations_cap_100": 20.225825
+   },
+   "accuracy": {
+    "failure_per_round": 0.012028234912093039,
+    "failure_per_round_low": 0.011424891255681358,
+    "failure_per_round_high": 0.0126628172804637,
+    "failure_per_experiment": 0.07003372500000005,
+    "shots": 80000,
+    "failures": 2851,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 69,
+     "7": 60,
+     "8": 81,
+     "9": 30,
+     "10": 41,
+     "11": 4,
+     "12": 10,
+     "13": 1,
+     "14": 2,
+     "17": 1,
+     "18": 1
+    },
+    "Z": {
+     "6": 66,
+     "7": 48,
+     "8": 99,
+     "9": 30,
+     "10": 28,
+     "11": 6,
+     "12": 7,
+     "13": 3,
+     "14": 7,
+     "15": 1,
+     "16": 4,
+     "18": 1
+    }
+   }
+  }
+ },
+ "candidates": {
+  "symmetric|smaller puzzle|0|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 0,
+   "taken": true,
+   "what": "X checks: layer 0 swapped with layer 2; Z checks: layer 4 swapped with layer 6",
+   "sx": [
+    3,
+    0,
+    null,
+    1,
+    5,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    2,
+    4,
+    null,
+    3,
+    0
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9386625,
+    "bp_solved_within_30": 0.8673,
+    "mean_iterations_cap_100": 15.257950000000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.006990515853201096,
+    "failure_per_round_low": 0.006533057491999283,
+    "failure_per_round_high": 0.007479536441405532,
+    "failure_per_experiment": 0.041216881874999944,
+    "shots": 80000,
+    "failures": 1666,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|1|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 1,
+   "taken": false,
+   "what": "X checks: layer 0 swapped with layer 4; Z checks: layer 2 swapped with layer 6",
+   "sx": [
+    5,
+    0,
+    3,
+    1,
+    null,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    null,
+    4,
+    0,
+    3,
+    2
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9381999999999999,
+    "bp_solved_within_30": 0.8667499999999999,
+    "mean_iterations_cap_100": 15.293099999999999
+   },
+   "accuracy": {
+    "failure_per_round": 0.007992892413737351,
+    "failure_per_round_low": 0.007502568191252279,
+    "failure_per_round_high": 0.008514714133871504,
+    "failure_per_experiment": 0.047009211249999905,
+    "shots": 80000,
+    "failures": 1903,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|2|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 2,
+   "taken": false,
+   "what": "X checks: layer 0 swapped with layer 6; Z checks: layer 0 swapped with layer 6",
+   "sx": [
+    4,
+    0,
+    3,
+    1,
+    5,
+    2,
+    null
+   ],
+   "sz": [
+    null,
+    5,
+    2,
+    4,
+    0,
+    3,
+    1
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.946075,
+    "bp_solved_within_30": 0.885625,
+    "mean_iterations_cap_100": 13.6606125
+   },
+   "accuracy": {
+    "failure_per_round": 0.01266813736965755,
+    "failure_per_round_low": 0.012046719584251075,
+    "failure_per_round_high": 0.013320750166884054,
+    "failure_per_experiment": 0.07364187437500003,
+    "shots": 80000,
+    "failures": 3002,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|3|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 3,
+   "taken": false,
+   "what": "X checks: layer 0 moved to layer 6; Z checks: layer 6 moved to layer 0",
+   "sx": [
+    0,
+    3,
+    1,
+    5,
+    2,
+    4,
+    null
+   ],
+   "sz": [
+    null,
+    1,
+    5,
+    2,
+    4,
+    0,
+    3
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9511000000000001,
+    "bp_solved_within_30": 0.8916999999999999,
+    "mean_iterations_cap_100": 13.048337499999999
+   },
+   "accuracy": {
+    "failure_per_round": 0.006272720799990306,
+    "failure_per_round_low": 0.005840254332849404,
+    "failure_per_round_high": 0.006736795789331729,
+    "failure_per_experiment": 0.03705103249999997,
+    "shots": 80000,
+    "failures": 1496,
+    "bases": "X+Z"
+   },
+   "fooled_by": 5,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|4|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 4,
+   "taken": false,
+   "what": "X checks: layer 1 swapped with layer 5; Z checks: layer 1 swapped with layer 5",
+   "sx": [
+    null,
+    2,
+    3,
+    1,
+    5,
+    0,
+    4
+   ],
+   "sz": [
+    1,
+    3,
+    2,
+    4,
+    0,
+    5,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.950075,
+    "bp_solved_within_30": 0.8914375,
+    "mean_iterations_cap_100": 13.1374875
+   },
+   "accuracy": {
+    "failure_per_round": 0.009324220390064974,
+    "failure_per_round_low": 0.0087933846851308,
+    "failure_per_round_high": 0.00988646762849632,
+    "failure_per_experiment": 0.05465730624999998,
+    "shots": 80000,
+    "failures": 2217,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|5|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 5,
+   "taken": false,
+   "what": "X checks: layer 1 moved to layer 6; Z checks: layer 5 moved to layer 0",
+   "sx": [
+    null,
+    3,
+    1,
+    5,
+    2,
+    4,
+    0
+   ],
+   "sz": [
+    3,
+    1,
+    5,
+    2,
+    4,
+    0,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9478249999999999,
+    "bp_solved_within_30": 0.886225,
+    "mean_iterations_cap_100": 13.572700000000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.012373334402658087,
+    "failure_per_round_low": 0.011759389103446871,
+    "failure_per_round_high": 0.013018493844335954,
+    "failure_per_experiment": 0.07198105249999998,
+    "shots": 80000,
+    "failures": 2933,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|6|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 6,
+   "taken": false,
+   "what": "X checks: layer 2 swapped with layer 6; Z checks: layer 0 swapped with layer 4",
+   "sx": [
+    null,
+    0,
+    4,
+    1,
+    5,
+    2,
+    3
+   ],
+   "sz": [
+    0,
+    5,
+    2,
+    4,
+    1,
+    3,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9500500000000001,
+    "bp_solved_within_30": 0.8909625,
+    "mean_iterations_cap_100": 13.160924999999999
+   },
+   "accuracy": {
+    "failure_per_round": 0.006943965941450414,
+    "failure_per_round_low": 0.006488029914608062,
+    "failure_per_round_high": 0.0074314671432236246,
+    "failure_per_experiment": 0.04094717749999999,
+    "shots": 80000,
+    "failures": 1655,
+    "bases": "X+Z"
+   },
+   "fooled_by": 5,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|7|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 7,
+   "taken": false,
+   "what": "X checks: layer 3 swapped with layer 5; Z checks: layer 1 swapped with layer 3",
+   "sx": [
+    null,
+    0,
+    3,
+    2,
+    5,
+    1,
+    4
+   ],
+   "sz": [
+    1,
+    4,
+    2,
+    5,
+    0,
+    3,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9481375,
+    "bp_solved_within_30": 0.8886125,
+    "mean_iterations_cap_100": 13.37645
+   },
+   "accuracy": {
+    "failure_per_round": 0.008348680887965587,
+    "failure_per_round_low": 0.007847213178491796,
+    "failure_per_round_high": 0.008881623125905014,
+    "failure_per_experiment": 0.04905814375000006,
+    "shots": 80000,
+    "failures": 1987,
+    "bases": "X+Z"
+   },
+   "fooled_by": 4,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|8|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 8,
+   "taken": false,
+   "what": "X checks: layer 4 moved to layer 0; Z checks: layer 2 moved to layer 6",
+   "sx": [
+    5,
+    0,
+    null,
+    3,
+    1,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    4,
+    0,
+    3,
+    null,
+    2
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9440500000000001,
+    "bp_solved_within_30": 0.8767499999999999,
+    "mean_iterations_cap_100": 14.417837500000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.007480875511721052,
+    "failure_per_round_low": 0.007007060373486973,
+    "failure_per_round_high": 0.00798622121613568,
+    "failure_per_experiment": 0.04405412687499999,
+    "shots": 80000,
+    "failures": 1782,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|9|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 9,
+   "taken": false,
+   "what": "X checks: layer 4 swapped with layer 6; Z checks: layer 0 swapped with layer 2",
+   "sx": [
+    null,
+    0,
+    3,
+    1,
+    4,
+    2,
+    5
+   ],
+   "sz": [
+    2,
+    5,
+    1,
+    4,
+    0,
+    3,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.949275,
+    "bp_solved_within_30": 0.8911375,
+    "mean_iterations_cap_100": 13.202200000000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.009103458043570267,
+    "failure_per_round_low": 0.008579109394573403,
+    "failure_per_round_high": 0.009659232466101786,
+    "failure_per_experiment": 0.05339263999999999,
+    "shots": 80000,
+    "failures": 2165,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|10|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 10,
+   "taken": false,
+   "what": "X checks: layer 6 moved to layer 1; Z checks: layer 0 moved to layer 5",
+   "sx": [
+    null,
+    4,
+    0,
+    3,
+    1,
+    5,
+    2
+   ],
+   "sz": [
+    5,
+    2,
+    4,
+    0,
+    3,
+    1,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9485375,
+    "bp_solved_within_30": 0.8878375000000001,
+    "mean_iterations_cap_100": 13.4557375
+   },
+   "accuracy": {
+    "failure_per_round": 0.012445941058363719,
+    "failure_per_round_low": 0.011830143996906517,
+    "failure_per_round_high": 0.013092947547090006,
+    "failure_per_experiment": 0.07239032437500004,
+    "shots": 80000,
+    "failures": 2950,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  }
+ },
+ "judged": {
+  "prophunt|smaller puzzle|10": {
+   "searches": 300,
+   "found": {
+    "5": 1,
+    "6": 4,
+    "7": 8,
+    "8": 10,
+    "9": 7,
+    "10": 3
+   }
+  },
+  "prophunt|published|4": {
+   "searches": 300,
+   "found": {
+    "6": 13,
+    "7": 11,
+    "8": 9,
+    "9": 7,
+    "10": 5,
+    "11": 2,
+    "12": 2
+   }
+  }
+ },
+ "graded_gates_only": {
+  "start|published|0.003": {
+   "circuit": "start|published",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 216.0,
+    "pattern_kept": 1.0,
+    "largest_row": 35,
+    "bp_solved_within_100": 0.9781025,
+    "bp_solved_within_30": 0.928365,
+    "mean_iterations_cap_100": 9.8681625
+   },
+   "accuracy": {
+    "failure_per_round": 0.001655256326880794,
+    "failure_per_round_low": 0.0015555074957096515,
+    "failure_per_round_high": 0.0017613865408958596,
+    "failure_per_experiment": 0.00989053044999999,
+    "shots": 400000,
+    "failures": 1983,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 63,
+     "7": 64,
+     "8": 93,
+     "9": 19,
+     "10": 38,
+     "11": 7,
+     "12": 8,
+     "13": 2,
+     "14": 4,
+     "15": 1,
+     "16": 1
+    },
+    "Z": {
+     "6": 62,
+     "7": 56,
+     "8": 92,
+     "9": 26,
+     "10": 36,
+     "11": 8,
+     "12": 8,
+     "13": 3,
+     "14": 6,
+     "16": 2,
+     "17": 1
+    }
+   }
+  },
+  "start|smaller puzzle|0.003": {
+   "circuit": "start|smaller puzzle",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.976525,
+    "bp_solved_within_30": 0.93397,
+    "mean_iterations_cap_100": 8.6202675
+   },
+   "accuracy": {
+    "failure_per_round": 0.0016493857489962016,
+    "failure_per_round_low": 0.0015497637561107114,
+    "failure_per_round_high": 0.0017553891885087047,
+    "failure_per_experiment": 0.009855597025000051,
+    "shots": 400000,
+    "failures": 1976,
+    "bases": "X+Z"
+   },
+   "fooled_by": 5,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "5": 10,
+     "6": 68,
+     "7": 50,
+     "8": 94,
+     "9": 23,
+     "10": 32,
+     "11": 5,
+     "12": 12,
+     "14": 4,
+     "16": 1,
+     "18": 1
+    },
+    "Z": {
+     "5": 15,
+     "6": 62,
+     "7": 45,
+     "8": 105,
+     "9": 25,
+     "10": 25,
+     "11": 4,
+     "12": 8,
+     "13": 6,
+     "14": 2,
+     "16": 3
+    }
+   }
+  },
+  "prophunt|smaller puzzle|10|0.003": {
+   "circuit": "prophunt|smaller puzzle|10",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 9,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7548.0,
+    "connections_to_store": 7548.0,
+    "pattern_kept": 0.9368279569892473,
+    "largest_row": 36,
+    "bp_solved_within_100": 0.9758675,
+    "bp_solved_within_30": 0.92913,
+    "mean_iterations_cap_100": 9.178015
+   },
+   "accuracy": {
+    "failure_per_round": 0.001564948087423912,
+    "failure_per_round_low": 0.001467990966182442,
+    "failure_per_round_high": 0.0016682877384125439,
+    "failure_per_experiment": 0.009353029150000025,
+    "shots": 400000,
+    "failures": 1875,
+    "bases": "X+Z"
+   },
+   "fooled_by": 5,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 61,
+     "7": 54,
+     "8": 93,
+     "9": 24,
+     "10": 40,
+     "11": 8,
+     "12": 9,
+     "13": 3,
+     "14": 4,
+     "15": 1,
+     "16": 3
+    },
+    "Z": {
+     "5": 5,
+     "6": 61,
+     "7": 50,
+     "8": 82,
+     "9": 33,
+     "10": 32,
+     "11": 10,
+     "12": 12,
+     "13": 8,
+     "14": 2,
+     "16": 3,
+     "17": 1,
+     "18": 1
+    }
+   }
+  },
+  "symmetric|smaller puzzle|1|0.003": {
+   "circuit": "symmetric|smaller puzzle|1",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9817075,
+    "bp_solved_within_30": 0.94747,
+    "mean_iterations_cap_100": 7.538012500000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.0014663163533277235,
+    "failure_per_round_low": 0.0013725653045164599,
+    "failure_per_round_high": 0.001566451197071883,
+    "failure_per_experiment": 0.008765709849999914,
+    "shots": 400000,
+    "failures": 1757,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 35,
+     "7": 39,
+     "8": 108,
+     "9": 28,
+     "10": 47,
+     "11": 5,
+     "12": 23,
+     "13": 4,
+     "14": 6,
+     "16": 1,
+     "17": 1,
+     "18": 2,
+     "21": 1
+    },
+    "Z": {
+     "6": 60,
+     "7": 46,
+     "8": 95,
+     "9": 20,
+     "10": 42,
+     "11": 10,
+     "12": 12,
+     "13": 3,
+     "14": 10,
+     "16": 2
+    }
+   }
+  },
+  "prophunt|published|4|0.003": {
+   "circuit": "prophunt|published|4",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 8,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 7776.0,
+    "pattern_kept": 0.9731182795698925,
+    "largest_row": 36,
+    "bp_solved_within_100": 0.97831,
+    "bp_solved_within_30": 0.9286650000000001,
+    "mean_iterations_cap_100": 9.8440325
+   },
+   "accuracy": {
+    "failure_per_round": 0.001579995154706526,
+    "failure_per_round_low": 0.0014825573630528055,
+    "failure_per_round_high": 0.0016838152829745656,
+    "failure_per_experiment": 0.009442603949999961,
+    "shots": 400000,
+    "failures": 1893,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300,
+   "fooled_found": {
+    "X": {
+     "6": 69,
+     "7": 60,
+     "8": 81,
+     "9": 30,
+     "10": 41,
+     "11": 4,
+     "12": 10,
+     "13": 1,
+     "14": 2,
+     "17": 1,
+     "18": 1
+    },
+    "Z": {
+     "6": 66,
+     "7": 48,
+     "8": 99,
+     "9": 30,
+     "10": 28,
+     "11": 6,
+     "12": 7,
+     "13": 3,
+     "14": 7,
+     "15": 1,
+     "16": 4,
+     "18": 1
+    }
+   }
+  }
+ },
+ "candidates_gates_only": {
+  "symmetric|smaller puzzle|0|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 0,
+   "taken": true,
+   "what": "X checks: layer 0 swapped with layer 2; Z checks: layer 4 swapped with layer 6",
+   "sx": [
+    3,
+    0,
+    null,
+    1,
+    5,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    2,
+    4,
+    null,
+    3,
+    0
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.982175,
+    "bp_solved_within_30": 0.947175,
+    "mean_iterations_cap_100": 7.5530125
+   },
+   "accuracy": {
+    "failure_per_round": 0.0013977864653617056,
+    "failure_per_round_low": 0.0012016180681568844,
+    "failure_per_round_high": 0.0016258765947012588,
+    "failure_per_experiment": 0.00835746625,
+    "shots": 80000,
+    "failures": 335,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|1|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 1,
+   "taken": false,
+   "what": "X checks: layer 0 swapped with layer 4; Z checks: layer 2 swapped with layer 6",
+   "sx": [
+    5,
+    0,
+    3,
+    1,
+    null,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    null,
+    4,
+    0,
+    3,
+    2
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9810375,
+    "bp_solved_within_30": 0.9477375,
+    "mean_iterations_cap_100": 7.5844875
+   },
+   "accuracy": {
+    "failure_per_round": 0.001799068274651927,
+    "failure_per_round_low": 0.001574508084655979,
+    "failure_per_round_high": 0.0020555244642967985,
+    "failure_per_experiment": 0.010745976249999956,
+    "shots": 80000,
+    "failures": 431,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|2|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 2,
+   "taken": false,
+   "what": "X checks: layer 0 swapped with layer 6; Z checks: layer 0 swapped with layer 6",
+   "sx": [
+    4,
+    0,
+    3,
+    1,
+    5,
+    2,
+    null
+   ],
+   "sz": [
+    null,
+    5,
+    2,
+    4,
+    0,
+    3,
+    1
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.97385,
+    "bp_solved_within_30": 0.927725,
+    "mean_iterations_cap_100": 9.1266875
+   },
+   "accuracy": {
+    "failure_per_round": 0.006703282679873301,
+    "failure_per_round_low": 0.006255670615397335,
+    "failure_per_round_high": 0.007182475507446884,
+    "failure_per_experiment": 0.03955168000000009,
+    "shots": 80000,
+    "failures": 1598,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|3|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 3,
+   "taken": false,
+   "what": "X checks: layer 0 moved to layer 6; Z checks: layer 6 moved to layer 0",
+   "sx": [
+    0,
+    3,
+    1,
+    5,
+    2,
+    4,
+    null
+   ],
+   "sz": [
+    null,
+    1,
+    5,
+    2,
+    4,
+    0,
+    3
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9768874999999999,
+    "bp_solved_within_30": 0.933975,
+    "mean_iterations_cap_100": 8.583412500000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.0016485936942136625,
+    "failure_per_round_low": 0.0014345763396815814,
+    "failure_per_round_high": 0.0018945168401917067,
+    "failure_per_experiment": 0.009850883749999984,
+    "shots": 80000,
+    "failures": 395,
+    "bases": "X+Z"
+   },
+   "fooled_by": 5,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|4|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 4,
+   "taken": false,
+   "what": "X checks: layer 1 swapped with layer 5; Z checks: layer 1 swapped with layer 5",
+   "sx": [
+    null,
+    2,
+    3,
+    1,
+    5,
+    0,
+    4
+   ],
+   "sz": [
+    1,
+    3,
+    2,
+    4,
+    0,
+    5,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9754125,
+    "bp_solved_within_30": 0.930875,
+    "mean_iterations_cap_100": 8.8686625
+   },
+   "accuracy": {
+    "failure_per_round": 0.003776757556027577,
+    "failure_per_round_low": 0.0034445969203902305,
+    "failure_per_round_high": 0.004140687235196006,
+    "failure_per_experiment": 0.022447661249999862,
+    "shots": 80000,
+    "failures": 903,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|5|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 5,
+   "taken": false,
+   "what": "X checks: layer 1 moved to layer 6; Z checks: layer 5 moved to layer 0",
+   "sx": [
+    null,
+    3,
+    1,
+    5,
+    2,
+    4,
+    0
+   ],
+   "sz": [
+    3,
+    1,
+    5,
+    2,
+    4,
+    0,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9740875,
+    "bp_solved_within_30": 0.9272374999999999,
+    "mean_iterations_cap_100": 9.160350000000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.006449849659054929,
+    "failure_per_round_low": 0.00601098769312991,
+    "failure_per_round_high": 0.006920308633917904,
+    "failure_per_experiment": 0.03808042999999994,
+    "shots": 80000,
+    "failures": 1538,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|6|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 6,
+   "taken": false,
+   "what": "X checks: layer 2 swapped with layer 6; Z checks: layer 0 swapped with layer 4",
+   "sx": [
+    null,
+    0,
+    4,
+    1,
+    5,
+    2,
+    3
+   ],
+   "sz": [
+    0,
+    5,
+    2,
+    4,
+    1,
+    3,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.976175,
+    "bp_solved_within_30": 0.9337375000000001,
+    "mean_iterations_cap_100": 8.662625
+   },
+   "accuracy": {
+    "failure_per_round": 0.001740563641924875,
+    "failure_per_round_low": 0.0015201605227087578,
+    "failure_per_round_high": 0.001992866621921441,
+    "failure_per_experiment": 0.010398043749999974,
+    "shots": 80000,
+    "failures": 417,
+    "bases": "X+Z"
+   },
+   "fooled_by": 5,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|7|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 7,
+   "taken": false,
+   "what": "X checks: layer 3 swapped with layer 5; Z checks: layer 1 swapped with layer 3",
+   "sx": [
+    null,
+    0,
+    3,
+    2,
+    5,
+    1,
+    4
+   ],
+   "sz": [
+    1,
+    4,
+    2,
+    5,
+    0,
+    3,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.97495,
+    "bp_solved_within_30": 0.932175,
+    "mean_iterations_cap_100": 8.8549875
+   },
+   "accuracy": {
+    "failure_per_round": 0.0031264416323179,
+    "failure_per_round_low": 0.0028256186594538546,
+    "failure_per_round_high": 0.003459075429838143,
+    "failure_per_experiment": 0.01861264000000007,
+    "shots": 80000,
+    "failures": 748,
+    "bases": "X+Z"
+   },
+   "fooled_by": 4,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|8|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 8,
+   "taken": false,
+   "what": "X checks: layer 4 moved to layer 0; Z checks: layer 2 moved to layer 6",
+   "sx": [
+    5,
+    0,
+    null,
+    3,
+    1,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    4,
+    0,
+    3,
+    null,
+    2
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9811125,
+    "bp_solved_within_30": 0.945575,
+    "mean_iterations_cap_100": 7.755075
+   },
+   "accuracy": {
+    "failure_per_round": 0.0018659818437551934,
+    "failure_per_round_low": 0.0016370179543424568,
+    "failure_per_round_high": 0.0021268374463027095,
+    "failure_per_experiment": 0.011143792500000083,
+    "shots": 80000,
+    "failures": 447,
+    "bases": "X+Z"
+   },
+   "fooled_by": 6,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|9|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 9,
+   "taken": false,
+   "what": "X checks: layer 4 swapped with layer 6; Z checks: layer 0 swapped with layer 2",
+   "sx": [
+    null,
+    0,
+    3,
+    1,
+    4,
+    2,
+    5
+   ],
+   "sz": [
+    2,
+    5,
+    1,
+    4,
+    0,
+    3,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9773875000000001,
+    "bp_solved_within_30": 0.9340999999999999,
+    "mean_iterations_cap_100": 8.586749999999999
+   },
+   "accuracy": {
+    "failure_per_round": 0.0034997531686983274,
+    "failure_per_round_low": 0.003180600984615811,
+    "failure_per_round_high": 0.0038506922086477546,
+    "failure_per_experiment": 0.020815650000000074,
+    "shots": 80000,
+    "failures": 837,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  },
+  "symmetric|smaller puzzle|10|0.003": {
+   "run": "symmetric|smaller puzzle",
+   "index": 10,
+   "taken": false,
+   "what": "X checks: layer 6 moved to layer 1; Z checks: layer 0 moved to layer 5",
+   "sx": [
+    null,
+    4,
+    0,
+    3,
+    1,
+    5,
+    2
+   ],
+   "sz": [
+    5,
+    2,
+    4,
+    0,
+    3,
+    1,
+    null
+   ],
+   "p": 0.003,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9741625,
+    "bp_solved_within_30": 0.9266125000000001,
+    "mean_iterations_cap_100": 9.1692125
+   },
+   "accuracy": {
+    "failure_per_round": 0.006492055686833531,
+    "failure_per_round_low": 0.0060517043780282664,
+    "failure_per_round_high": 0.006964001280513998,
+    "failure_per_experiment": 0.03832557812500004,
+    "shots": 80000,
+    "failures": 1548,
+    "bases": "X+Z"
+   },
+   "fooled_by": 3,
+   "fooled_trials": 300
+  }
+ },
+ "graded_waiting_on_checks": {
+  "start|published|0.003": {
+   "circuit": "start|published",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 216.0,
+    "pattern_kept": 1.0,
+    "largest_row": 35,
+    "bp_solved_within_100": 0.975425,
+    "bp_solved_within_30": 0.9265749999999999,
+    "mean_iterations_cap_100": 10.026425
+   },
+   "accuracy": {
+    "failure_per_round": 0.0018032499419950998,
+    "failure_per_round_low": 0.0016174223226748108,
+    "failure_per_round_high": 0.002010341835969487,
+    "failure_per_experiment": 0.01077084111111104,
+    "shots": 120000,
+    "failures": 648,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  },
+  "start|smaller puzzle|0.003": {
+   "circuit": "start|smaller puzzle",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9717416666666667,
+    "bp_solved_within_30": 0.9306416666666667,
+    "mean_iterations_cap_100": 9.0748
+   },
+   "accuracy": {
+    "failure_per_round": 0.0019203537408618576,
+    "failure_per_round_low": 0.0017282697474766406,
+    "failure_per_round_high": 0.0021336970039937952,
+    "failure_per_experiment": 0.011466947500000102,
+    "shots": 120000,
+    "failures": 690,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  },
+  "symmetric|smaller puzzle|1|0.003": {
+   "circuit": "symmetric|smaller puzzle|1",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9731083333333334,
+    "bp_solved_within_30": 0.9342166666666667,
+    "mean_iterations_cap_100": 8.917633333333333
+   },
+   "accuracy": {
+    "failure_per_round": 0.0022132408427824046,
+    "failure_per_round_low": 0.0020063186200922623,
+    "failure_per_round_high": 0.0024414098253383587,
+    "failure_per_experiment": 0.013206185000000037,
+    "shots": 120000,
+    "failures": 795,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  }
+ },
+ "graded_waiting_on_data": {
+  "start|published|0.003": {
+   "circuit": "start|published",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 216.0,
+    "pattern_kept": 1.0,
+    "largest_row": 35,
+    "bp_solved_within_100": 0.953025,
+    "bp_solved_within_30": 0.8689083333333334,
+    "mean_iterations_cap_100": 15.287083333333333
+   },
+   "accuracy": {
+    "failure_per_round": 0.00595485615664304,
+    "failure_per_round_low": 0.005608770446731914,
+    "failure_per_round_high": 0.006322028259149626,
+    "failure_per_experiment": 0.03520143666666664,
+    "shots": 120000,
+    "failures": 2131,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  },
+  "start|smaller puzzle|0.003": {
+   "circuit": "start|smaller puzzle",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9568833333333333,
+    "bp_solved_within_30": 0.8976166666666667,
+    "mean_iterations_cap_100": 12.361441666666666
+   },
+   "accuracy": {
+    "failure_per_round": 0.006154466609373355,
+    "failure_per_round_low": 0.0058024355131093275,
+    "failure_per_round_high": 0.0065275755132298,
+    "failure_per_experiment": 0.036363278611111105,
+    "shots": 120000,
+    "failures": 2202,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  },
+  "symmetric|smaller puzzle|1|0.003": {
+   "circuit": "symmetric|smaller puzzle|1",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9560416666666667,
+    "bp_solved_within_30": 0.8896333333333333,
+    "mean_iterations_cap_100": 12.997491666666667
+   },
+   "accuracy": {
+    "failure_per_round": 0.004668995146697941,
+    "failure_per_round_low": 0.004363734667110375,
+    "failure_per_round_high": 0.004995397190059148,
+    "failure_per_experiment": 0.027689006666666738,
+    "shots": 120000,
+    "failures": 1673,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  }
+ },
+ "graded_waiting_0.1": {
+  "start|published|0.003": {
+   "circuit": "start|published",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 216.0,
+    "pattern_kept": 1.0,
+    "largest_row": 35,
+    "bp_solved_within_100": 0.97654,
+    "bp_solved_within_30": 0.92302,
+    "mean_iterations_cap_100": 10.359670000000001
+   },
+   "accuracy": {
+    "failure_per_round": 0.0019091988142280192,
+    "failure_per_round_low": 0.0017857166181537432,
+    "failure_per_round_high": 0.002041185125961964,
+    "failure_per_experiment": 0.011400656266666642,
+    "shots": 300000,
+    "failures": 1715,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  },
+  "start|smaller puzzle|0.003": {
+   "circuit": "start|smaller puzzle",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9746833333333333,
+    "bp_solved_within_30": 0.9298033333333333,
+    "mean_iterations_cap_100": 9.013639999999999
+   },
+   "accuracy": {
+    "failure_per_round": 0.001953816943012998,
+    "failure_per_round_low": 0.0018288561650926516,
+    "failure_per_round_high": 0.002087281074404146,
+    "failure_per_experiment": 0.011665789599999976,
+    "shots": 300000,
+    "failures": 1755,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  },
+  "prophunt|smaller puzzle|10|0.003": {
+   "circuit": "prophunt|smaller puzzle|10",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 9,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7548.0,
+    "connections_to_store": 7548.0,
+    "pattern_kept": 0.9368279569892473,
+    "largest_row": 36,
+    "bp_solved_within_100": 0.9696033333333334,
+    "bp_solved_within_30": 0.91473,
+    "mean_iterations_cap_100": 10.524823333333334
+   },
+   "accuracy": {
+    "failure_per_round": 0.0023164730823496127,
+    "failure_per_round_low": 0.0021800334183872394,
+    "failure_per_round_high": 0.0024614098932663753,
+    "failure_per_experiment": 0.013818595955555568,
+    "shots": 300000,
+    "failures": 2080,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  },
+  "prophunt|published|4|0.003": {
+   "circuit": "prophunt|published|4",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 8,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7776.0,
+    "connections_to_store": 7776.0,
+    "pattern_kept": 0.9731182795698925,
+    "largest_row": 36,
+    "bp_solved_within_100": 0.9742266666666667,
+    "bp_solved_within_30": 0.91898,
+    "mean_iterations_cap_100": 10.796533333333333
+   },
+   "accuracy": {
+    "failure_per_round": 0.0020475269546069708,
+    "failure_per_round_low": 0.0019195112274494885,
+    "failure_per_round_high": 0.0021840444334465525,
+    "failure_per_experiment": 0.012222447644444467,
+    "shots": 300000,
+    "failures": 1839,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  },
+  "symmetric|smaller puzzle|1|0.003": {
+   "circuit": "symmetric|smaller puzzle|1",
+   "p": 0.003,
+   "rounds": 6,
+   "layers": 7,
+   "cost": {
+    "faults": 2232.0,
+    "connections": 7344.0,
+    "connections_to_store": 204.0,
+    "pattern_kept": 1.0,
+    "largest_row": 33,
+    "bp_solved_within_100": 0.9784999999999999,
+    "bp_solved_within_30": 0.9400033333333333,
+    "mean_iterations_cap_100": 8.24132
+   },
+   "accuracy": {
+    "failure_per_round": 0.0016516161236816984,
+    "failure_per_round_low": 0.0015370564107950457,
+    "failure_per_round_high": 0.0017746843582948646,
+    "failure_per_experiment": 0.009868869199999963,
+    "shots": 300000,
+    "failures": 1484,
+    "bases": "X+Z"
+   },
+   "fooled_by": null,
+   "fooled_trials": 0,
+   "fooled_found": {}
+  }
+ }
+}

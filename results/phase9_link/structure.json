@@ -1,0 +1,382 @@
+{
+ "bb72|published|X": {
+  "settings": {
+   "native w=1": {
+    "matrix_sha1": "182751e6db330ddf",
+    "priors_sha1": "584b65c3e73b64f1",
+    "faults_per_run": 9.2813
+   },
+   "native w=0.1": {
+    "matrix_sha1": "182751e6db330ddf",
+    "priors_sha1": "34e4cacb1f757abb",
+    "faults_per_run": 7.7432
+   },
+   "native w=0": {
+    "matrix_sha1": "182751e6db330ddf",
+    "priors_sha1": "408d4c7c76265500",
+    "faults_per_run": 7.5719
+   },
+   "common w=1": {
+    "matrix_sha1": "182751e6db330ddf",
+    "priors_sha1": "5eb5000a9e1fa5ad",
+    "faults_per_run": 9.7041
+   },
+   "common w=0.1": {
+    "matrix_sha1": "182751e6db330ddf",
+    "priors_sha1": "34e4cacb1f757abb",
+    "faults_per_run": 7.7854
+   },
+   "common w=0": {
+    "matrix_sha1": "182751e6db330ddf",
+    "priors_sha1": "408d4c7c76265500",
+    "faults_per_run": 7.5719
+   }
+  },
+  "priced_matrix_sha1": "182751e6db330ddf",
+  "same_connections_everywhere": true,
+  "layouts_identical_without_waiting_errors": true
+ },
+ "bb72|published|Z": {
+  "settings": {
+   "native w=1": {
+    "matrix_sha1": "d3a34db7ab04e863",
+    "priors_sha1": "752636a0803cdbe6",
+    "faults_per_run": 9.2812
+   },
+   "native w=0.1": {
+    "matrix_sha1": "d3a34db7ab04e863",
+    "priors_sha1": "a5bcd92683d347eb",
+    "faults_per_run": 7.7431
+   },
+   "native w=0": {
+    "matrix_sha1": "d3a34db7ab04e863",
+    "priors_sha1": "c990febd3a9b09c0",
+    "faults_per_run": 7.5719
+   },
+   "common w=1": {
+    "matrix_sha1": "d3a34db7ab04e863",
+    "priors_sha1": "89bf74f6765f8e6f",
+    "faults_per_run": 9.7039
+   },
+   "common w=0.1": {
+    "matrix_sha1": "d3a34db7ab04e863",
+    "priors_sha1": "a5bcd92683d347eb",
+    "faults_per_run": 7.7854
+   },
+   "common w=0": {
+    "matrix_sha1": "d3a34db7ab04e863",
+    "priors_sha1": "c990febd3a9b09c0",
+    "faults_per_run": 7.5719
+   }
+  },
+  "priced_matrix_sha1": "d3a34db7ab04e863",
+  "same_connections_everywhere": true,
+  "layouts_identical_without_waiting_errors": true
+ },
+ "bb72|smaller puzzle|X": {
+  "settings": {
+   "native w=1": {
+    "matrix_sha1": "193d8ba9ea022581",
+    "priors_sha1": "d528a12e62e5e8cc",
+    "faults_per_run": 9.2901
+   },
+   "native w=0.1": {
+    "matrix_sha1": "193d8ba9ea022581",
+    "priors_sha1": "ea1056b8c7c35a20",
+    "faults_per_run": 7.7483
+   },
+   "native w=0": {
+    "matrix_sha1": "193d8ba9ea022581",
+    "priors_sha1": "a4ff7ad1e197e2e3",
+    "faults_per_run": 7.5767
+   },
+   "common w=1": {
+    "matrix_sha1": "193d8ba9ea022581",
+    "priors_sha1": "2cb67a81b29c26e5",
+    "faults_per_run": 9.7128
+   },
+   "common w=0.1": {
+    "matrix_sha1": "193d8ba9ea022581",
+    "priors_sha1": "ea1056b8c7c35a20",
+    "faults_per_run": 7.7906
+   },
+   "common w=0": {
+    "matrix_sha1": "193d8ba9ea022581",
+    "priors_sha1": "a4ff7ad1e197e2e3",
+    "faults_per_run": 7.5767
+   }
+  },
+  "priced_matrix_sha1": "193d8ba9ea022581",
+  "same_connections_everywhere": true,
+  "layouts_identical_without_waiting_errors": true
+ },
+ "bb72|smaller puzzle|Z": {
+  "settings": {
+   "native w=1": {
+    "matrix_sha1": "87f450a4b26df246",
+    "priors_sha1": "2900fd91d737ab95",
+    "faults_per_run": 9.2896
+   },
+   "native w=0.1": {
+    "matrix_sha1": "87f450a4b26df246",
+    "priors_sha1": "29e8299cc424586d",
+    "faults_per_run": 7.7483
+   },
+   "native w=0": {
+    "matrix_sha1": "87f450a4b26df246",
+    "priors_sha1": "c6ff0b00e250cbe8",
+    "faults_per_run": 7.5767
+   },
+   "common w=1": {
+    "matrix_sha1": "87f450a4b26df246",
+    "priors_sha1": "06f9e6522afd28f1",
+    "faults_per_run": 9.7124
+   },
+   "common w=0.1": {
+    "matrix_sha1": "87f450a4b26df246",
+    "priors_sha1": "29e8299cc424586d",
+    "faults_per_run": 7.7906
+   },
+   "common w=0": {
+    "matrix_sha1": "87f450a4b26df246",
+    "priors_sha1": "c6ff0b00e250cbe8",
+    "faults_per_run": 7.5767
+   }
+  },
+  "priced_matrix_sha1": "87f450a4b26df246",
+  "same_connections_everywhere": true,
+  "layouts_identical_without_waiting_errors": true
+ },
+ "bb72|repaired|X": {
+  "settings": {
+   "common w=1": {
+    "matrix_sha1": "a39abcb0025dbdb9",
+    "priors_sha1": "2761e6cc5fc78961",
+    "faults_per_run": 10.1442
+   },
+   "common w=0.1": {
+    "matrix_sha1": "a39abcb0025dbdb9",
+    "priors_sha1": "bd9ac83ee5735f2a",
+    "faults_per_run": 7.8311
+   },
+   "common w=0": {
+    "matrix_sha1": "a39abcb0025dbdb9",
+    "priors_sha1": "165433c8f4320368",
+    "faults_per_run": 7.5741
+   }
+  },
+  "priced_matrix_sha1": "a39abcb0025dbdb9",
+  "same_connections_everywhere": true
+ },
+ "bb72|repaired|Z": {
+  "settings": {
+   "common w=1": {
+    "matrix_sha1": "59b28997dcb9192f",
+    "priors_sha1": "186ce2cb8b135e22",
+    "faults_per_run": 10.1442
+   },
+   "common w=0.1": {
+    "matrix_sha1": "59b28997dcb9192f",
+    "priors_sha1": "b879c5d1aaf8f966",
+    "faults_per_run": 7.8311
+   },
+   "common w=0": {
+    "matrix_sha1": "59b28997dcb9192f",
+    "priors_sha1": "29d7531d3c29d766",
+    "faults_per_run": 7.5741
+   }
+  },
+  "priced_matrix_sha1": "59b28997dcb9192f",
+  "same_connections_everywhere": true
+ },
+ "bb144|published|X": {
+  "settings": {
+   "native w=1": {
+    "matrix_sha1": "bdfa51918aaeabc6",
+    "priors_sha1": "4dedcff7523a98a9",
+    "faults_per_run": 36.2633
+   },
+   "native w=0.1": {
+    "matrix_sha1": "bdfa51918aaeabc6",
+    "priors_sha1": "619b19ec5ed8e83a",
+    "faults_per_run": 30.1106
+   },
+   "native w=0": {
+    "matrix_sha1": "bdfa51918aaeabc6",
+    "priors_sha1": "6b05aa8e2dbc1fb9",
+    "faults_per_run": 29.4256
+   },
+   "common w=1": {
+    "matrix_sha1": "bdfa51918aaeabc6",
+    "priors_sha1": "3afca2e65c9523d3",
+    "faults_per_run": 37.9542
+   },
+   "common w=0.1": {
+    "matrix_sha1": "bdfa51918aaeabc6",
+    "priors_sha1": "619b19ec5ed8e83a",
+    "faults_per_run": 30.2797
+   },
+   "common w=0": {
+    "matrix_sha1": "bdfa51918aaeabc6",
+    "priors_sha1": "6b05aa8e2dbc1fb9",
+    "faults_per_run": 29.4256
+   }
+  },
+  "priced_matrix_sha1": "bdfa51918aaeabc6",
+  "same_connections_everywhere": true,
+  "layouts_identical_without_waiting_errors": true
+ },
+ "bb144|published|Z": {
+  "settings": {
+   "native w=1": {
+    "matrix_sha1": "bf4b53748be601e1",
+    "priors_sha1": "ac1f1fc62a1e6bd9",
+    "faults_per_run": 36.263
+   },
+   "native w=0.1": {
+    "matrix_sha1": "bf4b53748be601e1",
+    "priors_sha1": "64582e09f5dc2ed1",
+    "faults_per_run": 30.1106
+   },
+   "native w=0": {
+    "matrix_sha1": "bf4b53748be601e1",
+    "priors_sha1": "529774802f91665f",
+    "faults_per_run": 29.4256
+   },
+   "common w=1": {
+    "matrix_sha1": "bf4b53748be601e1",
+    "priors_sha1": "857c3d47325b6676",
+    "faults_per_run": 37.954
+   },
+   "common w=0.1": {
+    "matrix_sha1": "bf4b53748be601e1",
+    "priors_sha1": "64582e09f5dc2ed1",
+    "faults_per_run": 30.2797
+   },
+   "common w=0": {
+    "matrix_sha1": "bf4b53748be601e1",
+    "priors_sha1": "529774802f91665f",
+    "faults_per_run": 29.4256
+   }
+  },
+  "priced_matrix_sha1": "bf4b53748be601e1",
+  "same_connections_everywhere": true,
+  "layouts_identical_without_waiting_errors": true
+ },
+ "bb144|smaller puzzle|X": {
+  "settings": {
+   "native w=1": {
+    "matrix_sha1": "171480cced75af3d",
+    "priors_sha1": "7b42f3f102ec406c",
+    "faults_per_run": 36.2989
+   },
+   "native w=0.1": {
+    "matrix_sha1": "171480cced75af3d",
+    "priors_sha1": "9fd4d48cad41f60a",
+    "faults_per_run": 30.1317
+   },
+   "native w=0": {
+    "matrix_sha1": "171480cced75af3d",
+    "priors_sha1": "a140e5be0e1dc4c5",
+    "faults_per_run": 29.4451
+   },
+   "common w=1": {
+    "matrix_sha1": "171480cced75af3d",
+    "priors_sha1": "9c39c9b08f963c5e",
+    "faults_per_run": 37.9898
+   },
+   "common w=0.1": {
+    "matrix_sha1": "171480cced75af3d",
+    "priors_sha1": "9fd4d48cad41f60a",
+    "faults_per_run": 30.3008
+   },
+   "common w=0": {
+    "matrix_sha1": "171480cced75af3d",
+    "priors_sha1": "a140e5be0e1dc4c5",
+    "faults_per_run": 29.4451
+   }
+  },
+  "priced_matrix_sha1": "171480cced75af3d",
+  "same_connections_everywhere": true,
+  "layouts_identical_without_waiting_errors": true
+ },
+ "bb144|smaller puzzle|Z": {
+  "settings": {
+   "native w=1": {
+    "matrix_sha1": "383b4700fc3b7c79",
+    "priors_sha1": "5767d1316fd43564",
+    "faults_per_run": 36.2979
+   },
+   "native w=0.1": {
+    "matrix_sha1": "383b4700fc3b7c79",
+    "priors_sha1": "a5b299a091085627",
+    "faults_per_run": 30.1316
+   },
+   "native w=0": {
+    "matrix_sha1": "383b4700fc3b7c79",
+    "priors_sha1": "04d2829de1f6ac74",
+    "faults_per_run": 29.4451
+   },
+   "common w=1": {
+    "matrix_sha1": "383b4700fc3b7c79",
+    "priors_sha1": "b94a4aa5068fda35",
+    "faults_per_run": 37.9889
+   },
+   "common w=0.1": {
+    "matrix_sha1": "383b4700fc3b7c79",
+    "priors_sha1": "a5b299a091085627",
+    "faults_per_run": 30.3007
+   },
+   "common w=0": {
+    "matrix_sha1": "383b4700fc3b7c79",
+    "priors_sha1": "04d2829de1f6ac74",
+    "faults_per_run": 29.4451
+   }
+  },
+  "priced_matrix_sha1": "383b4700fc3b7c79",
+  "same_connections_everywhere": true,
+  "layouts_identical_without_waiting_errors": true
+ },
+ "bb144|repaired|X": {
+  "settings": {
+   "common w=1": {
+    "matrix_sha1": "75eacb0a4e55b249",
+    "priors_sha1": "faae8730259c80cb",
+    "faults_per_run": 39.7152
+   },
+   "common w=0.1": {
+    "matrix_sha1": "75eacb0a4e55b249",
+    "priors_sha1": "87e5f29d29fa0c55",
+    "faults_per_run": 30.4625
+   },
+   "common w=0": {
+    "matrix_sha1": "75eacb0a4e55b249",
+    "priors_sha1": "a24879ed468b04d4",
+    "faults_per_run": 29.4344
+   }
+  },
+  "priced_matrix_sha1": "75eacb0a4e55b249",
+  "same_connections_everywhere": true
+ },
+ "bb144|repaired|Z": {
+  "settings": {
+   "common w=1": {
+    "matrix_sha1": "c3fb8fbdd08c13d2",
+    "priors_sha1": "186dcb2637f38530",
+    "faults_per_run": 39.7152
+   },
+   "common w=0.1": {
+    "matrix_sha1": "c3fb8fbdd08c13d2",
+    "priors_sha1": "68bfb82f2c0dda80",
+    "faults_per_run": 30.4625
+   },
+   "common w=0": {
+    "matrix_sha1": "c3fb8fbdd08c13d2",
+    "priors_sha1": "28e66cda69c472ef",
+    "faults_per_run": 29.4344
+   }
+  },
+  "priced_matrix_sha1": "c3fb8fbdd08c13d2",
+  "same_connections_everywhere": true
+ }
+}

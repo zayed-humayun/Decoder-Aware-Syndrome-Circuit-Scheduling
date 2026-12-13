@@ -1,0 +1,12 @@
+{
+ "condition": "bb144_native_smaller-puzzle_p0.003_w1",
+ "chip": "spacemit_a100",
+ "limits": [
+  30,
+  60
+ ],
+ "batches": 3,
+ "rounds": 3,
+ "stuck": 2792,
+ "seconds": 86
+}

@@ -1,0 +1,3781 @@
+{
+ "bb72": {
+  "[[null, 0, 3, 1, 5, 2, 4], [1, 5, 2, 4, 0, 3, null]]": {
+   "family": 1,
+   "sx": [
+    null,
+    0,
+    3,
+    1,
+    5,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    2,
+    4,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 5,
+     "found": {
+      "5": 35,
+      "6": 79,
+      "7": 63,
+      "8": 65,
+      "9": 31,
+      "10": 17,
+      "11": 3,
+      "12": 6,
+      "13": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 5,
+     "found": {
+      "5": 46,
+      "6": 64,
+      "7": 69,
+      "8": 64,
+      "9": 28,
+      "10": 16,
+      "11": 4,
+      "12": 4,
+      "13": 3,
+      "14": 1,
+      "16": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 5
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 22500,
+       "failures": 402,
+       "failure_rate": 0.017866666666666666,
+       "failure_rate_low": 0.01621626357339154,
+       "failure_rate_high": 0.019681678402879748,
+       "bp_converged": 22060,
+       "bp_converged_wrong": 209,
+       "bp_solved": 0.9804444444444445,
+       "bp_solved_within_100": 0.9576888888888889,
+       "bp_solved_within_30": 0.9003555555555556,
+       "mean_iterations_cap_100": 12.119822222222222,
+       "mean_iterations": 34.38848888888889,
+       "decode_ms_per_shot": 2.1015329305332977,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 21500,
+       "failures": 400,
+       "failure_rate": 0.018604651162790697,
+       "failure_rate_low": 0.016882550354564287,
+       "failure_rate_high": 0.020498751784491644,
+       "bp_converged": 21068,
+       "bp_converged_wrong": 199,
+       "bp_solved": 0.979906976744186,
+       "bp_solved_within_100": 0.9576744186046512,
+       "bp_solved_within_30": 0.8990697674418605,
+       "mean_iterations_cap_100": 12.240511627906976,
+       "mean_iterations": 34.568558139534886,
+       "decode_ms_per_shot": 2.277897651069674,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 25.0
+    },
+    {
+     "p": 0.001,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 439500,
+       "failures": 100,
+       "failure_rate": 0.00022753128555176336,
+       "failure_rate_low": 0.0001870953498444689,
+       "failure_rate_high": 0.0002767040091279601,
+       "bp_converged": 439434,
+       "bp_converged_wrong": 87,
+       "bp_solved": 0.9998498293515359,
+       "bp_solved_within_100": 0.9989533560864619,
+       "bp_solved_within_30": 0.9923594994311717,
+       "mean_iterations_cap_100": 2.165362912400455,
+       "mean_iterations": 2.430061433447099,
+       "decode_ms_per_shot": 0.1773490042912196,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 428750,
+       "failures": 100,
+       "failure_rate": 0.00023323615160349855,
+       "failure_rate_low": 0.00019178645803561383,
+       "failure_rate_high": 0.0002836415853361147,
+       "bp_converged": 428679,
+       "bp_converged_wrong": 83,
+       "bp_solved": 0.9998344023323615,
+       "bp_solved_within_100": 0.9990810495626822,
+       "bp_solved_within_30": 0.9924944606413995,
+       "mean_iterations_cap_100": 2.151001749271137,
+       "mean_iterations": 2.4006950437317784,
+       "decode_ms_per_shot": 0.17572435121628613,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 40.8
+    }
+   ]
+  },
+  "[[null, 0, 3, 2, 4, 1, 5], [2, 4, 1, 5, 0, 3, null]]": {
+   "family": 1,
+   "sx": [
+    null,
+    0,
+    3,
+    2,
+    4,
+    1,
+    5
+   ],
+   "sz": [
+    2,
+    4,
+    1,
+    5,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 5,
+     "found": {
+      "5": 45,
+      "6": 86,
+      "7": 63,
+      "8": 67,
+      "9": 24,
+      "10": 12,
+      "11": 1,
+      "12": 1,
+      "13": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 5,
+     "found": {
+      "5": 42,
+      "6": 73,
+      "7": 75,
+      "8": 61,
+      "9": 26,
+      "10": 13,
+      "11": 6,
+      "12": 1,
+      "13": 2,
+      "14": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 5
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 19500,
+       "failures": 403,
+       "failure_rate": 0.020666666666666667,
+       "failure_rate_low": 0.018762223369278307,
+       "failure_rate_high": 0.02275993501412447,
+       "bp_converged": 19081,
+       "bp_converged_wrong": 208,
+       "bp_solved": 0.9785128205128205,
+       "bp_solved_within_100": 0.9562564102564103,
+       "bp_solved_within_30": 0.898,
+       "mean_iterations_cap_100": 12.341384615384616,
+       "mean_iterations": 36.0105641025641,
+       "decode_ms_per_shot": 1.862342729948628,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 19750,
+       "failures": 402,
+       "failure_rate": 0.020354430379746834,
+       "failure_rate_low": 0.018476280715633467,
+       "failure_rate_high": 0.022419136811659038,
+       "bp_converged": 19317,
+       "bp_converged_wrong": 217,
+       "bp_solved": 0.9780759493670886,
+       "bp_solved_within_100": 0.9553924050632912,
+       "bp_solved_within_30": 0.8981772151898734,
+       "mean_iterations_cap_100": 12.42526582278481,
+       "mean_iterations": 36.35174683544304,
+       "decode_ms_per_shot": 1.9673895577720655,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 20.0
+    }
+   ]
+  },
+  "[[null, 0, 4, 1, 3, 2, 5], [2, 5, 0, 4, 1, 3, null]]": {
+   "family": 2,
+   "sx": [
+    null,
+    0,
+    4,
+    1,
+    3,
+    2,
+    5
+   ],
+   "sz": [
+    2,
+    5,
+    0,
+    4,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 3,
+     "found": {
+      "3": 267,
+      "4": 12,
+      "5": 3,
+      "6": 5,
+      "7": 6,
+      "8": 4,
+      "9": 1,
+      "11": 1,
+      "12": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 3,
+     "found": {
+      "3": 260,
+      "4": 9,
+      "5": 6,
+      "6": 11,
+      "7": 1,
+      "8": 8,
+      "9": 1,
+      "10": 2,
+      "12": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 3
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 11250,
+       "failures": 406,
+       "failure_rate": 0.036088888888888886,
+       "failure_rate_low": 0.0327976468254659,
+       "failure_rate_high": 0.039696851408808166,
+       "bp_converged": 11017,
+       "bp_converged_wrong": 302,
+       "bp_solved": 0.9792888888888889,
+       "bp_solved_within_100": 0.9546666666666667,
+       "bp_solved_within_30": 0.8930666666666667,
+       "mean_iterations_cap_100": 12.713333333333333,
+       "mean_iterations": 36.58328888888889,
+       "decode_ms_per_shot": 2.3795311808889688,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 11000,
+       "failures": 407,
+       "failure_rate": 0.037,
+       "failure_rate_low": 0.03363099923616248,
+       "failure_rate_high": 0.04069228073544306,
+       "bp_converged": 10754,
+       "bp_converged_wrong": 289,
+       "bp_solved": 0.9776363636363636,
+       "bp_solved_within_100": 0.9523636363636364,
+       "bp_solved_within_30": 0.8923636363636364,
+       "mean_iterations_cap_100": 12.89709090909091,
+       "mean_iterations": 38.30290909090909,
+       "decode_ms_per_shot": 2.3909423876363936,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 14.3
+    }
+   ]
+  },
+  "[[null, 0, 4, 2, 5, 1, 3], [0, 4, 2, 5, 1, 3, null]]": {
+   "family": 2,
+   "sx": [
+    null,
+    0,
+    4,
+    2,
+    5,
+    1,
+    3
+   ],
+   "sz": [
+    0,
+    4,
+    2,
+    5,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 3,
+     "found": {
+      "3": 261,
+      "4": 16,
+      "5": 3,
+      "6": 11,
+      "7": 6,
+      "8": 3
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 3,
+     "found": {
+      "3": 257,
+      "4": 13,
+      "5": 1,
+      "6": 7,
+      "7": 9,
+      "8": 5,
+      "9": 5,
+      "11": 2,
+      "13": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 3
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 11500,
+       "failures": 408,
+       "failure_rate": 0.035478260869565216,
+       "failure_rate_low": 0.03224939742239939,
+       "failure_rate_high": 0.03901736967216839,
+       "bp_converged": 11244,
+       "bp_converged_wrong": 279,
+       "bp_solved": 0.9777391304347826,
+       "bp_solved_within_100": 0.9517391304347826,
+       "bp_solved_within_30": 0.8898260869565218,
+       "mean_iterations_cap_100": 12.98886956521739,
+       "mean_iterations": 37.90417391304348,
+       "decode_ms_per_shot": 2.1452320810433814,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 11750,
+       "failures": 406,
+       "failure_rate": 0.0345531914893617,
+       "failure_rate_low": 0.03139983486479744,
+       "failure_rate_high": 0.03801079935712366,
+       "bp_converged": 11498,
+       "bp_converged_wrong": 281,
+       "bp_solved": 0.9785531914893617,
+       "bp_solved_within_100": 0.9524255319148937,
+       "bp_solved_within_30": 0.8918297872340426,
+       "mean_iterations_cap_100": 12.960340425531914,
+       "mean_iterations": 38.19378723404255,
+       "decode_ms_per_shot": 2.331769995404257,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 13.8
+    }
+   ]
+  },
+  "[[null, 0, 4, 1, 5, 2, 3], [0, 5, 2, 4, 1, 3, null]]": {
+   "family": 3,
+   "sx": [
+    null,
+    0,
+    4,
+    1,
+    5,
+    2,
+    3
+   ],
+   "sz": [
+    0,
+    5,
+    2,
+    4,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 5,
+     "found": {
+      "5": 44,
+      "6": 92,
+      "7": 68,
+      "8": 56,
+      "9": 16,
+      "10": 17,
+      "11": 4,
+      "12": 2,
+      "13": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 5,
+     "found": {
+      "5": 41,
+      "6": 84,
+      "7": 65,
+      "8": 53,
+      "9": 17,
+      "10": 29,
+      "11": 5,
+      "12": 4,
+      "13": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 5
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 21500,
+       "failures": 402,
+       "failure_rate": 0.018697674418604652,
+       "failure_rate_low": 0.016971139079750917,
+       "failure_rate_high": 0.020596176334253993,
+       "bp_converged": 21039,
+       "bp_converged_wrong": 200,
+       "bp_solved": 0.9785581395348837,
+       "bp_solved_within_100": 0.9546511627906977,
+       "bp_solved_within_30": 0.8953023255813953,
+       "mean_iterations_cap_100": 12.471813953488372,
+       "mean_iterations": 36.51018604651163,
+       "decode_ms_per_shot": 2.058475029023231,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 21250,
+       "failures": 402,
+       "failure_rate": 0.01891764705882353,
+       "failure_rate_low": 0.017170968503735836,
+       "failure_rate_high": 0.020838235441775824,
+       "bp_converged": 20793,
+       "bp_converged_wrong": 211,
+       "bp_solved": 0.9784941176470588,
+       "bp_solved_within_100": 0.9557176470588236,
+       "bp_solved_within_30": 0.8945882352941177,
+       "mean_iterations_cap_100": 12.565270588235293,
+       "mean_iterations": 36.01392941176471,
+       "decode_ms_per_shot": 2.107632437176503,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 23.1
+    },
+    {
+     "p": 0.001,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 384250,
+       "failures": 100,
+       "failure_rate": 0.0002602472348731295,
+       "failure_rate_low": 0.00021399771511976866,
+       "failure_rate_high": 0.000316489108775657,
+       "bp_converged": 384192,
+       "bp_converged_wrong": 90,
+       "bp_solved": 0.9998490566037735,
+       "bp_solved_within_100": 0.9990631099544567,
+       "bp_solved_within_30": 0.9922238126219909,
+       "mean_iterations_cap_100": 2.1660845803513338,
+       "mean_iterations": 2.399573194534808,
+       "decode_ms_per_shot": 0.17424854260253012,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 401750,
+       "failures": 100,
+       "failure_rate": 0.0002489110143123833,
+       "failure_rate_low": 0.00020467591105457475,
+       "failure_rate_high": 0.000302703431450759,
+       "bp_converged": 401683,
+       "bp_converged_wrong": 91,
+       "bp_solved": 0.9998332296204107,
+       "bp_solved_within_100": 0.999054138145613,
+       "bp_solved_within_30": 0.9924082140634723,
+       "mean_iterations_cap_100": 2.158088363410081,
+       "mean_iterations": 2.4180410703173614,
+       "decode_ms_per_shot": 0.17594390861244721,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 36.7
+    }
+   ]
+  },
+  "[[null, 0, 4, 2, 3, 1, 5], [2, 4, 0, 5, 1, 3, null]]": {
+   "family": 3,
+   "sx": [
+    null,
+    0,
+    4,
+    2,
+    3,
+    1,
+    5
+   ],
+   "sz": [
+    2,
+    4,
+    0,
+    5,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 5,
+     "found": {
+      "5": 35,
+      "6": 82,
+      "7": 82,
+      "8": 49,
+      "9": 27,
+      "10": 9,
+      "11": 6,
+      "12": 5,
+      "13": 1,
+      "14": 4
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 5,
+     "found": {
+      "5": 40,
+      "6": 89,
+      "7": 60,
+      "8": 61,
+      "9": 24,
+      "10": 16,
+      "11": 5,
+      "12": 3,
+      "13": 1,
+      "14": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 5
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 19500,
+       "failures": 403,
+       "failure_rate": 0.020666666666666667,
+       "failure_rate_low": 0.018762223369278307,
+       "failure_rate_high": 0.02275993501412447,
+       "bp_converged": 19082,
+       "bp_converged_wrong": 209,
+       "bp_solved": 0.9785641025641025,
+       "bp_solved_within_100": 0.9557948717948718,
+       "bp_solved_within_30": 0.8972307692307693,
+       "mean_iterations_cap_100": 12.417641025641025,
+       "mean_iterations": 36.38753846153846,
+       "decode_ms_per_shot": 2.2746344589744787,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 20250,
+       "failures": 402,
+       "failure_rate": 0.019851851851851853,
+       "failure_rate_low": 0.01801967083789942,
+       "failure_rate_high": 0.021866174818166145,
+       "bp_converged": 19831,
+       "bp_converged_wrong": 205,
+       "bp_solved": 0.9793086419753086,
+       "bp_solved_within_100": 0.9552592592592593,
+       "bp_solved_within_30": 0.8956543209876543,
+       "mean_iterations_cap_100": 12.466222222222223,
+       "mean_iterations": 35.97343209876543,
+       "decode_ms_per_shot": 2.0872472152592914,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 22.7
+    }
+   ]
+  },
+  "[[null, 0, 3, 1, 4, 2, 5], [2, 5, 1, 4, 0, 3, null]]": {
+   "family": 4,
+   "sx": [
+    null,
+    0,
+    3,
+    1,
+    4,
+    2,
+    5
+   ],
+   "sz": [
+    2,
+    5,
+    1,
+    4,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 3,
+     "found": {
+      "3": 237,
+      "4": 21,
+      "5": 8,
+      "6": 12,
+      "7": 9,
+      "8": 6,
+      "9": 2,
+      "10": 4,
+      "11": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 3,
+     "found": {
+      "3": 237,
+      "4": 15,
+      "5": 4,
+      "6": 15,
+      "7": 5,
+      "8": 11,
+      "9": 7,
+      "10": 4,
+      "11": 1,
+      "12": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 3
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 15500,
+       "failures": 404,
+       "failure_rate": 0.026064516129032256,
+       "failure_rate_low": 0.023671208705890442,
+       "failure_rate_high": 0.028692690574401478,
+       "bp_converged": 15158,
+       "bp_converged_wrong": 253,
+       "bp_solved": 0.9779354838709677,
+       "bp_solved_within_100": 0.9559354838709677,
+       "bp_solved_within_30": 0.8932903225806451,
+       "mean_iterations_cap_100": 12.610129032258065,
+       "mean_iterations": 36.950322580645164,
+       "decode_ms_per_shot": 2.200108150838611,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 15500,
+       "failures": 400,
+       "failure_rate": 0.025806451612903226,
+       "failure_rate_low": 0.02342530789444318,
+       "failure_rate_high": 0.028422590241977408,
+       "bp_converged": 15200,
+       "bp_converged_wrong": 279,
+       "bp_solved": 0.9806451612903225,
+       "bp_solved_within_100": 0.958258064516129,
+       "bp_solved_within_30": 0.9005161290322581,
+       "mean_iterations_cap_100": 12.301806451612903,
+       "mean_iterations": 34.1976129032258,
+       "decode_ms_per_shot": 1.8133848776774504,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 16.3
+    }
+   ]
+  },
+  "[[null, 0, 5, 2, 4, 1, 3], [0, 4, 1, 5, 2, 3, null]]": {
+   "family": 4,
+   "sx": [
+    null,
+    0,
+    5,
+    2,
+    4,
+    1,
+    3
+   ],
+   "sz": [
+    0,
+    4,
+    1,
+    5,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 3,
+     "found": {
+      "3": 237,
+      "4": 29,
+      "5": 5,
+      "6": 12,
+      "7": 8,
+      "8": 3,
+      "9": 2,
+      "10": 2,
+      "11": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 3,
+     "found": {
+      "3": 225,
+      "4": 25,
+      "5": 3,
+      "6": 12,
+      "7": 13,
+      "8": 11,
+      "9": 8,
+      "10": 1,
+      "11": 1,
+      "13": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 3
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 14750,
+       "failures": 401,
+       "failure_rate": 0.027186440677966103,
+       "failure_rate_low": 0.024682480184204186,
+       "failure_rate_high": 0.02993662322273493,
+       "bp_converged": 14459,
+       "bp_converged_wrong": 266,
+       "bp_solved": 0.980271186440678,
+       "bp_solved_within_100": 0.9565423728813559,
+       "bp_solved_within_30": 0.895593220338983,
+       "mean_iterations_cap_100": 12.417830508474577,
+       "mean_iterations": 34.68745762711865,
+       "decode_ms_per_shot": 1.8816809442033462,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 15000,
+       "failures": 404,
+       "failure_rate": 0.026933333333333333,
+       "failure_rate_low": 0.024461201604778198,
+       "failure_rate_high": 0.029647714074523563,
+       "bp_converged": 14709,
+       "bp_converged_wrong": 267,
+       "bp_solved": 0.9806,
+       "bp_solved_within_100": 0.9573333333333334,
+       "bp_solved_within_30": 0.8988666666666667,
+       "mean_iterations_cap_100": 12.249066666666666,
+       "mean_iterations": 34.17933333333333,
+       "decode_ms_per_shot": 1.8535293252001792,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 14.6
+    }
+   ]
+  },
+  "[[null, 0, 3, 2, 5, 1, 4], [1, 4, 2, 5, 0, 3, null]]": {
+   "family": 5,
+   "sx": [
+    null,
+    0,
+    3,
+    2,
+    5,
+    1,
+    4
+   ],
+   "sz": [
+    1,
+    4,
+    2,
+    5,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 4,
+     "found": {
+      "4": 208,
+      "5": 53,
+      "6": 26,
+      "7": 6,
+      "8": 3,
+      "9": 4
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 4,
+     "found": {
+      "4": 217,
+      "5": 54,
+      "6": 15,
+      "7": 9,
+      "8": 1,
+      "9": 1,
+      "10": 2,
+      "11": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 4
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 16500,
+       "failures": 402,
+       "failure_rate": 0.024363636363636365,
+       "failure_rate_low": 0.02211952263667732,
+       "failure_rate_high": 0.026829177888902125,
+       "bp_converged": 16146,
+       "bp_converged_wrong": 228,
+       "bp_solved": 0.9785454545454545,
+       "bp_solved_within_100": 0.9547272727272728,
+       "bp_solved_within_30": 0.8955151515151515,
+       "mean_iterations_cap_100": 12.566242424242425,
+       "mean_iterations": 36.588242424242424,
+       "decode_ms_per_shot": 2.1168341948485687,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 17000,
+       "failures": 400,
+       "failure_rate": 0.023529411764705882,
+       "failure_rate_low": 0.0213561815170339,
+       "failure_rate_high": 0.02591793564481969,
+       "bp_converged": 16662,
+       "bp_converged_wrong": 257,
+       "bp_solved": 0.9801176470588235,
+       "bp_solved_within_100": 0.9551764705882353,
+       "bp_solved_within_30": 0.8943529411764706,
+       "mean_iterations_cap_100": 12.712,
+       "mean_iterations": 35.501294117647056,
+       "decode_ms_per_shot": 2.058841850705769,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 18.4
+    }
+   ]
+  },
+  "[[null, 0, 5, 1, 3, 2, 4], [1, 5, 0, 4, 2, 3, null]]": {
+   "family": 5,
+   "sx": [
+    null,
+    0,
+    5,
+    1,
+    3,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    0,
+    4,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 4,
+     "found": {
+      "4": 207,
+      "5": 65,
+      "6": 17,
+      "7": 6,
+      "9": 2,
+      "10": 1,
+      "14": 1,
+      "16": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 4,
+     "found": {
+      "4": 208,
+      "5": 58,
+      "6": 25,
+      "7": 3,
+      "8": 2,
+      "12": 2,
+      "16": 1,
+      "22": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 4
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7344.0,
+     "connections_to_store": 204.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 15500,
+       "failures": 401,
+       "failure_rate": 0.025870967741935483,
+       "failure_rate_low": 0.02348677699256184,
+       "failure_rate_high": 0.028490121429826584,
+       "bp_converged": 15159,
+       "bp_converged_wrong": 228,
+       "bp_solved": 0.978,
+       "bp_solved_within_100": 0.9532258064516129,
+       "bp_solved_within_30": 0.8981290322580645,
+       "mean_iterations_cap_100": 12.523225806451613,
+       "mean_iterations": 37.24232258064516,
+       "decode_ms_per_shot": 2.1822232145161777,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 17250,
+       "failures": 403,
+       "failure_rate": 0.02336231884057971,
+       "failure_rate_low": 0.021212029299977193,
+       "failure_rate_high": 0.02572485691787241,
+       "bp_converged": 16881,
+       "bp_converged_wrong": 242,
+       "bp_solved": 0.9786086956521739,
+       "bp_solved_within_100": 0.9546086956521739,
+       "bp_solved_within_30": 0.8964637681159421,
+       "mean_iterations_cap_100": 12.641855072463768,
+       "mean_iterations": 36.53565217391304,
+       "decode_ms_per_shot": 2.0219363299709032,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 18.1
+    }
+   ]
+  },
+  "[[null, 1, 4, 3, 5, 0, 2], [3, 5, 0, 1, 2, 4, null]]": {
+   "family": 6,
+   "sx": [
+    null,
+    1,
+    4,
+    3,
+    5,
+    0,
+    2
+   ],
+   "sz": [
+    3,
+    5,
+    0,
+    1,
+    2,
+    4,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 93,
+      "7": 63,
+      "8": 67,
+      "9": 33,
+      "10": 23,
+      "11": 12,
+      "12": 4,
+      "13": 2,
+      "14": 1,
+      "15": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 68,
+      "7": 52,
+      "8": 80,
+      "9": 39,
+      "10": 30,
+      "11": 10,
+      "12": 10,
+      "13": 3,
+      "14": 5,
+      "15": 1,
+      "16": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 24000,
+       "failures": 403,
+       "failure_rate": 0.016791666666666667,
+       "failure_rate_low": 0.015241667297626956,
+       "failure_rate_high": 0.018496332373225732,
+       "bp_converged": 23545,
+       "bp_converged_wrong": 212,
+       "bp_solved": 0.9810416666666667,
+       "bp_solved_within_100": 0.952125,
+       "bp_solved_within_30": 0.872625,
+       "mean_iterations_cap_100": 15.116791666666666,
+       "mean_iterations": 37.974,
+       "decode_ms_per_shot": 2.2950120547083466,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 24000,
+       "failures": 404,
+       "failure_rate": 0.016833333333333332,
+       "failure_rate_low": 0.015281348841261616,
+       "failure_rate_high": 0.018539970826170288,
+       "bp_converged": 23522,
+       "bp_converged_wrong": 192,
+       "bp_solved": 0.9800833333333333,
+       "bp_solved_within_100": 0.9506666666666667,
+       "bp_solved_within_30": 0.8685,
+       "mean_iterations_cap_100": 15.458541666666667,
+       "mean_iterations": 38.887458333333335,
+       "decode_ms_per_shot": 2.266599156208372,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 28.4
+    },
+    {
+     "p": 0.001,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 371000,
+       "failures": 100,
+       "failure_rate": 0.00026954177897574127,
+       "failure_rate_low": 0.0002216406558970481,
+       "failure_rate_high": 0.00032779192981664124,
+       "bp_converged": 370934,
+       "bp_converged_wrong": 83,
+       "bp_solved": 0.999822102425876,
+       "bp_solved_within_100": 0.9988894878706199,
+       "bp_solved_within_30": 0.9907061994609164,
+       "mean_iterations_cap_100": 3.1707762803234503,
+       "mean_iterations": 3.422876010781671,
+       "decode_ms_per_shot": 0.22665350540154702,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 385750,
+       "failures": 100,
+       "failure_rate": 0.0002592352559948153,
+       "failure_rate_low": 0.00021316556152998695,
+       "failure_rate_high": 0.00031525846959442537,
+       "bp_converged": 385696,
+       "bp_converged_wrong": 88,
+       "bp_solved": 0.9998600129617627,
+       "bp_solved_within_100": 0.9989967595593001,
+       "bp_solved_within_30": 0.9894906027219702,
+       "mean_iterations_cap_100": 3.2967077122488657,
+       "mean_iterations": 3.536744005184705,
+       "decode_ms_per_shot": 0.22357428859368186,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 44.9
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 1, 0, 2, 3, null]]": {
+   "family": 6,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    1,
+    0,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 74,
+      "7": 47,
+      "8": 82,
+      "9": 41,
+      "10": 26,
+      "11": 13,
+      "12": 12,
+      "14": 2,
+      "15": 1,
+      "16": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 93,
+      "7": 52,
+      "8": 67,
+      "9": 41,
+      "10": 24,
+      "11": 12,
+      "12": 7,
+      "13": 3,
+      "17": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 23000,
+       "failures": 400,
+       "failure_rate": 0.017391304347826087,
+       "failure_rate_low": 0.01578065636529523,
+       "failure_rate_high": 0.019163141891427246,
+       "bp_converged": 22576,
+       "bp_converged_wrong": 212,
+       "bp_solved": 0.9815652173913043,
+       "bp_solved_within_100": 0.954391304347826,
+       "bp_solved_within_30": 0.8756086956521739,
+       "mean_iterations_cap_100": 14.89895652173913,
+       "mean_iterations": 36.50556521739131,
+       "decode_ms_per_shot": 1.9698838695651077,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 22250,
+       "failures": 404,
+       "failure_rate": 0.018157303370786516,
+       "failure_rate_low": 0.016484226060924898,
+       "failure_rate_high": 0.01999673819650021,
+       "bp_converged": 21812,
+       "bp_converged_wrong": 200,
+       "bp_solved": 0.980314606741573,
+       "bp_solved_within_100": 0.9527640449438203,
+       "bp_solved_within_30": 0.866561797752809,
+       "mean_iterations_cap_100": 15.328898876404494,
+       "mean_iterations": 38.249078651685394,
+       "decode_ms_per_shot": 2.004146488853897,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 23.5
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 0, 2, 1, 3, null]]": {
+   "family": 7,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    0,
+    2,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 78,
+      "7": 68,
+      "8": 77,
+      "9": 26,
+      "10": 27,
+      "11": 10,
+      "12": 8,
+      "13": 3,
+      "14": 1,
+      "15": 1,
+      "17": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 91,
+      "7": 59,
+      "8": 69,
+      "9": 28,
+      "10": 23,
+      "11": 11,
+      "12": 9,
+      "13": 4,
+      "14": 5,
+      "15": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 23750,
+       "failures": 403,
+       "failure_rate": 0.01696842105263158,
+       "failure_rate_low": 0.015402227417738616,
+       "failure_rate_high": 0.018690851657100386,
+       "bp_converged": 23295,
+       "bp_converged_wrong": 213,
+       "bp_solved": 0.9808421052631578,
+       "bp_solved_within_100": 0.9504421052631579,
+       "bp_solved_within_30": 0.8668631578947369,
+       "mean_iterations_cap_100": 15.47242105263158,
+       "mean_iterations": 38.478021052631576,
+       "decode_ms_per_shot": 2.1737089038316824,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 23000,
+       "failures": 401,
+       "failure_rate": 0.017434782608695652,
+       "failure_rate_low": 0.01582205715104567,
+       "failure_rate_high": 0.019208683105833853,
+       "bp_converged": 22565,
+       "bp_converged_wrong": 209,
+       "bp_solved": 0.9810869565217392,
+       "bp_solved_within_100": 0.953695652173913,
+       "bp_solved_within_30": 0.8684782608695653,
+       "mean_iterations_cap_100": 15.231565217391305,
+       "mean_iterations": 37.54860869565218,
+       "decode_ms_per_shot": 2.133052687391287,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 26.3
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [5, 4, 0, 2, 1, 3, null]]": {
+   "family": 7,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    5,
+    4,
+    0,
+    2,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 78,
+      "7": 68,
+      "8": 77,
+      "9": 26,
+      "10": 27,
+      "11": 10,
+      "12": 8,
+      "13": 3,
+      "14": 1,
+      "15": 1,
+      "17": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 80,
+      "7": 54,
+      "8": 82,
+      "9": 37,
+      "10": 24,
+      "11": 10,
+      "12": 6,
+      "13": 1,
+      "14": 4,
+      "15": 1,
+      "16": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 22000,
+       "failures": 401,
+       "failure_rate": 0.018227272727272727,
+       "failure_rate_low": 0.016541828320521115,
+       "failure_rate_high": 0.020080940314570316,
+       "bp_converged": 21583,
+       "bp_converged_wrong": 214,
+       "bp_solved": 0.9810454545454546,
+       "bp_solved_within_100": 0.9517272727272728,
+       "bp_solved_within_30": 0.8685454545454545,
+       "mean_iterations_cap_100": 15.317818181818183,
+       "mean_iterations": 38.20945454545455,
+       "decode_ms_per_shot": 2.042644881727235,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 23000,
+       "failures": 402,
+       "failure_rate": 0.017478260869565217,
+       "failure_rate_low": 0.015863460650887486,
+       "failure_rate_high": 0.01925422160614909,
+       "bp_converged": 22557,
+       "bp_converged_wrong": 197,
+       "bp_solved": 0.9807391304347826,
+       "bp_solved_within_100": 0.9531304347826087,
+       "bp_solved_within_30": 0.8722173913043478,
+       "mean_iterations_cap_100": 15.071826086956522,
+       "mean_iterations": 37.321695652173915,
+       "decode_ms_per_shot": 2.1918266545652765,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 25.0
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 1, 2, 0, 3, null]]": {
+   "family": 8,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    1,
+    2,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 91,
+      "7": 66,
+      "8": 67,
+      "9": 36,
+      "10": 23,
+      "11": 7,
+      "12": 7,
+      "13": 2,
+      "14": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 69,
+      "7": 78,
+      "8": 66,
+      "9": 52,
+      "10": 16,
+      "11": 9,
+      "12": 2,
+      "13": 3,
+      "14": 2,
+      "16": 2,
+      "18": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 23500,
+       "failures": 400,
+       "failure_rate": 0.01702127659574468,
+       "failure_rate_low": 0.015444641719151931,
+       "failure_rate_high": 0.01875579298765787,
+       "bp_converged": 23058,
+       "bp_converged_wrong": 222,
+       "bp_solved": 0.9811914893617021,
+       "bp_solved_within_100": 0.9526382978723404,
+       "bp_solved_within_30": 0.8715744680851064,
+       "mean_iterations_cap_100": 15.09459574468085,
+       "mean_iterations": 37.39476595744681,
+       "decode_ms_per_shot": 2.049080745234007,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 22000,
+       "failures": 404,
+       "failure_rate": 0.018363636363636363,
+       "failure_rate_low": 0.016671700300831992,
+       "failure_rate_high": 0.020223747992160628,
+       "bp_converged": 21574,
+       "bp_converged_wrong": 214,
+       "bp_solved": 0.9806363636363636,
+       "bp_solved_within_100": 0.9530909090909091,
+       "bp_solved_within_30": 0.8701363636363636,
+       "mean_iterations_cap_100": 15.210318181818181,
+       "mean_iterations": 37.951727272727275,
+       "decode_ms_per_shot": 1.9840372424546744,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 23.9
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [5, 4, 1, 2, 0, 3, null]]": {
+   "family": 8,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    5,
+    4,
+    1,
+    2,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 91,
+      "7": 66,
+      "8": 67,
+      "9": 36,
+      "10": 23,
+      "11": 7,
+      "12": 7,
+      "13": 2,
+      "14": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 86,
+      "7": 62,
+      "8": 78,
+      "9": 26,
+      "10": 20,
+      "11": 15,
+      "12": 5,
+      "13": 4,
+      "14": 3,
+      "16": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 24500,
+       "failures": 403,
+       "failure_rate": 0.016448979591836735,
+       "failure_rate_low": 0.014930384516286057,
+       "failure_rate_high": 0.01811919249371224,
+       "bp_converged": 24030,
+       "bp_converged_wrong": 222,
+       "bp_solved": 0.9808163265306122,
+       "bp_solved_within_100": 0.9535918367346938,
+       "bp_solved_within_30": 0.8719591836734694,
+       "mean_iterations_cap_100": 15.047020408163265,
+       "mean_iterations": 37.62926530612245,
+       "decode_ms_per_shot": 1.8898287988980027,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 22000,
+       "failures": 400,
+       "failure_rate": 0.01818181818181818,
+       "failure_rate_low": 0.016498543328383707,
+       "failure_rate_high": 0.020033332087407325,
+       "bp_converged": 21565,
+       "bp_converged_wrong": 209,
+       "bp_solved": 0.9802272727272727,
+       "bp_solved_within_100": 0.9552272727272727,
+       "bp_solved_within_30": 0.8724545454545455,
+       "mean_iterations_cap_100": 14.985727272727273,
+       "mean_iterations": 37.595681818181816,
+       "decode_ms_per_shot": 2.123177464636352,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 24.0
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 2, 0, 1, 3, null]]": {
+   "family": 9,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    2,
+    0,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 88,
+      "7": 74,
+      "8": 63,
+      "9": 35,
+      "10": 17,
+      "11": 9,
+      "12": 6,
+      "13": 6,
+      "18": 1,
+      "20": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 84,
+      "7": 65,
+      "8": 80,
+      "9": 32,
+      "10": 19,
+      "11": 3,
+      "12": 8,
+      "13": 3,
+      "14": 6
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 21250,
+       "failures": 400,
+       "failure_rate": 0.018823529411764704,
+       "failure_rate_low": 0.017081336207378724,
+       "failure_rate_high": 0.020739666467262444,
+       "bp_converged": 20808,
+       "bp_converged_wrong": 189,
+       "bp_solved": 0.9792,
+       "bp_solved_within_100": 0.9502588235294117,
+       "bp_solved_within_30": 0.8684235294117647,
+       "mean_iterations_cap_100": 15.349129411764705,
+       "mean_iterations": 39.52945882352941,
+       "decode_ms_per_shot": 2.1637426474353134,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 22250,
+       "failures": 403,
+       "failure_rate": 0.0181123595505618,
+       "failure_rate_low": 0.016441419624726075,
+       "failure_rate_high": 0.019949672509227107,
+       "bp_converged": 21816,
+       "bp_converged_wrong": 210,
+       "bp_solved": 0.9804943820224719,
+       "bp_solved_within_100": 0.9506067415730337,
+       "bp_solved_within_30": 0.8680898876404495,
+       "mean_iterations_cap_100": 15.409258426966293,
+       "mean_iterations": 38.3125393258427,
+       "decode_ms_per_shot": 2.2115566809886915,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 24.9
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [5, 4, 2, 0, 1, 3, null]]": {
+   "family": 9,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    5,
+    4,
+    2,
+    0,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 88,
+      "7": 74,
+      "8": 63,
+      "9": 35,
+      "10": 17,
+      "11": 9,
+      "12": 6,
+      "13": 6,
+      "18": 1,
+      "20": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 102,
+      "7": 58,
+      "8": 75,
+      "9": 33,
+      "10": 13,
+      "11": 9,
+      "12": 5,
+      "13": 2,
+      "14": 2,
+      "18": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 21250,
+       "failures": 401,
+       "failure_rate": 0.018870588235294118,
+       "failure_rate_low": 0.01712615088353736,
+       "failure_rate_high": 0.02078895242653906,
+       "bp_converged": 20824,
+       "bp_converged_wrong": 207,
+       "bp_solved": 0.9799529411764706,
+       "bp_solved_within_100": 0.9500705882352941,
+       "bp_solved_within_30": 0.8679058823529412,
+       "mean_iterations_cap_100": 15.426776470588235,
+       "mean_iterations": 39.039435294117645,
+       "decode_ms_per_shot": 2.0709025514822907,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 22500,
+       "failures": 401,
+       "failure_rate": 0.017822222222222222,
+       "failure_rate_low": 0.016173938869805973,
+       "failure_rate_high": 0.019635129391676987,
+       "bp_converged": 22068,
+       "bp_converged_wrong": 206,
+       "bp_solved": 0.9808,
+       "bp_solved_within_100": 0.9515555555555556,
+       "bp_solved_within_30": 0.8690666666666667,
+       "mean_iterations_cap_100": 15.2808,
+       "mean_iterations": 38.26804444444444,
+       "decode_ms_per_shot": 2.109566603777724,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 24.0
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 0, 1, 2, 3, null]]": {
+   "family": 10,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    0,
+    1,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 69,
+      "7": 65,
+      "8": 79,
+      "9": 39,
+      "10": 26,
+      "11": 6,
+      "12": 10,
+      "13": 3,
+      "14": 2,
+      "15": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 92,
+      "7": 46,
+      "8": 81,
+      "9": 37,
+      "10": 28,
+      "11": 7,
+      "12": 5,
+      "13": 2,
+      "14": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 23500,
+       "failures": 402,
+       "failure_rate": 0.017106382978723404,
+       "failure_rate_low": 0.015525682149315862,
+       "failure_rate_high": 0.018844937502920052,
+       "bp_converged": 23061,
+       "bp_converged_wrong": 204,
+       "bp_solved": 0.9813191489361702,
+       "bp_solved_within_100": 0.9519148936170213,
+       "bp_solved_within_30": 0.8701702127659574,
+       "mean_iterations_cap_100": 15.27727659574468,
+       "mean_iterations": 37.58859574468085,
+       "decode_ms_per_shot": 2.0871954514893543,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 23000,
+       "failures": 401,
+       "failure_rate": 0.017434782608695652,
+       "failure_rate_low": 0.01582205715104567,
+       "failure_rate_high": 0.019208683105833853,
+       "bp_converged": 22543,
+       "bp_converged_wrong": 203,
+       "bp_solved": 0.9801304347826088,
+       "bp_solved_within_100": 0.9517826086956521,
+       "bp_solved_within_30": 0.8673913043478261,
+       "mean_iterations_cap_100": 15.322782608695652,
+       "mean_iterations": 38.258478260869566,
+       "decode_ms_per_shot": 2.176261587608659,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 25.9
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [5, 4, 0, 1, 2, 3, null]]": {
+   "family": 10,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    5,
+    4,
+    0,
+    1,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 69,
+      "7": 65,
+      "8": 79,
+      "9": 39,
+      "10": 26,
+      "11": 6,
+      "12": 10,
+      "13": 3,
+      "14": 2,
+      "15": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 73,
+      "7": 46,
+      "8": 74,
+      "9": 49,
+      "10": 29,
+      "11": 15,
+      "12": 7,
+      "13": 2,
+      "14": 4,
+      "16": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 24500,
+       "failures": 401,
+       "failure_rate": 0.01636734693877551,
+       "failure_rate_low": 0.014852650492334906,
+       "failure_rate_high": 0.018033686807527493,
+       "bp_converged": 24050,
+       "bp_converged_wrong": 205,
+       "bp_solved": 0.9816326530612245,
+       "bp_solved_within_100": 0.9531836734693877,
+       "bp_solved_within_30": 0.8726122448979592,
+       "mean_iterations_cap_100": 15.079469387755102,
+       "mean_iterations": 36.936571428571426,
+       "decode_ms_per_shot": 1.8984360907347486,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 24250,
+       "failures": 400,
+       "failure_rate": 0.016494845360824743,
+       "failure_rate_low": 0.014966619539880715,
+       "failure_rate_high": 0.018176237301404174,
+       "bp_converged": 23759,
+       "bp_converged_wrong": 200,
+       "bp_solved": 0.9797525773195876,
+       "bp_solved_within_100": 0.9527835051546392,
+       "bp_solved_within_30": 0.8692783505154639,
+       "mean_iterations_cap_100": 15.352618556701032,
+       "mean_iterations": 39.14367010309278,
+       "decode_ms_per_shot": 2.211687028948328,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 25.9
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 2, 1, 0, 3, null]]": {
+   "family": 11,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    2,
+    1,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 86,
+      "7": 73,
+      "8": 75,
+      "9": 25,
+      "10": 25,
+      "11": 5,
+      "12": 6,
+      "13": 3,
+      "15": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 75,
+      "7": 78,
+      "8": 83,
+      "9": 24,
+      "10": 17,
+      "11": 9,
+      "12": 6,
+      "13": 3,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 23750,
+       "failures": 403,
+       "failure_rate": 0.01696842105263158,
+       "failure_rate_low": 0.015402227417738616,
+       "failure_rate_high": 0.018690851657100386,
+       "bp_converged": 23266,
+       "bp_converged_wrong": 223,
+       "bp_solved": 0.979621052631579,
+       "bp_solved_within_100": 0.9517052631578947,
+       "bp_solved_within_30": 0.8677473684210526,
+       "mean_iterations_cap_100": 15.412168421052632,
+       "mean_iterations": 39.141389473684214,
+       "decode_ms_per_shot": 2.00629831027369,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 21500,
+       "failures": 400,
+       "failure_rate": 0.018604651162790697,
+       "failure_rate_low": 0.016882550354564287,
+       "failure_rate_high": 0.020498751784491644,
+       "bp_converged": 21064,
+       "bp_converged_wrong": 201,
+       "bp_solved": 0.9797209302325581,
+       "bp_solved_within_100": 0.9518604651162791,
+       "bp_solved_within_30": 0.867906976744186,
+       "mean_iterations_cap_100": 15.481720930232559,
+       "mean_iterations": 39.07646511627907,
+       "decode_ms_per_shot": 2.21148666660452,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 25.0
+    }
+   ]
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [5, 4, 2, 1, 0, 3, null]]": {
+   "family": 11,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    5,
+    4,
+    2,
+    1,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 300,
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 86,
+      "7": 73,
+      "8": 75,
+      "9": 25,
+      "10": 25,
+      "11": 5,
+      "12": 6,
+      "13": 3,
+      "15": 2
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 6,
+     "found": {
+      "6": 89,
+      "7": 69,
+      "8": 79,
+      "9": 32,
+      "10": 17,
+      "11": 6,
+      "12": 3,
+      "13": 4,
+      "14": 1
+     },
+     "trials": 300,
+     "failed_trials": 0
+    },
+    "bound": 6
+   },
+   "runs": [
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 6,
+     "connections": 7776.0,
+     "connections_to_store": 216.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 22750,
+       "failures": 403,
+       "failure_rate": 0.017714285714285714,
+       "failure_rate_low": 0.0160797838650326,
+       "failure_rate_high": 0.0195116390795659,
+       "bp_converged": 22295,
+       "bp_converged_wrong": 211,
+       "bp_solved": 0.98,
+       "bp_solved_within_100": 0.9519560439560439,
+       "bp_solved_within_30": 0.8691428571428571,
+       "mean_iterations_cap_100": 15.362769230769231,
+       "mean_iterations": 38.63683516483516,
+       "decode_ms_per_shot": 2.219912132307709,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 22500,
+       "failures": 400,
+       "failure_rate": 0.017777777777777778,
+       "failure_rate_low": 0.016131616942262714,
+       "failure_rate_high": 0.019588577604431924,
+       "bp_converged": 22036,
+       "bp_converged_wrong": 208,
+       "bp_solved": 0.9793777777777778,
+       "bp_solved_within_100": 0.9509333333333333,
+       "bp_solved_within_30": 0.8708888888888889,
+       "mean_iterations_cap_100": 15.4232,
+       "mean_iterations": 39.370222222222225,
+       "decode_ms_per_shot": 2.172956200311051,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 25.7
+    }
+   ]
+  }
+ },
+ "bb144": {
+  "[[null, 1, 4, 3, 5, 0, 2], [3, 5, 0, 1, 2, 4, null]]": {
+   "family": 14,
+   "sx": [
+    null,
+    1,
+    4,
+    3,
+    5,
+    0,
+    2
+   ],
+   "sz": [
+    3,
+    5,
+    0,
+    1,
+    2,
+    4,
+    null
+   ],
+   "distance": {
+    "trials": 6000,
+    "rounds": 4,
+    "bases": "XZ",
+    "X": {
+     "bound": 11,
+     "found": {
+      "11": 16,
+      "12": 67,
+      "13": 127,
+      "14": 227,
+      "15": 313,
+      "16": 423,
+      "17": 413,
+      "18": 486,
+      "19": 423,
+      "20": 469,
+      "21": 371,
+      "22": 474,
+      "23": 304,
+      "24": 359,
+      "25": 219,
+      "26": 282,
+      "27": 157,
+      "28": 210,
+      "29": 111,
+      "30": 113,
+      "31": 65,
+      "32": 105,
+      "33": 39,
+      "34": 65,
+      "35": 31,
+      "36": 40,
+      "37": 15,
+      "38": 13,
+      "39": 13,
+      "40": 16,
+      "41": 6,
+      "42": 9,
+      "43": 3,
+      "44": 9,
+      "45": 1,
+      "46": 2,
+      "49": 1,
+      "50": 1,
+      "52": 1,
+      "63": 1
+     },
+     "trials": 6000,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 10,
+     "found": {
+      "10": 3,
+      "11": 4,
+      "12": 43,
+      "13": 126,
+      "14": 208,
+      "15": 322,
+      "16": 364,
+      "17": 398,
+      "18": 401,
+      "19": 399,
+      "20": 398,
+      "21": 332,
+      "22": 417,
+      "23": 257,
+      "24": 386,
+      "25": 232,
+      "26": 296,
+      "27": 180,
+      "28": 246,
+      "29": 129,
+      "30": 153,
+      "31": 80,
+      "32": 130,
+      "33": 73,
+      "34": 76,
+      "35": 42,
+      "36": 76,
+      "37": 29,
+      "38": 37,
+      "39": 21,
+      "40": 28,
+      "41": 17,
+      "42": 24,
+      "43": 11,
+      "44": 11,
+      "45": 3,
+      "46": 10,
+      "47": 5,
+      "48": 9,
+      "49": 3,
+      "50": 3,
+      "51": 2,
+      "53": 3,
+      "54": 3,
+      "55": 1,
+      "57": 2,
+      "59": 3,
+      "62": 1,
+      "63": 1,
+      "66": 1,
+      "70": 1
+     },
+     "trials": 6000,
+     "failed_trials": 0
+    },
+    "bound": 10
+   },
+   "runs": [
+    {
+     "p": 0.004,
+     "seed": 1,
+     "rounds": 12,
+     "connections": 30672.0,
+     "connections_to_store": 426.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 15250,
+       "failures": 305,
+       "failure_rate": 0.02,
+       "failure_rate_low": 0.01789585278663826,
+       "failure_rate_high": 0.022345918178126443,
+       "bp_converged": 12949,
+       "bp_converged_wrong": 4,
+       "bp_solved": 0.8491147540983607,
+       "bp_solved_within_100": 0.6640655737704918,
+       "bp_solved_within_30": 0.3220983606557377,
+       "mean_iterations_cap_100": 58.23081967213115,
+       "mean_iterations": 229.5950819672131,
+       "decode_ms_per_shot": 139.10848747304917,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 12000,
+       "failures": 300,
+       "failure_rate": 0.025,
+       "failure_rate_low": 0.022354898085453802,
+       "failure_rate_high": 0.02794913125128786,
+       "bp_converged": 10044,
+       "bp_converged_wrong": 3,
+       "bp_solved": 0.837,
+       "bp_solved_within_100": 0.6531666666666667,
+       "bp_solved_within_30": 0.3105,
+       "mean_iterations_cap_100": 59.01,
+       "mean_iterations": 240.91583333333332,
+       "decode_ms_per_shot": 181.4921423324996,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 1115.2
+    },
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 12,
+     "connections": 30672.0,
+     "connections_to_store": 426.0,
+     "largest_row": 35,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 44750,
+       "failures": 120,
+       "failure_rate": 0.002681564245810056,
+       "failure_rate_low": 0.0022432268794453226,
+       "failure_rate_high": 0.0032052796907705403,
+       "bp_converged": 42886,
+       "bp_converged_wrong": 3,
+       "bp_solved": 0.9583463687150838,
+       "bp_solved_within_100": 0.8766480446927374,
+       "bp_solved_within_30": 0.6115977653631285,
+       "mean_iterations_cap_100": 35.04661452513967,
+       "mean_iterations": 86.67602234636871,
+       "decode_ms_per_shot": 38.84075415121748,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 49000,
+       "failures": 120,
+       "failure_rate": 0.0024489795918367346,
+       "failure_rate_low": 0.0020486257207352992,
+       "failure_rate_high": 0.002927343346963262,
+       "bp_converged": 47032,
+       "bp_converged_wrong": 4,
+       "bp_solved": 0.9598367346938775,
+       "bp_solved_within_100": 0.8747959183673469,
+       "bp_solved_within_30": 0.5961836734693877,
+       "mean_iterations_cap_100": 35.90908163265306,
+       "mean_iterations": 86.27991836734694,
+       "decode_ms_per_shot": 38.49746078581647,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 914.9
+    }
+   ]
+  },
+  "[[null, 0, 3, 1, 4, 2, 5], [2, 5, 1, 4, 0, 3, null]]": {
+   "family": 1,
+   "sx": [
+    null,
+    0,
+    3,
+    1,
+    4,
+    2,
+    5
+   ],
+   "sz": [
+    2,
+    5,
+    1,
+    4,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 14,
+      "7": 6,
+      "8": 8,
+      "9": 8,
+      "10": 14,
+      "11": 10,
+      "12": 31,
+      "13": 49,
+      "14": 75,
+      "15": 115,
+      "16": 156,
+      "17": 124,
+      "18": 156,
+      "19": 131,
+      "20": 149,
+      "21": 124,
+      "22": 127,
+      "23": 90,
+      "24": 122,
+      "25": 66,
+      "26": 69,
+      "27": 58,
+      "28": 59,
+      "29": 31,
+      "30": 49,
+      "31": 22,
+      "32": 29,
+      "33": 18,
+      "34": 20,
+      "35": 9,
+      "36": 18,
+      "37": 8,
+      "38": 10,
+      "39": 6,
+      "40": 9,
+      "41": 3,
+      "42": 1,
+      "43": 1,
+      "44": 2,
+      "46": 2,
+      "53": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 6
+   }
+  },
+  "[[null, 0, 5, 1, 4, 2, 3], [0, 5, 1, 4, 2, 3, null]]": {
+   "family": 2,
+   "sx": [
+    null,
+    0,
+    5,
+    1,
+    4,
+    2,
+    3
+   ],
+   "sz": [
+    0,
+    5,
+    1,
+    4,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 6000,
+    "rounds": 4,
+    "bases": "XZ",
+    "X": {
+     "bound": 9,
+     "found": {
+      "9": 1,
+      "10": 35,
+      "11": 128,
+      "12": 303,
+      "13": 403,
+      "14": 616,
+      "15": 504,
+      "16": 635,
+      "17": 478,
+      "18": 579,
+      "19": 330,
+      "20": 446,
+      "21": 257,
+      "22": 326,
+      "23": 154,
+      "24": 199,
+      "25": 115,
+      "26": 122,
+      "27": 59,
+      "28": 83,
+      "29": 38,
+      "30": 44,
+      "31": 33,
+      "32": 24,
+      "33": 16,
+      "34": 21,
+      "35": 7,
+      "36": 6,
+      "37": 7,
+      "38": 5,
+      "39": 5,
+      "40": 7,
+      "41": 1,
+      "42": 2,
+      "43": 2,
+      "44": 2,
+      "45": 2,
+      "46": 3,
+      "51": 1,
+      "52": 1
+     },
+     "trials": 6000,
+     "failed_trials": 0
+    },
+    "Z": {
+     "bound": 9,
+     "found": {
+      "9": 2,
+      "10": 37,
+      "11": 125,
+      "12": 362,
+      "13": 415,
+      "14": 638,
+      "15": 610,
+      "16": 723,
+      "17": 462,
+      "18": 558,
+      "19": 313,
+      "20": 408,
+      "21": 229,
+      "22": 263,
+      "23": 152,
+      "24": 153,
+      "25": 106,
+      "26": 92,
+      "27": 51,
+      "28": 63,
+      "29": 45,
+      "30": 47,
+      "31": 26,
+      "32": 24,
+      "33": 23,
+      "34": 18,
+      "35": 7,
+      "36": 14,
+      "37": 5,
+      "38": 6,
+      "39": 7,
+      "40": 2,
+      "41": 2,
+      "42": 2,
+      "43": 2,
+      "44": 3,
+      "45": 1,
+      "46": 1,
+      "49": 1,
+      "50": 2
+     },
+     "trials": 6000,
+     "failed_trials": 0
+    },
+    "bound": 9
+   },
+   "runs": [
+    {
+     "p": 0.004,
+     "seed": 1,
+     "rounds": 12,
+     "connections": 28944.0,
+     "connections_to_store": 402.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 11000,
+       "failures": 304,
+       "failure_rate": 0.027636363636363636,
+       "failure_rate_low": 0.024733894904990554,
+       "failure_rate_high": 0.03086865030067653,
+       "bp_converged": 8952,
+       "bp_converged_wrong": 4,
+       "bp_solved": 0.8138181818181818,
+       "bp_solved_within_100": 0.651090909090909,
+       "bp_solved_within_30": 0.394,
+       "mean_iterations_cap_100": 54.91254545454545,
+       "mean_iterations": 256.8847272727273,
+       "decode_ms_per_shot": 119.71964261209052,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 10000,
+       "failures": 301,
+       "failure_rate": 0.0301,
+       "failure_rate_low": 0.026927326868572278,
+       "failure_rate_high": 0.03363356805803271,
+       "bp_converged": 8043,
+       "bp_converged_wrong": 2,
+       "bp_solved": 0.8043,
+       "bp_solved_within_100": 0.6435,
+       "bp_solved_within_30": 0.3853,
+       "mean_iterations_cap_100": 55.7526,
+       "mean_iterations": 264.6389,
+       "decode_ms_per_shot": 126.30607721209971,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 668.2
+    },
+    {
+     "p": 0.003,
+     "seed": 1,
+     "rounds": 12,
+     "connections": 28944.0,
+     "connections_to_store": 402.0,
+     "largest_row": 33,
+     "pattern_kept": 1.0,
+     "bases": {
+      "X": {
+       "shots": 29250,
+       "failures": 101,
+       "failure_rate": 0.003452991452991453,
+       "failure_rate_low": 0.0028428228652766373,
+       "failure_rate_high": 0.004193572655508571,
+       "bp_converged": 27673,
+       "bp_converged_wrong": 1,
+       "bp_solved": 0.9460854700854701,
+       "bp_solved_within_100": 0.8725811965811966,
+       "bp_solved_within_30": 0.6738803418803418,
+       "mean_iterations_cap_100": 31.074529914529915,
+       "mean_iterations": 93.31846153846153,
+       "decode_ms_per_shot": 44.461864342939926,
+       "max_iter": 1000
+      },
+      "Z": {
+       "shots": 30000,
+       "failures": 100,
+       "failure_rate": 0.0033333333333333335,
+       "failure_rate_low": 0.0027416303751878384,
+       "failure_rate_high": 0.004052219649670312,
+       "bp_converged": 28410,
+       "bp_converged_wrong": 1,
+       "bp_solved": 0.947,
+       "bp_solved_within_100": 0.8726333333333334,
+       "bp_solved_within_30": 0.6726333333333333,
+       "mean_iterations_cap_100": 31.253333333333334,
+       "mean_iterations": 92.15126666666667,
+       "decode_ms_per_shot": 82.86404287263306,
+       "max_iter": 1000
+      }
+     },
+     "seconds": 964.0
+    }
+   ]
+  },
+  "[[null, 0, 5, 2, 4, 1, 3], [0, 4, 1, 5, 2, 3, null]]": {
+   "family": 3,
+   "sx": [
+    null,
+    0,
+    5,
+    2,
+    4,
+    1,
+    3
+   ],
+   "sz": [
+    0,
+    4,
+    1,
+    5,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 17,
+      "7": 13,
+      "8": 7,
+      "9": 12,
+      "10": 30,
+      "11": 62,
+      "12": 139,
+      "13": 139,
+      "14": 212,
+      "15": 203,
+      "16": 221,
+      "17": 141,
+      "18": 182,
+      "19": 98,
+      "20": 136,
+      "21": 59,
+      "22": 83,
+      "23": 46,
+      "24": 50,
+      "25": 22,
+      "26": 28,
+      "27": 22,
+      "28": 28,
+      "29": 10,
+      "30": 8,
+      "31": 5,
+      "32": 5,
+      "33": 2,
+      "34": 7,
+      "35": 1,
+      "36": 4,
+      "37": 1,
+      "38": 3,
+      "40": 1,
+      "42": 2,
+      "47": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 6
+   }
+  },
+  "[[null, 1, 3, 0, 4, 2, 5], [2, 5, 1, 3, 0, 4, null]]": {
+   "family": 4,
+   "sx": [
+    null,
+    1,
+    3,
+    0,
+    4,
+    2,
+    5
+   ],
+   "sz": [
+    2,
+    5,
+    1,
+    3,
+    0,
+    4,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 37,
+      "7": 29,
+      "8": 44,
+      "9": 34,
+      "10": 47,
+      "11": 70,
+      "12": 74,
+      "13": 84,
+      "14": 130,
+      "15": 126,
+      "16": 165,
+      "17": 129,
+      "18": 170,
+      "19": 106,
+      "20": 123,
+      "21": 77,
+      "22": 109,
+      "23": 59,
+      "24": 86,
+      "25": 42,
+      "26": 81,
+      "27": 27,
+      "28": 49,
+      "29": 20,
+      "30": 27,
+      "31": 10,
+      "32": 14,
+      "33": 5,
+      "34": 7,
+      "35": 4,
+      "36": 5,
+      "37": 2,
+      "38": 3,
+      "39": 1,
+      "40": 1,
+      "41": 1,
+      "42": 1,
+      "46": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 6
+   }
+  },
+  "[[null, 0, 5, 1, 3, 2, 4], [1, 5, 0, 4, 2, 3, null]]": {
+   "family": 5,
+   "sx": [
+    null,
+    0,
+    5,
+    1,
+    3,
+    2,
+    4
+   ],
+   "sz": [
+    1,
+    5,
+    0,
+    4,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 8,
+     "found": {
+      "8": 2,
+      "9": 14,
+      "10": 22,
+      "11": 54,
+      "12": 110,
+      "13": 133,
+      "14": 214,
+      "15": 193,
+      "16": 224,
+      "17": 143,
+      "18": 197,
+      "19": 114,
+      "20": 142,
+      "21": 70,
+      "22": 107,
+      "23": 43,
+      "24": 53,
+      "25": 38,
+      "26": 37,
+      "27": 15,
+      "28": 27,
+      "29": 5,
+      "30": 13,
+      "31": 4,
+      "32": 7,
+      "33": 1,
+      "34": 7,
+      "35": 4,
+      "36": 1,
+      "37": 1,
+      "38": 1,
+      "39": 1,
+      "41": 1,
+      "43": 1,
+      "50": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 8
+   }
+  },
+  "[[null, 0, 3, 2, 5, 1, 4], [1, 4, 2, 5, 0, 3, null]]": {
+   "family": 6,
+   "sx": [
+    null,
+    0,
+    3,
+    2,
+    5,
+    1,
+    4
+   ],
+   "sz": [
+    1,
+    4,
+    2,
+    5,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 8,
+     "found": {
+      "8": 1,
+      "9": 10,
+      "10": 32,
+      "11": 42,
+      "12": 100,
+      "13": 96,
+      "14": 133,
+      "15": 143,
+      "16": 172,
+      "17": 140,
+      "18": 171,
+      "19": 121,
+      "20": 132,
+      "21": 88,
+      "22": 115,
+      "23": 58,
+      "24": 91,
+      "25": 44,
+      "26": 72,
+      "27": 43,
+      "28": 40,
+      "29": 23,
+      "30": 35,
+      "31": 11,
+      "32": 25,
+      "33": 10,
+      "34": 12,
+      "35": 7,
+      "36": 7,
+      "37": 2,
+      "38": 6,
+      "39": 2,
+      "40": 4,
+      "41": 1,
+      "42": 1,
+      "43": 4,
+      "44": 3,
+      "46": 1,
+      "47": 1,
+      "61": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 8
+   }
+  },
+  "[[null, 0, 4, 1, 3, 2, 5], [2, 5, 0, 4, 1, 3, null]]": {
+   "family": 7,
+   "sx": [
+    null,
+    0,
+    4,
+    1,
+    3,
+    2,
+    5
+   ],
+   "sz": [
+    2,
+    5,
+    0,
+    4,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 45,
+      "7": 32,
+      "8": 32,
+      "9": 30,
+      "10": 53,
+      "11": 51,
+      "12": 67,
+      "13": 59,
+      "14": 87,
+      "15": 99,
+      "16": 150,
+      "17": 122,
+      "18": 136,
+      "19": 115,
+      "20": 115,
+      "21": 95,
+      "22": 129,
+      "23": 80,
+      "24": 98,
+      "25": 71,
+      "26": 75,
+      "27": 44,
+      "28": 61,
+      "29": 21,
+      "30": 39,
+      "31": 14,
+      "32": 22,
+      "33": 12,
+      "34": 11,
+      "35": 9,
+      "36": 6,
+      "37": 5,
+      "38": 4,
+      "39": 4,
+      "40": 1,
+      "42": 1,
+      "43": 1,
+      "44": 3,
+      "47": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 6
+   }
+  },
+  "[[null, 0, 4, 2, 5, 1, 3], [0, 4, 2, 5, 1, 3, null]]": {
+   "family": 8,
+   "sx": [
+    null,
+    0,
+    4,
+    2,
+    5,
+    1,
+    3
+   ],
+   "sz": [
+    0,
+    4,
+    2,
+    5,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 47,
+      "7": 43,
+      "8": 33,
+      "9": 36,
+      "10": 63,
+      "11": 71,
+      "12": 129,
+      "13": 153,
+      "14": 180,
+      "15": 169,
+      "16": 189,
+      "17": 129,
+      "18": 156,
+      "19": 89,
+      "20": 119,
+      "21": 60,
+      "22": 82,
+      "23": 42,
+      "24": 49,
+      "25": 36,
+      "26": 30,
+      "27": 14,
+      "28": 15,
+      "29": 11,
+      "30": 18,
+      "31": 8,
+      "32": 9,
+      "33": 3,
+      "34": 6,
+      "35": 2,
+      "36": 3,
+      "37": 1,
+      "38": 1,
+      "40": 4
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 6
+   }
+  },
+  "[[null, 1, 3, 2, 5, 0, 4], [1, 3, 2, 5, 0, 4, null]]": {
+   "family": 9,
+   "sx": [
+    null,
+    1,
+    3,
+    2,
+    5,
+    0,
+    4
+   ],
+   "sz": [
+    1,
+    3,
+    2,
+    5,
+    0,
+    4,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 6,
+     "found": {
+      "6": 36,
+      "7": 36,
+      "8": 42,
+      "9": 28,
+      "10": 51,
+      "11": 61,
+      "12": 100,
+      "13": 131,
+      "14": 180,
+      "15": 144,
+      "16": 161,
+      "17": 123,
+      "18": 168,
+      "19": 118,
+      "20": 133,
+      "21": 86,
+      "22": 92,
+      "23": 39,
+      "24": 74,
+      "25": 36,
+      "26": 44,
+      "27": 20,
+      "28": 20,
+      "29": 11,
+      "30": 19,
+      "31": 10,
+      "32": 8,
+      "33": 9,
+      "34": 7,
+      "35": 2,
+      "36": 4,
+      "38": 2,
+      "39": 1,
+      "40": 1,
+      "41": 2,
+      "46": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 6
+   }
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 2, 1, 0, 3, null]]": {
+   "family": 10,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    2,
+    1,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 8,
+     "found": {
+      "8": 2,
+      "9": 3,
+      "10": 14,
+      "11": 28,
+      "12": 53,
+      "13": 72,
+      "14": 99,
+      "15": 130,
+      "16": 140,
+      "17": 148,
+      "18": 149,
+      "19": 135,
+      "20": 142,
+      "21": 95,
+      "22": 127,
+      "23": 94,
+      "24": 100,
+      "25": 67,
+      "26": 71,
+      "27": 44,
+      "28": 55,
+      "29": 40,
+      "30": 44,
+      "31": 22,
+      "32": 28,
+      "33": 17,
+      "34": 14,
+      "35": 8,
+      "36": 13,
+      "37": 6,
+      "38": 13,
+      "39": 2,
+      "40": 8,
+      "41": 3,
+      "42": 3,
+      "43": 6,
+      "45": 2,
+      "47": 1,
+      "55": 1,
+      "61": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 8
+   }
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 0, 1, 2, 3, null]]": {
+   "family": 11,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    0,
+    1,
+    2,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 9,
+     "found": {
+      "9": 6,
+      "10": 30,
+      "11": 41,
+      "12": 99,
+      "13": 115,
+      "14": 162,
+      "15": 172,
+      "16": 252,
+      "17": 178,
+      "18": 225,
+      "19": 141,
+      "20": 139,
+      "21": 105,
+      "22": 94,
+      "23": 53,
+      "24": 51,
+      "25": 26,
+      "26": 31,
+      "27": 24,
+      "28": 21,
+      "29": 8,
+      "30": 9,
+      "31": 6,
+      "32": 6,
+      "34": 2,
+      "36": 1,
+      "38": 2,
+      "39": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 9
+   }
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 0, 2, 1, 3, null]]": {
+   "family": 12,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    0,
+    2,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 8,
+     "found": {
+      "8": 3,
+      "9": 5,
+      "10": 21,
+      "11": 31,
+      "12": 66,
+      "13": 103,
+      "14": 161,
+      "15": 148,
+      "16": 195,
+      "17": 160,
+      "18": 204,
+      "19": 142,
+      "20": 146,
+      "21": 95,
+      "22": 114,
+      "23": 57,
+      "24": 83,
+      "25": 54,
+      "26": 56,
+      "27": 22,
+      "28": 40,
+      "29": 20,
+      "30": 20,
+      "31": 12,
+      "32": 13,
+      "33": 8,
+      "34": 7,
+      "35": 2,
+      "36": 5,
+      "38": 1,
+      "39": 3,
+      "40": 1,
+      "41": 1,
+      "42": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 8
+   }
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 2, 0, 1, 3, null]]": {
+   "family": 13,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    2,
+    0,
+    1,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 8,
+     "found": {
+      "8": 1,
+      "9": 1,
+      "10": 8,
+      "11": 8,
+      "12": 43,
+      "13": 64,
+      "14": 117,
+      "15": 130,
+      "16": 178,
+      "17": 148,
+      "18": 184,
+      "19": 132,
+      "20": 160,
+      "21": 121,
+      "22": 138,
+      "23": 79,
+      "24": 101,
+      "25": 51,
+      "26": 88,
+      "27": 44,
+      "28": 38,
+      "29": 25,
+      "30": 43,
+      "31": 16,
+      "32": 22,
+      "33": 8,
+      "34": 16,
+      "35": 2,
+      "36": 10,
+      "37": 5,
+      "38": 4,
+      "39": 1,
+      "40": 5,
+      "41": 1,
+      "42": 2,
+      "44": 1,
+      "45": 1,
+      "46": 1,
+      "48": 1,
+      "49": 2
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 8
+   }
+  },
+  "[[null, 0, 3, 4, 5, 1, 2], [4, 5, 1, 2, 0, 3, null]]": {
+   "family": 15,
+   "sx": [
+    null,
+    0,
+    3,
+    4,
+    5,
+    1,
+    2
+   ],
+   "sz": [
+    4,
+    5,
+    1,
+    2,
+    0,
+    3,
+    null
+   ],
+   "distance": {
+    "trials": 2000,
+    "rounds": 4,
+    "bases": "X",
+    "X": {
+     "bound": 9,
+     "found": {
+      "9": 6,
+      "10": 11,
+      "11": 25,
+      "12": 52,
+      "13": 58,
+      "14": 103,
+      "15": 138,
+      "16": 132,
+      "17": 118,
+      "18": 172,
+      "19": 116,
+      "20": 154,
+      "21": 117,
+      "22": 151,
+      "23": 82,
+      "24": 112,
+      "25": 66,
+      "26": 75,
+      "27": 48,
+      "28": 57,
+      "29": 32,
+      "30": 43,
+      "31": 20,
+      "32": 23,
+      "33": 17,
+      "34": 14,
+      "35": 5,
+      "36": 18,
+      "37": 7,
+      "38": 7,
+      "39": 1,
+      "40": 6,
+      "41": 2,
+      "42": 4,
+      "43": 3,
+      "45": 1,
+      "46": 2,
+      "47": 1,
+      "48": 1
+     },
+     "trials": 2000,
+     "failed_trials": 0
+    },
+    "bound": 9
+   }
+  }
+ }
+}

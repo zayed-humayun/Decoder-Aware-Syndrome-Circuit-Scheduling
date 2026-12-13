@@ -1,0 +1,12 @@
+{
+ "code": "bb288",
+ "layout": "native",
+ "order": "published",
+ "p": 0.003,
+ "idle": 1.0,
+ "shots_per_basis": 4000,
+ "legs": 300,
+ "runs": 8000,
+ "whole": true,
+ "wall_seconds": 1061
+}

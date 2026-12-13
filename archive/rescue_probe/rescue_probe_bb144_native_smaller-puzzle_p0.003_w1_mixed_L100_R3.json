@@ -1,0 +1,32 @@
+{
+ "record": "bb144_native_smaller-puzzle_p0.003_w1",
+ "table": "mixed",
+ "limit": 100,
+ "rounds": 3,
+ "runs": 20000,
+ "failures_before": 90,
+ "of_which_unsolved": 70,
+ "of_which_wrong_answers": 20,
+ "unsolved_with_an_answer_after_rescue": 67,
+ "least_weight_of_all": {
+  "right": 56,
+  "wrong": 11
+ },
+ "first_that_fits_in_table_order": {
+  "right": 52,
+  "wrong": 15
+ },
+ "first_run_only": {
+  "answers": 4,
+  "right": 2
+ },
+ "first_run_and_7_retries_least_weight": {
+  "answers": 37,
+  "right": 34
+ },
+ "mean_passes_all_chains": 27923.185714285715,
+ "mean_passes_until_first_fit": 3720.4776119402986,
+ "seconds": 67,
+ "failures_after_least_weight": 34,
+ "failures_after_first_fit": 38
+}

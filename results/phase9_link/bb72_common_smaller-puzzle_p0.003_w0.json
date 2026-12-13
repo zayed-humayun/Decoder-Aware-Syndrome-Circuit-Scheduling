@@ -1,0 +1,40 @@
+{
+ "code": "bb72",
+ "layout": "common",
+ "order": "smaller puzzle",
+ "p": 0.003,
+ "idle": 0.0,
+ "shots_per_basis": 50000,
+ "seed": 0,
+ "chunk": 500,
+ "first_passes": 100,
+ "trial_passes": 60,
+ "candidates": 50,
+ "puzzle": {
+  "sx": [
+   null,
+   0,
+   3,
+   1,
+   5,
+   2,
+   4
+  ],
+  "sz": [
+   1,
+   5,
+   2,
+   4,
+   0,
+   3,
+   null
+  ],
+  "rounds": 6,
+  "detectors": 252,
+  "faults": 2232,
+  "connections": 7344,
+  "edge_classes": 204,
+  "heaviest_row": 33
+ },
+ "wall_seconds": 119
+}

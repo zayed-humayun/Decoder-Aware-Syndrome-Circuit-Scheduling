@@ -1,0 +1,13 @@
+{
+ "code": "bb288",
+ "layout": "native",
+ "order": "published",
+ "p": 0.003,
+ "idle": 1.0,
+ "shots_per_basis": 4000,
+ "max_iter": 1000,
+ "osd": "combination sweep of order 7",
+ "runs": 8000,
+ "whole": true,
+ "wall_seconds": 1580
+}

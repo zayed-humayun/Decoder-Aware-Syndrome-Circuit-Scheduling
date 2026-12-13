@@ -1,0 +1,12 @@
+{
+ "code": "bb72",
+ "layout": "native",
+ "order": "published",
+ "p": 0.003,
+ "idle": 1.0,
+ "shots_per_basis": 50000,
+ "legs": 300,
+ "runs": 100000,
+ "whole": true,
+ "wall_seconds": 242
+}

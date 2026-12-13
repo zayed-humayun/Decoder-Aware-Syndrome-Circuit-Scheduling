@@ -1,0 +1,10 @@
+stim>=1.13
+numpy
+scipy
+pytest
+# Phase 2 (scoring) only: the BP+OSD decoder used as the trusted decoder.
+ldpc>=2.1
+# Phase 3 figure only (scripts/phase3_plot.py).
+matplotlib
+# Phase 10, part 5 only (scripts/phase10_relay.py): IBM's Relay-BP decoder.
+relay-bp

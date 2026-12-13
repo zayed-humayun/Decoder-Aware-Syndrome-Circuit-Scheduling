@@ -1,0 +1,4360 @@
+{
+ "runs": 100000,
+ "stuck": 4780,
+ "decoders": {
+  "as built": {
+   "how": {},
+   "mean_us": 373.70019308841904,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1626,
+    "20": 1625,
+    "inf": 1625
+   }
+  },
+  "retries of 20 passes": {
+   "how": {
+    "retry_limit": 20
+   },
+   "mean_us": 353.8312581366856,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 2057,
+    "7.5": 1984,
+    "10": 1984,
+    "15": 1984,
+    "20": 1984,
+    "inf": 1984
+   }
+  },
+  "retries of 30 passes": {
+   "how": {
+    "retry_limit": 30
+   },
+   "mean_us": 358.2751181769714,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1897,
+    "7.5": 1779,
+    "10": 1760,
+    "15": 1760,
+    "20": 1760,
+    "inf": 1760
+   }
+  },
+  "retries of 40 passes": {
+   "how": {
+    "retry_limit": 40
+   },
+   "mean_us": 363.89854563098095,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1907,
+    "7.5": 1743,
+    "10": 1690,
+    "15": 1683,
+    "20": 1683,
+    "inf": 1683
+   }
+  },
+  "rescue after 0 batches, 30 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 381.99583314193336,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1815,
+    "10": 1759,
+    "15": 1705,
+    "20": 1702,
+    "inf": 1702
+   }
+  },
+  "rescue after 0 batches, 30 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 366.52689330125713,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 2014,
+    "7.5": 1834,
+    "10": 1814,
+    "15": 1814,
+    "20": 1814,
+    "inf": 1814
+   }
+  },
+  "rescue after 0 batches, 30 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 381.99583314193336,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1815,
+    "10": 1759,
+    "15": 1705,
+    "20": 1702,
+    "inf": 1702
+   }
+  },
+  "rescue after 0 batches, 30 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 366.52689330125713,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 2014,
+    "7.5": 1834,
+    "10": 1814,
+    "15": 1814,
+    "20": 1814,
+    "inf": 1814
+   }
+  },
+  "rescue after 0 batches, 30 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 384.6122428094095,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1981,
+    "10": 1925,
+    "15": 1872,
+    "20": 1864,
+    "inf": 1864
+   }
+  },
+  "rescue after 0 batches, 30 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 370.3424932835047,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2196,
+    "7.5": 1992,
+    "10": 1957,
+    "15": 1957,
+    "20": 1957,
+    "inf": 1957
+   }
+  },
+  "rescue after 0 batches, 30 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 384.6122428094095,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1981,
+    "10": 1925,
+    "15": 1872,
+    "20": 1864,
+    "inf": 1864
+   }
+  },
+  "rescue after 0 batches, 30 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 370.3424932835047,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2196,
+    "7.5": 1992,
+    "10": 1957,
+    "15": 1957,
+    "20": 1957,
+    "inf": 1957
+   }
+  },
+  "rescue after 0 batches, 30 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 386.4606694588666,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2130,
+    "10": 2063,
+    "15": 2016,
+    "20": 2005,
+    "inf": 2005
+   }
+  },
+  "rescue after 0 batches, 30 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 373.57177394199044,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2337,
+    "7.5": 2138,
+    "10": 2090,
+    "15": 2083,
+    "20": 2083,
+    "inf": 2083
+   }
+  },
+  "rescue after 0 batches, 30 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 386.4606694588666,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2130,
+    "10": 2063,
+    "15": 2016,
+    "20": 2005,
+    "inf": 2005
+   }
+  },
+  "rescue after 0 batches, 30 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 373.57177394199044,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2337,
+    "7.5": 2138,
+    "10": 2090,
+    "15": 2083,
+    "20": 2083,
+    "inf": 2083
+   }
+  },
+  "rescue after 0 batches, 60 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 395.0067769331333,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1855,
+    "10": 1790,
+    "15": 1733,
+    "20": 1725,
+    "inf": 1725
+   }
+  },
+  "rescue after 0 batches, 60 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 379.6322787790285,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2113,
+    "7.5": 1874,
+    "10": 1830,
+    "15": 1830,
+    "20": 1830,
+    "inf": 1830
+   }
+  },
+  "rescue after 0 batches, 60 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 395.0067769331333,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1855,
+    "10": 1790,
+    "15": 1733,
+    "20": 1725,
+    "inf": 1725
+   }
+  },
+  "rescue after 0 batches, 60 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 379.6322787790285,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2113,
+    "7.5": 1874,
+    "10": 1830,
+    "15": 1830,
+    "20": 1830,
+    "inf": 1830
+   }
+  },
+  "rescue after 0 batches, 60 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 404.86235014204755,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2068,
+    "10": 1978,
+    "15": 1922,
+    "20": 1910,
+    "inf": 1910
+   }
+  },
+  "rescue after 0 batches, 60 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 391.783334947781,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2463,
+    "7.5": 2066,
+    "10": 2001,
+    "15": 1990,
+    "20": 1990,
+    "inf": 1990
+   }
+  },
+  "rescue after 0 batches, 60 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 404.86235014204755,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2068,
+    "10": 1978,
+    "15": 1922,
+    "20": 1910,
+    "inf": 1910
+   }
+  },
+  "rescue after 0 batches, 60 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 391.783334947781,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2463,
+    "7.5": 2066,
+    "10": 2001,
+    "15": 1990,
+    "20": 1990,
+    "inf": 1990
+   }
+  },
+  "rescue after 0 batches, 60 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 410.0260376095619,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2274,
+    "10": 2166,
+    "15": 2102,
+    "20": 2089,
+    "inf": 2089
+   }
+  },
+  "rescue after 0 batches, 60 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 399.2892069044857,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3023,
+    "7.5": 2294,
+    "10": 2175,
+    "15": 2156,
+    "20": 2156,
+    "inf": 2156
+   }
+  },
+  "rescue after 0 batches, 60 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 410.0260376095619,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2274,
+    "10": 2166,
+    "15": 2102,
+    "20": 2089,
+    "inf": 2089
+   }
+  },
+  "rescue after 0 batches, 60 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 399.2892069044857,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3023,
+    "7.5": 2294,
+    "10": 2175,
+    "15": 2156,
+    "20": 2156,
+    "inf": 2156
+   }
+  },
+  "rescue after 1 batches, 30 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 360.96410234291426,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1662,
+    "10": 1654,
+    "15": 1631,
+    "20": 1626,
+    "inf": 1626
+   }
+  },
+  "rescue after 1 batches, 30 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 355.7515085601619,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1662,
+    "10": 1654,
+    "15": 1643,
+    "20": 1643,
+    "inf": 1643
+   }
+  },
+  "rescue after 1 batches, 30 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 372.40276442546667,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1832,
+    "10": 1638,
+    "15": 1615,
+    "20": 1610,
+    "inf": 1610
+   }
+  },
+  "rescue after 1 batches, 30 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 367.1901706427143,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1832,
+    "10": 1638,
+    "15": 1627,
+    "20": 1627,
+    "inf": 1627
+   }
+  },
+  "rescue after 1 batches, 30 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 353.9032027157904,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1662,
+    "10": 1622,
+    "15": 1618,
+    "20": 1616,
+    "inf": 1616
+   }
+  },
+  "rescue after 1 batches, 30 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 352.5114758428,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1662,
+    "10": 1622,
+    "15": 1620,
+    "20": 1619,
+    "inf": 1619
+   }
+  },
+  "rescue after 1 batches, 30 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 368.1910820116952,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1832,
+    "10": 1645,
+    "15": 1600,
+    "20": 1598,
+    "inf": 1598
+   }
+  },
+  "rescue after 1 batches, 30 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 366.79935513870475,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1832,
+    "10": 1645,
+    "15": 1602,
+    "20": 1601,
+    "inf": 1601
+   }
+  },
+  "rescue after 1 batches, 30 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 352.3593622308381,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1662,
+    "10": 1622,
+    "15": 1616,
+    "20": 1615,
+    "inf": 1615
+   }
+  },
+  "rescue after 1 batches, 30 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 351.76917541255233,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1662,
+    "10": 1622,
+    "15": 1616,
+    "20": 1615,
+    "inf": 1615
+   }
+  },
+  "rescue after 1 batches, 30 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 367.2256488314286,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1832,
+    "10": 1645,
+    "15": 1600,
+    "20": 1595,
+    "inf": 1595
+   }
+  },
+  "rescue after 1 batches, 30 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 366.63546201314284,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1832,
+    "10": 1645,
+    "15": 1600,
+    "20": 1595,
+    "inf": 1595
+   }
+  },
+  "rescue after 1 batches, 60 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 361.4507828733428,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1654,
+    "10": 1641,
+    "15": 1628,
+    "20": 1620,
+    "inf": 1618
+   }
+  },
+  "rescue after 1 batches, 60 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 357.4084810564857,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1654,
+    "10": 1641,
+    "15": 1632,
+    "20": 1627,
+    "inf": 1627
+   }
+  },
+  "rescue after 1 batches, 60 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 386.9695456748952,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1860,
+    "10": 1818,
+    "15": 1605,
+    "20": 1597,
+    "inf": 1595
+   }
+  },
+  "rescue after 1 batches, 60 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 382.92724385803814,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1860,
+    "10": 1818,
+    "15": 1609,
+    "20": 1604,
+    "inf": 1604
+   }
+  },
+  "rescue after 1 batches, 60 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 357.1655343824476,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1654,
+    "10": 1641,
+    "15": 1619,
+    "20": 1617,
+    "inf": 1614
+   }
+  },
+  "rescue after 1 batches, 60 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 356.00905256753333,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1654,
+    "10": 1641,
+    "15": 1619,
+    "20": 1617,
+    "inf": 1617
+   }
+  },
+  "rescue after 1 batches, 60 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 386.7943436323428,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1860,
+    "10": 1818,
+    "15": 1618,
+    "20": 1594,
+    "inf": 1591
+   }
+  },
+  "rescue after 1 batches, 60 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 385.63786181742864,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1860,
+    "10": 1818,
+    "15": 1618,
+    "20": 1594,
+    "inf": 1594
+   }
+  },
+  "rescue after 1 batches, 60 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 355.88254952815237,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1654,
+    "10": 1641,
+    "15": 1619,
+    "20": 1614,
+    "inf": 1613
+   }
+  },
+  "rescue after 1 batches, 60 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 355.56737711236195,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1654,
+    "10": 1641,
+    "15": 1619,
+    "20": 1614,
+    "inf": 1614
+   }
+  },
+  "rescue after 1 batches, 60 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 386.49242310775236,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1860,
+    "10": 1818,
+    "15": 1618,
+    "20": 1593,
+    "inf": 1590
+   }
+  },
+  "rescue after 1 batches, 60 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     1
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 386.1772506919619,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1860,
+    "10": 1818,
+    "15": 1618,
+    "20": 1593,
+    "inf": 1591
+   }
+  },
+  "rescue after 2 batches, 30 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 366.35076951890477,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1581,
+    "20": 1577,
+    "inf": 1577
+   }
+  },
+  "rescue after 2 batches, 30 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 364.429043216781,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1581,
+    "20": 1581,
+    "inf": 1581
+   }
+  },
+  "rescue after 2 batches, 30 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 377.64674055102853,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1573,
+    "20": 1569,
+    "inf": 1569
+   }
+  },
+  "rescue after 2 batches, 30 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 375.72501424890476,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1573,
+    "20": 1573,
+    "inf": 1573
+   }
+  },
+  "rescue after 2 batches, 30 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 364.3132737265904,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1571,
+    "20": 1567,
+    "inf": 1567
+   }
+  },
+  "rescue after 2 batches, 30 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 363.85277070601904,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1571,
+    "20": 1567,
+    "inf": 1567
+   }
+  },
+  "rescue after 2 batches, 30 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 377.7068602562761,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1575,
+    "20": 1559,
+    "inf": 1559
+   }
+  },
+  "rescue after 2 batches, 30 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 377.24635723570475,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1575,
+    "20": 1559,
+    "inf": 1559
+   }
+  },
+  "rescue after 2 batches, 30 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 363.9500908828667,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1571,
+    "20": 1564,
+    "inf": 1563
+   }
+  },
+  "rescue after 2 batches, 30 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 363.8184682314381,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1571,
+    "20": 1564,
+    "inf": 1563
+   }
+  },
+  "rescue after 2 batches, 30 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 377.65302999267624,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1575,
+    "20": 1559,
+    "inf": 1556
+   }
+  },
+  "rescue after 2 batches, 30 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 377.52140734124765,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1575,
+    "20": 1559,
+    "inf": 1556
+   }
+  },
+  "rescue after 2 batches, 60 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 368.52089789132384,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1577,
+    "20": 1575,
+    "inf": 1574
+   }
+  },
+  "rescue after 2 batches, 60 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 366.920180681381,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1577,
+    "20": 1575,
+    "inf": 1575
+   }
+  },
+  "rescue after 2 batches, 60 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 393.3290569293047,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1703,
+    "20": 1559,
+    "inf": 1558
+   }
+  },
+  "rescue after 2 batches, 60 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 391.72833971936194,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1703,
+    "20": 1559,
+    "inf": 1559
+   }
+  },
+  "rescue after 2 batches, 60 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 367.3703032700476,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1577,
+    "20": 1571,
+    "inf": 1565
+   }
+  },
+  "rescue after 2 batches, 60 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 367.07476921233325,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1577,
+    "20": 1571,
+    "inf": 1565
+   }
+  },
+  "rescue after 2 batches, 60 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 395.3505369621428,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1703,
+    "20": 1560,
+    "inf": 1552
+   }
+  },
+  "rescue after 2 batches, 60 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 395.05500290442853,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1703,
+    "20": 1560,
+    "inf": 1552
+   }
+  },
+  "rescue after 2 batches, 60 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 367.1739753872381,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1577,
+    "20": 1571,
+    "inf": 1565
+   }
+  },
+  "rescue after 2 batches, 60 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 367.1086928398095,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1614,
+    "15": 1577,
+    "20": 1571,
+    "inf": 1565
+   }
+  },
+  "rescue after 2 batches, 60 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 395.6259370005524,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1703,
+    "20": 1560,
+    "inf": 1552
+   }
+  },
+  "rescue after 2 batches, 60 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     2
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 395.5606544531238,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1703,
+    "15": 1703,
+    "20": 1560,
+    "inf": 1552
+   }
+  },
+  "rescue after 3 batches, 30 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 372.83402236672384,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1572,
+    "20": 1563,
+    "inf": 1561
+   }
+  },
+  "rescue after 3 batches, 30 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 372.19330113392385,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1572,
+    "20": 1563,
+    "inf": 1563
+   }
+  },
+  "rescue after 3 batches, 30 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 384.32737350407615,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1551,
+    "inf": 1549
+   }
+  },
+  "rescue after 3 batches, 30 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 383.6866522712761,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1551,
+    "inf": 1551
+   }
+  },
+  "rescue after 3 batches, 30 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 372.7922504478667,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1572,
+    "20": 1559,
+    "inf": 1556
+   }
+  },
+  "rescue after 3 batches, 30 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 372.64413090015233,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1572,
+    "20": 1559,
+    "inf": 1556
+   }
+  },
+  "rescue after 3 batches, 30 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 385.87099333162854,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1551,
+    "inf": 1540
+   }
+  },
+  "rescue after 3 batches, 30 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 385.7228737839143,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1551,
+    "inf": 1540
+   }
+  },
+  "rescue after 3 batches, 30 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 372.80067587529527,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1572,
+    "20": 1559,
+    "inf": 1553
+   }
+  },
+  "rescue after 3 batches, 30 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 372.7676820827238,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1572,
+    "20": 1559,
+    "inf": 1553
+   }
+  },
+  "rescue after 3 batches, 30 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 386.1932703918667,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1551,
+    "inf": 1538
+   }
+  },
+  "rescue after 3 batches, 30 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 386.1602765992953,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1551,
+    "inf": 1538
+   }
+  },
+  "rescue after 3 batches, 60 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 375.3371755091143,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1587,
+    "20": 1564,
+    "inf": 1560
+   }
+  },
+  "rescue after 3 batches, 60 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 374.88507195917146,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1587,
+    "20": 1564,
+    "inf": 1561
+   }
+  },
+  "rescue after 3 batches, 60 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 400.23951937818094,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1642,
+    "inf": 1543
+   }
+  },
+  "rescue after 3 batches, 60 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 399.7874158282381,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1642,
+    "inf": 1544
+   }
+  },
+  "rescue after 3 batches, 60 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 375.6774311469333,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1587,
+    "20": 1564,
+    "inf": 1557
+   }
+  },
+  "rescue after 3 batches, 60 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 375.59529918436186,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1587,
+    "20": 1564,
+    "inf": 1557
+   }
+  },
+  "rescue after 3 batches, 60 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 403.1239483695239,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1642,
+    "inf": 1542
+   }
+  },
+  "rescue after 3 batches, 60 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 403.04181640695236,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1642,
+    "inf": 1542
+   }
+  },
+  "rescue after 3 batches, 60 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 375.60681352369517,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1587,
+    "20": 1564,
+    "inf": 1557
+   }
+  },
+  "rescue after 3 batches, 60 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 375.60681352369517,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1587,
+    "20": 1564,
+    "inf": 1557
+   }
+  },
+  "rescue after 3 batches, 60 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 403.53142172393336,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1642,
+    "inf": 1542
+   }
+  },
+  "rescue after 3 batches, 60 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     3
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 403.53142172393336,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1642,
+    "20": 1642,
+    "inf": 1542
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 367.80355672100944,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1734,
+    "10": 1719,
+    "15": 1703,
+    "20": 1699,
+    "inf": 1699
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 362.5909629382572,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1734,
+    "10": 1722,
+    "15": 1716,
+    "20": 1716,
+    "inf": 1716
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 372.3866432853524,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1809,
+    "10": 1708,
+    "15": 1692,
+    "20": 1688,
+    "inf": 1688
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 367.1740495026,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1809,
+    "10": 1711,
+    "15": 1705,
+    "20": 1705,
+    "inf": 1705
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 365.27936696083816,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1896,
+    "10": 1851,
+    "15": 1847,
+    "20": 1846,
+    "inf": 1846
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 363.88764008784756,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1896,
+    "10": 1851,
+    "15": 1849,
+    "20": 1849,
+    "inf": 1849
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 370.4359754460667,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 2037,
+    "10": 1841,
+    "15": 1837,
+    "20": 1836,
+    "inf": 1836
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 369.0442485730761,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 2037,
+    "10": 1841,
+    "15": 1839,
+    "20": 1839,
+    "inf": 1839
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 367.5221307183619,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2051,
+    "10": 1994,
+    "15": 1989,
+    "20": 1989,
+    "inf": 1989
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 366.93194390007613,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2051,
+    "10": 1994,
+    "15": 1989,
+    "20": 1989,
+    "inf": 1989
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 372.22601587970473,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2150,
+    "10": 2016,
+    "15": 1978,
+    "20": 1978,
+    "inf": 1978
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 30 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 371.6358290614191,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2150,
+    "10": 2016,
+    "15": 1978,
+    "20": 1978,
+    "inf": 1978
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 380.6543711416666,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1763,
+    "10": 1736,
+    "15": 1717,
+    "20": 1713,
+    "inf": 1713
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 376.61206932480945,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1763,
+    "10": 1736,
+    "15": 1722,
+    "20": 1722,
+    "inf": 1722
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 391.53747814383803,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1929,
+    "10": 1719,
+    "15": 1700,
+    "20": 1696,
+    "inf": 1696
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 387.49517632698087,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1929,
+    "10": 1719,
+    "15": 1705,
+    "20": 1705,
+    "inf": 1705
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 388.8865809797619,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2062,
+    "10": 1922,
+    "15": 1895,
+    "20": 1892,
+    "inf": 1892
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 387.73009916484756,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2062,
+    "10": 1922,
+    "15": 1895,
+    "20": 1895,
+    "inf": 1895
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 399.5222334283333,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2071,
+    "10": 2068,
+    "15": 1879,
+    "20": 1876,
+    "inf": 1876
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 398.36575161341904,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2071,
+    "10": 2068,
+    "15": 1879,
+    "20": 1879,
+    "inf": 1879
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 395.8109220285143,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2275,
+    "10": 2104,
+    "15": 2074,
+    "20": 2070,
+    "inf": 2070
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 395.4957496127238,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2275,
+    "10": 2104,
+    "15": 2074,
+    "20": 2071,
+    "inf": 2071
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 404.77707986282854,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2277,
+    "10": 2213,
+    "15": 2076,
+    "20": 2058,
+    "inf": 2058
+   }
+  },
+  "rescue after the first run and each of the first 1 batches, 60 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 404.4619074470381,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2277,
+    "10": 2213,
+    "15": 2076,
+    "20": 2059,
+    "inf": 2059
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 366.0247742076571,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1734,
+    "10": 1719,
+    "15": 1685,
+    "20": 1683,
+    "inf": 1683
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 364.1030479055333,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1734,
+    "10": 1719,
+    "15": 1687,
+    "20": 1687,
+    "inf": 1687
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 371.2594938862285,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1809,
+    "10": 1708,
+    "15": 1672,
+    "20": 1670,
+    "inf": 1670
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 369.33776758410477,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1809,
+    "10": 1708,
+    "15": 1674,
+    "20": 1674,
+    "inf": 1674
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 364.94390422686666,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1896,
+    "10": 1851,
+    "15": 1844,
+    "20": 1843,
+    "inf": 1843
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 364.4834012062952,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1896,
+    "10": 1851,
+    "15": 1844,
+    "20": 1843,
+    "inf": 1843
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 370.2932924953809,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 2037,
+    "10": 1841,
+    "15": 1835,
+    "20": 1833,
+    "inf": 1833
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 369.8327894748095,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 2037,
+    "10": 1841,
+    "15": 1835,
+    "20": 1833,
+    "inf": 1833
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 367.4424184516951,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2051,
+    "10": 1994,
+    "15": 1989,
+    "20": 1986,
+    "inf": 1986
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 367.31079580026665,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2051,
+    "10": 1994,
+    "15": 1989,
+    "20": 1986,
+    "inf": 1986
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 372.2140618864095,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2150,
+    "10": 2016,
+    "15": 1978,
+    "20": 1976,
+    "inf": 1975
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 30 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 372.08243923498094,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2150,
+    "10": 2016,
+    "15": 1978,
+    "20": 1976,
+    "inf": 1975
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 380.3097194604667,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1763,
+    "10": 1736,
+    "15": 1709,
+    "20": 1705,
+    "inf": 1704
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 378.7090022505238,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1763,
+    "10": 1736,
+    "15": 1709,
+    "20": 1705,
+    "inf": 1705
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 392.2433741846381,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1929,
+    "10": 1719,
+    "15": 1706,
+    "20": 1685,
+    "inf": 1684
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 390.64265697469517,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1929,
+    "10": 1719,
+    "15": 1706,
+    "20": 1685,
+    "inf": 1685
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 388.8566679086762,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2062,
+    "10": 1922,
+    "15": 1895,
+    "20": 1890,
+    "inf": 1886
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 388.5611338509618,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2062,
+    "10": 1922,
+    "15": 1895,
+    "20": 1890,
+    "inf": 1886
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 399.8847371961619,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2071,
+    "10": 2068,
+    "15": 1879,
+    "20": 1878,
+    "inf": 1870
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 399.5892031384476,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2071,
+    "10": 2068,
+    "15": 1879,
+    "20": 1878,
+    "inf": 1870
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 395.9292957906,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2275,
+    "10": 2104,
+    "15": 2074,
+    "20": 2070,
+    "inf": 2068
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 395.8640132431714,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2275,
+    "10": 2104,
+    "15": 2074,
+    "20": 2070,
+    "inf": 2068
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 405.0168197443999,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2277,
+    "10": 2213,
+    "15": 2076,
+    "20": 2058,
+    "inf": 2056
+   }
+  },
+  "rescue after the first run and each of the first 2 batches, 60 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 404.95153719697134,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2277,
+    "10": 2213,
+    "15": 2076,
+    "20": 2058,
+    "inf": 2056
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 366.17908483897145,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1734,
+    "10": 1719,
+    "15": 1685,
+    "20": 1676,
+    "inf": 1675
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 365.53836360617146,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1734,
+    "10": 1719,
+    "15": 1685,
+    "20": 1677,
+    "inf": 1677
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 371.6165940695714,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1809,
+    "10": 1708,
+    "15": 1672,
+    "20": 1663,
+    "inf": 1662
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 370.9758728367715,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 2902,
+    "5": 1977,
+    "7.5": 1809,
+    "10": 1708,
+    "15": 1672,
+    "20": 1664,
+    "inf": 1664
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 365.16651862524765,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1896,
+    "10": 1851,
+    "15": 1844,
+    "20": 1843,
+    "inf": 1841
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 365.01839907753333,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1896,
+    "10": 1851,
+    "15": 1844,
+    "20": 1843,
+    "inf": 1841
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 370.56029575556187,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 2037,
+    "10": 1841,
+    "15": 1835,
+    "20": 1833,
+    "inf": 1830
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 370.4121762078476,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 2037,
+    "10": 1841,
+    "15": 1835,
+    "20": 1833,
+    "inf": 1830
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 367.540010473819,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2051,
+    "10": 1994,
+    "15": 1989,
+    "20": 1986,
+    "inf": 1986
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 367.5070166812476,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2051,
+    "10": 1994,
+    "15": 1989,
+    "20": 1986,
+    "inf": 1986
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 372.3384813328476,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2150,
+    "10": 2016,
+    "15": 1978,
+    "20": 1976,
+    "inf": 1974
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 30 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 372.3054875402762,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2328,
+    "7.5": 2150,
+    "10": 2016,
+    "15": 1978,
+    "20": 1976,
+    "inf": 1974
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 1 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 380.7831316242857,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1763,
+    "10": 1736,
+    "15": 1709,
+    "20": 1704,
+    "inf": 1696
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 1 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 380.33102807434284,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1763,
+    "10": 1736,
+    "15": 1709,
+    "20": 1704,
+    "inf": 1697
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 1 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 393.19711025514283,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1929,
+    "10": 1719,
+    "15": 1706,
+    "20": 1685,
+    "inf": 1676
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 1 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 1,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 392.74500670519996,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3848,
+    "5": 2060,
+    "7.5": 1929,
+    "10": 1719,
+    "15": 1706,
+    "20": 1685,
+    "inf": 1677
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 2 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 389.1787836868191,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2062,
+    "10": 1922,
+    "15": 1895,
+    "20": 1890,
+    "inf": 1884
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 2 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 389.09665172424764,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2062,
+    "10": 1922,
+    "15": 1895,
+    "20": 1890,
+    "inf": 1884
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 2 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 400.2578582205619,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2071,
+    "10": 2068,
+    "15": 1879,
+    "20": 1878,
+    "inf": 1868
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 2 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 2,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 400.17572625799045,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 2458,
+    "7.5": 2071,
+    "10": 2068,
+    "15": 1879,
+    "20": 1878,
+    "inf": 1868
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 3 tries, first, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 395.91770722194286,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2275,
+    "10": 2104,
+    "15": 2074,
+    "20": 2070,
+    "inf": 2067
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 3 tries, first, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "first",
+    "retry_limit": 30
+   },
+   "mean_us": 395.91770722194286,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2275,
+    "10": 2104,
+    "15": 2074,
+    "20": 2070,
+    "inf": 2067
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 3 tries, round, later retries 60": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 60
+   },
+   "mean_us": 405.01774366399997,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2277,
+    "10": 2213,
+    "15": 2076,
+    "20": 2058,
+    "inf": 2055
+   }
+  },
+  "rescue after the first run and each of the first 3 batches, 60 passes, 3 tries, round, later retries 30": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 60,
+    "rounds": 3,
+    "rule": "round",
+    "retry_limit": 30
+   },
+   "mean_us": 405.01774366399997,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3827,
+    "5": 3018,
+    "7.5": 2277,
+    "10": 2213,
+    "15": 2076,
+    "20": 2058,
+    "inf": 2055
+   }
+  },
+  "as built, rescue at the end (Phase 10)": {
+   "how": {},
+   "mean_us": 385.88306750544757,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 5336,
+    "3": 2424,
+    "5": 1870,
+    "7.5": 1725,
+    "10": 1675,
+    "15": 1626,
+    "20": 1574,
+    "inf": 1548
+   }
+  },
+  "early rescue and rescue at the end": {
+   "how": {
+    "stages": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "limit": 30,
+    "rounds": 2,
+    "rule": "first",
+    "retry_limit": 60
+   },
+   "mean_us": 367.9022279180095,
+   "fail": {
+    "0.5": 15187,
+    "1": 8201,
+    "2": 4615,
+    "3": 3409,
+    "5": 2153,
+    "7.5": 1896,
+    "10": 1851,
+    "15": 1844,
+    "20": 1843,
+    "inf": 1839
+   }
+  }
+ },
+ "chosen": "rescue after the first run and each of the first 3 batches, 30 passes, 2 tries, first, later retries 60",
+ "chosen_against_as_built": {
+  "0.5": {
+   "only_as_built_fails": 0,
+   "only_chosen_fails": 0,
+   "p": 1.0
+  },
+  "1": {
+   "only_as_built_fails": 0,
+   "only_chosen_fails": 0,
+   "p": 1.0
+  },
+  "2": {
+   "only_as_built_fails": 809,
+   "only_chosen_fails": 88,
+   "p": 9.719818432746292e-147
+  },
+  "3": {
+   "only_as_built_fails": 277,
+   "only_chosen_fails": 1262,
+   "p": 4.00221951532462e-150
+  },
+  "5": {
+   "only_as_built_fails": 118,
+   "only_chosen_fails": 401,
+   "p": 4.635584772665896e-37
+  },
+  "7.5": {
+   "only_as_built_fails": 190,
+   "only_chosen_fails": 361,
+   "p": 2.864220101623897e-13
+  },
+  "10": {
+   "only_as_built_fails": 199,
+   "only_chosen_fails": 375,
+   "p": 1.8140553791998468e-13
+  },
+  "15": {
+   "only_as_built_fails": 170,
+   "only_chosen_fails": 388,
+   "p": 1.3087483137616877e-20
+  },
+  "20": {
+   "only_as_built_fails": 170,
+   "only_chosen_fails": 388,
+   "p": 1.3087483137616877e-20
+  },
+  "inf": {
+   "only_as_built_fails": 172,
+   "only_chosen_fails": 388,
+   "p": 3.5138555775380886e-20
+  }
+ },
+ "budgets_ms": [
+  "0.5",
+  "1",
+  "2",
+  "3",
+  "5",
+  "7.5",
+  "10",
+  "15",
+  "20",
+  "inf"
+ ]
+}

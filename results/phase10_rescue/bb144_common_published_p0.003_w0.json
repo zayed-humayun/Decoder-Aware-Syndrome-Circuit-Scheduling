@@ -1,0 +1,9 @@
+{
+ "condition": "bb144_common_published_p0.003_w0",
+ "table": "mixed",
+ "passes": 100,
+ "rounds": 3,
+ "control_retries": 505,
+ "unsolved": 16,
+ "seconds": 29
+}

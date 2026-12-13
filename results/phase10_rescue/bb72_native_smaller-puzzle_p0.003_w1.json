@@ -1,0 +1,9 @@
+{
+ "condition": "bb72_native_smaller-puzzle_p0.003_w1",
+ "table": "one",
+ "passes": 100,
+ "rounds": 3,
+ "control_retries": 255,
+ "unsolved": 180,
+ "seconds": 41
+}

@@ -1,0 +1,13 @@
+{
+ "code": "bb144",
+ "layout": "native",
+ "order": "published",
+ "p": 0.003,
+ "idle": 1.0,
+ "shots_per_basis": 10000,
+ "max_iter": 10000,
+ "osd": "combination sweep of order 7",
+ "runs": 20000,
+ "whole": true,
+ "wall_seconds": 510
+}

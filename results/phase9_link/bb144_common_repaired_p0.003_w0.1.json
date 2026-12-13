@@ -1,0 +1,40 @@
+{
+ "code": "bb144",
+ "layout": "common",
+ "order": "repaired",
+ "p": 0.003,
+ "idle": 0.1,
+ "shots_per_basis": 10000,
+ "seed": 0,
+ "chunk": 100,
+ "first_passes": 100,
+ "trial_passes": 60,
+ "candidates": 50,
+ "puzzle": {
+  "sx": [
+   3,
+   0,
+   null,
+   1,
+   5,
+   2,
+   4
+  ],
+  "sz": [
+   1,
+   5,
+   2,
+   4,
+   null,
+   3,
+   0
+  ],
+  "rounds": 12,
+  "detectors": 936,
+  "faults": 8784,
+  "connections": 28944,
+  "edge_classes": 402,
+  "heaviest_row": 33
+ },
+ "wall_seconds": 256
+}

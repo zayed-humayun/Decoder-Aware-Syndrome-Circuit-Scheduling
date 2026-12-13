@@ -1,0 +1,994 @@
+{
+ "runs": {
+  "bb72|published|X|0.003": {
+   "code": "bb72",
+   "order": "published",
+   "basis": "X",
+   "p": 0.003,
+   "rounds": 30,
+   "shots": 2000,
+   "seed": 0,
+   "policies": {
+    "fixed 6": {
+     "windows": 52000,
+     "bigger": 0,
+     "passes": 1409169,
+     "work": 10128292308,
+     "cleanup": 8571,
+     "failures": 212
+    },
+    "fixed 4": {
+     "windows": 56000,
+     "bigger": 0,
+     "passes": 1286038,
+     "work": 6007703580,
+     "cleanup": 8120,
+     "failures": 217
+    },
+    "fixed 3": {
+     "windows": 58000,
+     "bigger": 0,
+     "passes": 1196683,
+     "work": 4085527212,
+     "cleanup": 7829,
+     "failures": 233
+    },
+    "fixed 2": {
+     "windows": 60000,
+     "bigger": 0,
+     "passes": 1044098,
+     "work": 2251032084,
+     "cleanup": 6972,
+     "failures": 357
+    },
+    "2, then 3 if BP is stuck": {
+     "windows": 66590,
+     "bigger": 6790,
+     "passes": 1299010,
+     "work": 3147555780,
+     "cleanup": 8836,
+     "failures": 228
+    },
+    "2, then 3 unless BP solved it within 10 passes": {
+     "windows": 73028,
+     "bigger": 13472,
+     "passes": 1511063,
+     "work": 3874093704,
+     "cleanup": 9964,
+     "failures": 235
+    },
+    "2, then 6 if BP is stuck": {
+     "windows": 64649,
+     "bigger": 6575,
+     "passes": 1242339,
+     "work": 3910742676,
+     "cleanup": 8212,
+     "failures": 215
+    },
+    "2, then 6 unless BP solved it within 10 passes": {
+     "windows": 69437,
+     "bigger": 12800,
+     "passes": 1418647,
+     "work": 5285512476,
+     "cleanup": 9057,
+     "failures": 212
+    },
+    "3, then 6 if BP is stuck": {
+     "windows": 64253,
+     "bigger": 7588,
+     "passes": 1474922,
+     "work": 6208212420,
+     "cleanup": 9701,
+     "failures": 206
+    },
+    "3, then 6 unless BP solved it within 10 passes": {
+     "windows": 71344,
+     "bigger": 15866,
+     "passes": 1737441,
+     "work": 8170165044,
+     "cleanup": 10986,
+     "failures": 209
+    },
+    "whole": {
+     "windows": 2000,
+     "bigger": 0,
+     "passes": 96639,
+     "work": 3673828224,
+     "cleanup": 494,
+     "failures": 216
+    }
+   }
+  },
+  "bb72|published|Z|0.003": {
+   "code": "bb72",
+   "order": "published",
+   "basis": "Z",
+   "p": 0.003,
+   "rounds": 30,
+   "shots": 2000,
+   "seed": 0,
+   "policies": {
+    "fixed 6": {
+     "windows": 52000,
+     "bigger": 0,
+     "passes": 1286441,
+     "work": 9103255308,
+     "cleanup": 7637,
+     "failures": 186
+    },
+    "fixed 4": {
+     "windows": 56000,
+     "bigger": 0,
+     "passes": 1150791,
+     "work": 5245946676,
+     "cleanup": 7125,
+     "failures": 201
+    },
+    "fixed 3": {
+     "windows": 58000,
+     "bigger": 0,
+     "passes": 1050917,
+     "work": 3468570120,
+     "cleanup": 6689,
+     "failures": 222
+    },
+    "fixed 2": {
+     "windows": 60000,
+     "bigger": 0,
+     "passes": 889666,
+     "work": 1817027064,
+     "cleanup": 5879,
+     "failures": 351
+    },
+    "2, then 3 if BP is stuck": {
+     "windows": 65473,
+     "bigger": 5661,
+     "passes": 1100197,
+     "work": 2541613500,
+     "cleanup": 7423,
+     "failures": 223
+    },
+    "2, then 3 unless BP solved it within 10 passes": {
+     "windows": 70397,
+     "bigger": 10762,
+     "passes": 1260190,
+     "work": 3074660748,
+     "cleanup": 8264,
+     "failures": 221
+    },
+    "2, then 6 if BP is stuck": {
+     "windows": 63905,
+     "bigger": 5498,
+     "passes": 1046871,
+     "work": 3145840380,
+     "cleanup": 6816,
+     "failures": 194
+    },
+    "2, then 6 unless BP solved it within 10 passes": {
+     "windows": 67526,
+     "bigger": 10257,
+     "passes": 1182567,
+     "work": 4196532636,
+     "cleanup": 7474,
+     "failures": 188
+    },
+    "3, then 6 if BP is stuck": {
+     "windows": 63331,
+     "bigger": 6484,
+     "passes": 1288401,
+     "work": 5252186628,
+     "cleanup": 8308,
+     "failures": 182
+    },
+    "3, then 6 unless BP solved it within 10 passes": {
+     "windows": 69539,
+     "bigger": 13696,
+     "passes": 1513572,
+     "work": 6912872064,
+     "cleanup": 9316,
+     "failures": 185
+    },
+    "whole": {
+     "windows": 2000,
+     "bigger": 0,
+     "passes": 96167,
+     "work": 3655884672,
+     "cleanup": 499,
+     "failures": 219
+    }
+   }
+  },
+  "bb72|smaller puzzle|X|0.003": {
+   "code": "bb72",
+   "order": "smaller puzzle",
+   "basis": "X",
+   "p": 0.003,
+   "rounds": 30,
+   "shots": 2000,
+   "seed": 0,
+   "policies": {
+    "fixed 6": {
+     "windows": 52000,
+     "bigger": 0,
+     "passes": 1258032,
+     "work": 8502345792,
+     "cleanup": 8476,
+     "failures": 211
+    },
+    "fixed 4": {
+     "windows": 56000,
+     "bigger": 0,
+     "passes": 1165206,
+     "work": 5110069392,
+     "cleanup": 8167,
+     "failures": 220
+    },
+    "fixed 3": {
+     "windows": 58000,
+     "bigger": 0,
+     "passes": 1091743,
+     "work": 3492712584,
+     "cleanup": 7912,
+     "failures": 249
+    },
+    "fixed 2": {
+     "windows": 60000,
+     "bigger": 0,
+     "passes": 980752,
+     "work": 1973915100,
+     "cleanup": 7265,
+     "failures": 391
+    },
+    "2, then 3 if BP is stuck": {
+     "windows": 66771,
+     "bigger": 6996,
+     "passes": 1230572,
+     "work": 2808310140,
+     "cleanup": 9197,
+     "failures": 248
+    },
+    "2, then 3 unless BP solved it within 10 passes": {
+     "windows": 70350,
+     "bigger": 10690,
+     "passes": 1340377,
+     "work": 3162386448,
+     "cleanup": 9924,
+     "failures": 250
+    },
+    "2, then 6 if BP is stuck": {
+     "windows": 64769,
+     "bigger": 6746,
+     "passes": 1145603,
+     "work": 3357639792,
+     "cleanup": 8248,
+     "failures": 215
+    },
+    "2, then 6 unless BP solved it within 10 passes": {
+     "windows": 67407,
+     "bigger": 10243,
+     "passes": 1234836,
+     "work": 4017268476,
+     "cleanup": 8751,
+     "failures": 211
+    },
+    "3, then 6 if BP is stuck": {
+     "windows": 64340,
+     "bigger": 7670,
+     "passes": 1348962,
+     "work": 5336630820,
+     "cleanup": 9691,
+     "failures": 212
+    },
+    "3, then 6 unless BP solved it within 10 passes": {
+     "windows": 68337,
+     "bigger": 12372,
+     "passes": 1488042,
+     "work": 6316608168,
+     "cleanup": 10430,
+     "failures": 212
+    },
+    "whole": {
+     "windows": 2000,
+     "bigger": 0,
+     "passes": 85229,
+     "work": 3055971024,
+     "cleanup": 467,
+     "failures": 209
+    }
+   }
+  },
+  "bb72|smaller puzzle|Z|0.003": {
+   "code": "bb72",
+   "order": "smaller puzzle",
+   "basis": "Z",
+   "p": 0.003,
+   "rounds": 30,
+   "shots": 2000,
+   "seed": 0,
+   "policies": {
+    "fixed 6": {
+     "windows": 52000,
+     "bigger": 0,
+     "passes": 1236807,
+     "work": 8222363244,
+     "cleanup": 8410,
+     "failures": 200
+    },
+    "fixed 4": {
+     "windows": 56000,
+     "bigger": 0,
+     "passes": 1143368,
+     "work": 4887543456,
+     "cleanup": 8068,
+     "failures": 206
+    },
+    "fixed 3": {
+     "windows": 58000,
+     "bigger": 0,
+     "passes": 1064820,
+     "work": 3288026088,
+     "cleanup": 7700,
+     "failures": 234
+    },
+    "fixed 2": {
+     "windows": 60000,
+     "bigger": 0,
+     "passes": 948209,
+     "work": 1803062124,
+     "cleanup": 7012,
+     "failures": 387
+    },
+    "2, then 3 if BP is stuck": {
+     "windows": 66470,
+     "bigger": 6722,
+     "passes": 1174847,
+     "work": 2539345500,
+     "cleanup": 8710,
+     "failures": 234
+    },
+    "2, then 3 unless BP solved it within 10 passes": {
+     "windows": 69749,
+     "bigger": 10101,
+     "passes": 1275472,
+     "work": 2852933184,
+     "cleanup": 9375,
+     "failures": 231
+    },
+    "2, then 6 if BP is stuck": {
+     "windows": 64401,
+     "bigger": 6482,
+     "passes": 1106796,
+     "work": 3124806192,
+     "cleanup": 8000,
+     "failures": 206
+    },
+    "2, then 6 unless BP solved it within 10 passes": {
+     "windows": 66782,
+     "bigger": 9667,
+     "passes": 1187547,
+     "work": 3715633548,
+     "cleanup": 8460,
+     "failures": 208
+    },
+    "3, then 6 if BP is stuck": {
+     "windows": 64055,
+     "bigger": 7466,
+     "passes": 1309946,
+     "work": 5019027012,
+     "cleanup": 9440,
+     "failures": 195
+    },
+    "3, then 6 unless BP solved it within 10 passes": {
+     "windows": 67803,
+     "bigger": 11911,
+     "passes": 1440110,
+     "work": 5924412432,
+     "cleanup": 10122,
+     "failures": 201
+    },
+    "whole": {
+     "windows": 2000,
+     "bigger": 0,
+     "passes": 84355,
+     "work": 3024632880,
+     "cleanup": 457,
+     "failures": 230
+    }
+   }
+  },
+  "bb72|published|X|0.002": {
+   "code": "bb72",
+   "order": "published",
+   "basis": "X",
+   "p": 0.002,
+   "rounds": 30,
+   "shots": 2000,
+   "seed": 0,
+   "policies": {
+    "fixed 6": {
+     "windows": 52000,
+     "bigger": 0,
+     "passes": 723138,
+     "work": 5197183128,
+     "cleanup": 3474,
+     "failures": 36
+    },
+    "fixed 4": {
+     "windows": 56000,
+     "bigger": 0,
+     "passes": 667228,
+     "work": 3116488140,
+     "cleanup": 3469,
+     "failures": 38
+    },
+    "fixed 3": {
+     "windows": 58000,
+     "bigger": 0,
+     "passes": 624982,
+     "work": 2133178488,
+     "cleanup": 3411,
+     "failures": 41
+    },
+    "fixed 2": {
+     "windows": 60000,
+     "bigger": 0,
+     "passes": 543789,
+     "work": 1172437164,
+     "cleanup": 3151,
+     "failures": 58
+    },
+    "2, then 3 if BP is stuck": {
+     "windows": 63011,
+     "bigger": 3120,
+     "passes": 621555,
+     "work": 1442286396,
+     "cleanup": 3627,
+     "failures": 41
+    },
+    "2, then 3 unless BP solved it within 10 passes": {
+     "windows": 66901,
+     "bigger": 7126,
+     "passes": 713548,
+     "work": 1756811556,
+     "cleanup": 3974,
+     "failures": 40
+    },
+    "2, then 6 if BP is stuck": {
+     "windows": 62034,
+     "bigger": 3074,
+     "passes": 597673,
+     "work": 1609354692,
+     "cleanup": 3392,
+     "failures": 39
+    },
+    "2, then 6 unless BP solved it within 10 passes": {
+     "windows": 64808,
+     "bigger": 6873,
+     "passes": 672095,
+     "work": 2187734940,
+     "cleanup": 3638,
+     "failures": 35
+    },
+    "3, then 6 if BP is stuck": {
+     "windows": 60676,
+     "bigger": 3361,
+     "passes": 695470,
+     "work": 2669832036,
+     "cleanup": 3763,
+     "failures": 36
+    },
+    "3, then 6 unless BP solved it within 10 passes": {
+     "windows": 65197,
+     "bigger": 8651,
+     "passes": 811957,
+     "work": 3541117176,
+     "cleanup": 4154,
+     "failures": 36
+    },
+    "whole": {
+     "windows": 2000,
+     "bigger": 0,
+     "passes": 49390,
+     "work": 1877610240,
+     "cleanup": 122,
+     "failures": 42
+    }
+   }
+  },
+  "bb72|published|Z|0.002": {
+   "code": "bb72",
+   "order": "published",
+   "basis": "Z",
+   "p": 0.002,
+   "rounds": 30,
+   "shots": 2000,
+   "seed": 0,
+   "policies": {
+    "fixed 6": {
+     "windows": 52000,
+     "bigger": 0,
+     "passes": 651167,
+     "work": 4607492004,
+     "cleanup": 2888,
+     "failures": 24
+    },
+    "fixed 4": {
+     "windows": 56000,
+     "bigger": 0,
+     "passes": 582435,
+     "work": 2655173628,
+     "cleanup": 2805,
+     "failures": 38
+    },
+    "fixed 3": {
+     "windows": 58000,
+     "bigger": 0,
+     "passes": 532401,
+     "work": 1757090880,
+     "cleanup": 2734,
+     "failures": 26
+    },
+    "fixed 2": {
+     "windows": 60000,
+     "bigger": 0,
+     "passes": 447554,
+     "work": 914034528,
+     "cleanup": 2416,
+     "failures": 67
+    },
+    "2, then 3 if BP is stuck": {
+     "windows": 62277,
+     "bigger": 2357,
+     "passes": 498346,
+     "work": 1089779040,
+     "cleanup": 2715,
+     "failures": 28
+    },
+    "2, then 3 unless BP solved it within 10 passes": {
+     "windows": 65026,
+     "bigger": 5226,
+     "passes": 567658,
+     "work": 1320846120,
+     "cleanup": 2993,
+     "failures": 29
+    },
+    "2, then 6 if BP is stuck": {
+     "windows": 61508,
+     "bigger": 2314,
+     "passes": 481186,
+     "work": 1213662960,
+     "cleanup": 2517,
+     "failures": 22
+    },
+    "2, then 6 unless BP solved it within 10 passes": {
+     "windows": 63453,
+     "bigger": 5050,
+     "passes": 536450,
+     "work": 1632998232,
+     "cleanup": 2672,
+     "failures": 27
+    },
+    "3, then 6 if BP is stuck": {
+     "windows": 60132,
+     "bigger": 2686,
+     "passes": 588972,
+     "work": 2186467452,
+     "cleanup": 3028,
+     "failures": 23
+    },
+    "3, then 6 unless BP solved it within 10 passes": {
+     "windows": 63677,
+     "bigger": 6923,
+     "passes": 689437,
+     "work": 2922399036,
+     "cleanup": 3305,
+     "failures": 24
+    },
+    "whole": {
+     "windows": 2000,
+     "bigger": 0,
+     "passes": 50448,
+     "work": 1917831168,
+     "cleanup": 119,
+     "failures": 28
+    }
+   }
+  },
+  "bb72|smaller puzzle|X|0.002": {
+   "code": "bb72",
+   "order": "smaller puzzle",
+   "basis": "X",
+   "p": 0.002,
+   "rounds": 30,
+   "shots": 2000,
+   "seed": 0,
+   "policies": {
+    "fixed 6": {
+     "windows": 52000,
+     "bigger": 0,
+     "passes": 614604,
+     "work": 4153024152,
+     "cleanup": 3526,
+     "failures": 33
+    },
+    "fixed 4": {
+     "windows": 56000,
+     "bigger": 0,
+     "passes": 581529,
+     "work": 2550083904,
+     "cleanup": 3549,
+     "failures": 34
+    },
+    "fixed 3": {
+     "windows": 58000,
+     "bigger": 0,
+     "passes": 551567,
+     "work": 1764328968,
+     "cleanup": 3500,
+     "failures": 41
+    },
+    "fixed 2": {
+     "windows": 60000,
+     "bigger": 0,
+     "passes": 498723,
+     "work": 1003689324,
+     "cleanup": 3246,
+     "failures": 64
+    },
+    "2, then 3 if BP is stuck": {
+     "windows": 63069,
+     "bigger": 3178,
+     "passes": 569912,
+     "work": 1240560684,
+     "cleanup": 3714,
+     "failures": 40
+    },
+    "2, then 3 unless BP solved it within 10 passes": {
+     "windows": 65003,
+     "bigger": 5173,
+     "passes": 612984,
+     "work": 1379531124,
+     "cleanup": 3940,
+     "failures": 43
+    },
+    "2, then 6 if BP is stuck": {
+     "windows": 62106,
+     "bigger": 3125,
+     "passes": 543660,
+     "work": 1371860280,
+     "cleanup": 3448,
+     "failures": 35
+    },
+    "2, then 6 unless BP solved it within 10 passes": {
+     "windows": 63505,
+     "bigger": 5036,
+     "passes": 576375,
+     "work": 1613927808,
+     "cleanup": 3570,
+     "failures": 36
+    },
+    "3, then 6 if BP is stuck": {
+     "windows": 60752,
+     "bigger": 3447,
+     "passes": 620616,
+     "work": 2258566848,
+     "cleanup": 3896,
+     "failures": 30
+    },
+    "3, then 6 unless BP solved it within 10 passes": {
+     "windows": 62857,
+     "bigger": 5940,
+     "passes": 674115,
+     "work": 2631336696,
+     "cleanup": 4107,
+     "failures": 33
+    },
+    "whole": {
+     "windows": 2000,
+     "bigger": 0,
+     "passes": 39629,
+     "work": 1420937424,
+     "cleanup": 147,
+     "failures": 33
+    }
+   }
+  },
+  "bb72|smaller puzzle|Z|0.002": {
+   "code": "bb72",
+   "order": "smaller puzzle",
+   "basis": "Z",
+   "p": 0.002,
+   "rounds": 30,
+   "shots": 2000,
+   "seed": 0,
+   "policies": {
+    "fixed 6": {
+     "windows": 52000,
+     "bigger": 0,
+     "passes": 595836,
+     "work": 3961406592,
+     "cleanup": 3372,
+     "failures": 31
+    },
+    "fixed 4": {
+     "windows": 56000,
+     "bigger": 0,
+     "passes": 560201,
+     "work": 2394769644,
+     "cleanup": 3385,
+     "failures": 29
+    },
+    "fixed 3": {
+     "windows": 58000,
+     "bigger": 0,
+     "passes": 530386,
+     "work": 1637793432,
+     "cleanup": 3317,
+     "failures": 37
+    },
+    "fixed 2": {
+     "windows": 60000,
+     "bigger": 0,
+     "passes": 478743,
+     "work": 910020924,
+     "cleanup": 3110,
+     "failures": 64
+    },
+    "2, then 3 if BP is stuck": {
+     "windows": 62946,
+     "bigger": 3059,
+     "passes": 545440,
+     "work": 1123739856,
+     "cleanup": 3558,
+     "failures": 39
+    },
+    "2, then 3 unless BP solved it within 10 passes": {
+     "windows": 64709,
+     "bigger": 4891,
+     "passes": 584803,
+     "work": 1246236624,
+     "cleanup": 3758,
+     "failures": 38
+    },
+    "2, then 6 if BP is stuck": {
+     "windows": 62050,
+     "bigger": 2999,
+     "passes": 518419,
+     "work": 1238649084,
+     "cleanup": 3286,
+     "failures": 36
+    },
+    "2, then 6 unless BP solved it within 10 passes": {
+     "windows": 63330,
+     "bigger": 4776,
+     "passes": 546612,
+     "work": 1441305648,
+     "cleanup": 3379,
+     "failures": 32
+    },
+    "3, then 6 if BP is stuck": {
+     "windows": 60602,
+     "bigger": 3255,
+     "passes": 587593,
+     "work": 2048507136,
+     "cleanup": 3623,
+     "failures": 32
+    },
+    "3, then 6 unless BP solved it within 10 passes": {
+     "windows": 62588,
+     "bigger": 5622,
+     "passes": 636655,
+     "work": 2387979468,
+     "cleanup": 3794,
+     "failures": 31
+    },
+    "whole": {
+     "windows": 2000,
+     "bigger": 0,
+     "passes": 38638,
+     "work": 1385404128,
+     "cleanup": 126,
+     "failures": 32
+    }
+   }
+  },
+  "bb144|published|X|0.003": {
+   "code": "bb144",
+   "order": "published",
+   "basis": "X",
+   "p": 0.003,
+   "rounds": 36,
+   "shots": 150,
+   "seed": 0,
+   "policies": {
+    "fixed 12": {
+     "windows": 3900,
+     "bigger": 0,
+     "passes": 205844,
+     "work": 6069875976,
+     "cleanup": 1328,
+     "failures": 2
+    },
+    "fixed 8": {
+     "windows": 4500,
+     "bigger": 0,
+     "passes": 205685,
+     "work": 3993424704,
+     "cleanup": 1363,
+     "failures": 1
+    },
+    "fixed 6": {
+     "windows": 4800,
+     "bigger": 0,
+     "passes": 200150,
+     "work": 2878694856,
+     "cleanup": 1347,
+     "failures": 4
+    },
+    "fixed 4": {
+     "windows": 5100,
+     "bigger": 0,
+     "passes": 188075,
+     "work": 1758247920,
+     "cleanup": 1296,
+     "failures": 3
+    },
+    "4, then 6 if BP is stuck": {
+     "windows": 6299,
+     "bigger": 1278,
+     "passes": 252207,
+     "work": 2692514232,
+     "cleanup": 1738,
+     "failures": 3
+    },
+    "4, then 6 unless BP solved it within 10 passes": {
+     "windows": 7613,
+     "bigger": 2680,
+     "passes": 315880,
+     "work": 3620108160,
+     "cleanup": 2142,
+     "failures": 4
+    },
+    "4, then 12 if BP is stuck": {
+     "windows": 5438,
+     "bigger": 1104,
+     "passes": 225591,
+     "work": 3399361704,
+     "cleanup": 1540,
+     "failures": 2
+    },
+    "4, then 12 unless BP solved it within 10 passes": {
+     "windows": 6334,
+     "bigger": 2223,
+     "passes": 279884,
+     "work": 5146585560,
+     "cleanup": 1875,
+     "failures": 2
+    },
+    "6, then 12 if BP is stuck": {
+     "windows": 5494,
+     "bigger": 1205,
+     "passes": 252017,
+     "work": 4720472712,
+     "cleanup": 1712,
+     "failures": 2
+    },
+    "6, then 12 unless BP solved it within 10 passes": {
+     "windows": 6622,
+     "bigger": 2578,
+     "passes": 318589,
+     "work": 6825811320,
+     "cleanup": 2121,
+     "failures": 2
+    },
+    "whole": {
+     "windows": 150,
+     "bigger": 0,
+     "passes": 9280,
+     "work": 845890560,
+     "cleanup": 47,
+     "failures": 0
+    }
+   }
+  },
+  "bb144|published|Z|0.003": {
+   "code": "bb144",
+   "order": "published",
+   "basis": "Z",
+   "p": 0.003,
+   "rounds": 36,
+   "shots": 150,
+   "seed": 0,
+   "policies": {
+    "fixed 12": {
+     "windows": 3900,
+     "bigger": 0,
+     "passes": 201302,
+     "work": 5891677200,
+     "cleanup": 1276,
+     "failures": 2
+    },
+    "fixed 8": {
+     "windows": 4500,
+     "bigger": 0,
+     "passes": 199735,
+     "work": 3834341352,
+     "cleanup": 1249,
+     "failures": 2
+    },
+    "fixed 6": {
+     "windows": 4800,
+     "bigger": 0,
+     "passes": 191187,
+     "work": 2706945048,
+     "cleanup": 1224,
+     "failures": 2
+    },
+    "fixed 4": {
+     "windows": 5100,
+     "bigger": 0,
+     "passes": 174628,
+     "work": 1593257040,
+     "cleanup": 1154,
+     "failures": 2
+    },
+    "4, then 6 if BP is stuck": {
+     "windows": 6124,
+     "bigger": 1136,
+     "passes": 228469,
+     "work": 2371277520,
+     "cleanup": 1523,
+     "failures": 2
+    },
+    "4, then 6 unless BP solved it within 10 passes": {
+     "windows": 7497,
+     "bigger": 2586,
+     "passes": 289648,
+     "work": 3247780464,
+     "cleanup": 1857,
+     "failures": 2
+    },
+    "4, then 12 if BP is stuck": {
+     "windows": 5425,
+     "bigger": 999,
+     "passes": 209347,
+     "work": 3057146712,
+     "cleanup": 1394,
+     "failures": 2
+    },
+    "4, then 12 unless BP solved it within 10 passes": {
+     "windows": 6243,
+     "bigger": 2133,
+     "passes": 259847,
+     "work": 4763025072,
+     "cleanup": 1688,
+     "failures": 2
+    },
+    "6, then 12 if BP is stuck": {
+     "windows": 5439,
+     "bigger": 1092,
+     "passes": 236892,
+     "work": 4331165760,
+     "cleanup": 1560,
+     "failures": 2
+    },
+    "6, then 12 unless BP solved it within 10 passes": {
+     "windows": 6629,
+     "bigger": 2584,
+     "passes": 304940,
+     "work": 6499050408,
+     "cleanup": 1949,
+     "failures": 2
+    },
+    "whole": {
+     "windows": 150,
+     "bigger": 0,
+     "passes": 9914,
+     "work": 903680928,
+     "cleanup": 58,
+     "failures": 3
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,491 @@
+{
+ "conditions": [
+  {
+   "code": "bb72",
+   "layout": "native",
+   "order": "published",
+   "p": 0.003,
+   "idle": 1.0,
+   "shots_per_basis": 50000,
+   "legs": 300,
+   "runs": 100000,
+   "whole": true,
+   "wall_seconds": 242,
+   "bposd_fail": 1792,
+   "chip": {
+    "as_built": {
+     "fail": 1625,
+     "mean_us": 373.70019308841904
+    },
+    "end_first": {
+     "fail": 1548,
+     "mean_us": 385.88306750544757
+    },
+    "end_thorough": {
+     "fail": 1533,
+     "mean_us": 510.46683111351433
+    },
+    "early": {
+     "fail": 1841,
+     "mean_us": 365.16651862524765
+    }
+   },
+   "relay": {
+    "1": {
+     "fail": 1848,
+     "no_answer": 0,
+     "wrong": 1848,
+     "rescue_answers": 0,
+     "rescue_wrong": 0,
+     "fail_with_rescue": 1848,
+     "mean_passes": 13.03043,
+     "most_passes": 6906,
+     "passes_99": 115.0,
+     "passes_999": 336.00100000000384,
+     "against_chip": {
+      "as_built": {
+       "only_first_fails": 460,
+       "only_second_fails": 683,
+       "both_fail": 1165,
+       "p": 4.491602092581815e-11
+      },
+      "end_first": {
+       "only_first_fails": 406,
+       "only_second_fails": 706,
+       "both_fail": 1142,
+       "p": 1.8603065778655544e-19
+      },
+      "end_thorough": {
+       "only_first_fails": 399,
+       "only_second_fails": 714,
+       "both_fail": 1134,
+       "p": 2.653142142141589e-21
+      },
+      "early": {
+       "only_first_fails": 603,
+       "only_second_fails": 610,
+       "both_fail": 1238,
+       "p": 0.8632308158298796
+      }
+     },
+     "against_bposd": {
+      "only_first_fails": 536,
+      "only_second_fails": 592,
+      "both_fail": 1256,
+      "p": 0.10146244418475402
+     }
+    },
+    "5": {
+     "fail": 1552,
+     "no_answer": 0,
+     "wrong": 1552,
+     "rescue_answers": 0,
+     "rescue_wrong": 0,
+     "fail_with_rescue": 1552,
+     "mean_passes": 57.48273,
+     "most_passes": 15320,
+     "passes_99": 368.00999999999476,
+     "passes_999": 1026.0010000000038,
+     "against_chip": {
+      "as_built": {
+       "only_first_fails": 519,
+       "only_second_fails": 446,
+       "both_fail": 1106,
+       "p": 0.02041463648762766
+      },
+      "end_first": {
+       "only_first_fails": 461,
+       "only_second_fails": 465,
+       "both_fail": 1087,
+       "p": 0.9214738802931403
+      },
+      "end_thorough": {
+       "only_first_fails": 452,
+       "only_second_fails": 471,
+       "both_fail": 1081,
+       "p": 0.5535543693365462
+      },
+      "early": {
+       "only_first_fails": 714,
+       "only_second_fails": 425,
+       "both_fail": 1127,
+       "p": 9.530631690580305e-18
+      }
+     },
+     "against_bposd": {
+      "only_first_fails": 644,
+      "only_second_fails": 404,
+      "both_fail": 1148,
+      "p": 1.2185513374730758e-13
+     }
+    }
+   },
+   "lone_pass_us": 18.100397142857144
+  },
+  {
+   "code": "bb144",
+   "layout": "native",
+   "order": "published",
+   "p": 0.003,
+   "idle": 1.0,
+   "shots_per_basis": 10000,
+   "legs": 300,
+   "runs": 20000,
+   "whole": true,
+   "wall_seconds": 519,
+   "bposd_fail": 50,
+   "chip": {
+    "as_built": {
+     "fail": 68,
+     "mean_us": 2222.7323931937144
+    },
+    "end_first": {
+     "fail": 25,
+     "mean_us": 2684.258992355119
+    },
+    "end_thorough": {
+     "fail": 20,
+     "mean_us": 3699.9253074750477
+    },
+    "early": {
+     "fail": 49,
+     "mean_us": 2001.2775745727383
+    }
+   },
+   "relay": {
+    "1": {
+     "fail": 17,
+     "no_answer": 2,
+     "wrong": 15,
+     "rescue_answers": 0,
+     "rescue_wrong": 0,
+     "fail_with_rescue": 17,
+     "mean_passes": 35.61115,
+     "most_passes": 18080,
+     "passes_99": 318.099999999984,
+     "passes_999": 2086.088000000338,
+     "against_chip": {
+      "as_built": {
+       "only_first_fails": 55,
+       "only_second_fails": 4,
+       "both_fail": 13,
+       "p": 1.6979681549678105e-12
+      },
+      "end_first": {
+       "only_first_fails": 17,
+       "only_second_fails": 9,
+       "both_fail": 8,
+       "p": 0.16863754391670227
+      },
+      "end_thorough": {
+       "only_first_fails": 13,
+       "only_second_fails": 10,
+       "both_fail": 7,
+       "p": 0.6776394844055176
+      },
+      "early": {
+       "only_first_fails": 38,
+       "only_second_fails": 6,
+       "both_fail": 11,
+       "p": 9.430375484953402e-07
+      }
+     },
+     "against_bposd": {
+      "only_first_fails": 42,
+      "only_second_fails": 9,
+      "both_fail": 8,
+      "p": 3.3888279489246997e-06
+     }
+    },
+    "5": {
+     "fail": 11,
+     "no_answer": 2,
+     "wrong": 9,
+     "rescue_answers": 0,
+     "rescue_wrong": 0,
+     "fail_with_rescue": 11,
+     "mean_passes": 153.36795,
+     "most_passes": 18080,
+     "passes_99": 1095.0099999999984,
+     "passes_999": 12318.582000002236,
+     "against_chip": {
+      "as_built": {
+       "only_first_fails": 59,
+       "only_second_fails": 2,
+       "both_fail": 9,
+       "p": 1.6410484082740595e-15
+      },
+      "end_first": {
+       "only_first_fails": 19,
+       "only_second_fails": 5,
+       "both_fail": 6,
+       "p": 0.006610751152038574
+      },
+      "end_thorough": {
+       "only_first_fails": 15,
+       "only_second_fails": 6,
+       "both_fail": 5,
+       "p": 0.0783538818359375
+      },
+      "early": {
+       "only_first_fails": 41,
+       "only_second_fails": 3,
+       "both_fail": 8,
+       "p": 1.6183321349672042e-09
+      }
+     },
+     "against_bposd": {
+      "only_first_fails": 46,
+      "only_second_fails": 7,
+      "both_fail": 4,
+      "p": 4.003196174551249e-08
+     }
+    }
+   },
+   "lone_pass_us": 35.820620952380956
+  },
+  {
+   "code": "bb288",
+   "layout": "native",
+   "order": "published",
+   "p": 0.003,
+   "idle": 1.0,
+   "shots_per_basis": 4000,
+   "legs": 300,
+   "runs": 8000,
+   "whole": true,
+   "wall_seconds": 1061,
+   "bposd_fail": 1,
+   "chip": {
+    "as_built": {
+     "fail": 46,
+     "mean_us": 13632.602932297277
+    },
+    "end_first": {
+     "fail": 0,
+     "mean_us": 14232.559645199775
+    },
+    "end_thorough": {
+     "fail": 0,
+     "mean_us": 21196.47249095557
+    },
+    "early": {
+     "fail": 8,
+     "mean_us": 9453.703599381874
+    }
+   },
+   "relay": {
+    "1": {
+     "fail": 0,
+     "no_answer": 0,
+     "wrong": 0,
+     "rescue_answers": 0,
+     "rescue_wrong": 0,
+     "fail_with_rescue": 0,
+     "mean_passes": 54.546125,
+     "most_passes": 10627,
+     "passes_99": 554.0100000000002,
+     "passes_999": 2346.362000000403,
+     "against_chip": {
+      "as_built": {
+       "only_first_fails": 46,
+       "only_second_fails": 0,
+       "both_fail": 0,
+       "p": 2.842170943040401e-14
+      },
+      "end_first": {
+       "only_first_fails": 0,
+       "only_second_fails": 0,
+       "both_fail": 0,
+       "p": 1.0
+      },
+      "end_thorough": {
+       "only_first_fails": 0,
+       "only_second_fails": 0,
+       "both_fail": 0,
+       "p": 1.0
+      },
+      "early": {
+       "only_first_fails": 8,
+       "only_second_fails": 0,
+       "both_fail": 0,
+       "p": 0.0078125
+      }
+     },
+     "against_bposd": {
+      "only_first_fails": 1,
+      "only_second_fails": 0,
+      "both_fail": 0,
+      "p": 1.0
+     }
+    },
+    "5": {
+     "fail": 0,
+     "no_answer": 0,
+     "wrong": 0,
+     "rescue_answers": 0,
+     "rescue_wrong": 0,
+     "fail_with_rescue": 0,
+     "mean_passes": 287.10625,
+     "most_passes": 18067,
+     "passes_99": 1779.0400000000009,
+     "passes_999": 9317.597000000664,
+     "against_chip": {
+      "as_built": {
+       "only_first_fails": 46,
+       "only_second_fails": 0,
+       "both_fail": 0,
+       "p": 2.842170943040401e-14
+      },
+      "end_first": {
+       "only_first_fails": 0,
+       "only_second_fails": 0,
+       "both_fail": 0,
+       "p": 1.0
+      },
+      "end_thorough": {
+       "only_first_fails": 0,
+       "only_second_fails": 0,
+       "both_fail": 0,
+       "p": 1.0
+      },
+      "early": {
+       "only_first_fails": 8,
+       "only_second_fails": 0,
+       "both_fail": 0,
+       "p": 0.0078125
+      }
+     },
+     "against_bposd": {
+      "only_first_fails": 1,
+      "only_second_fails": 0,
+      "both_fail": 0,
+      "p": 1.0
+     }
+    }
+   }
+  },
+  {
+   "code": "bb144",
+   "layout": "native",
+   "order": "published",
+   "p": 0.004,
+   "idle": 1.0,
+   "shots_per_basis": 2000,
+   "legs": 300,
+   "runs": 4000,
+   "whole": true,
+   "wall_seconds": 366,
+   "bposd_fail": 102,
+   "chip": {
+    "as_built": {
+     "fail": 198,
+     "mean_us": 10084.877979717263
+    },
+    "end_first": {
+     "fail": 54,
+     "mean_us": 17064.92889373667
+    },
+    "end_thorough": {
+     "fail": 50,
+     "mean_us": 32905.797952805835
+    },
+    "early": {
+     "fail": 115,
+     "mean_us": 7664.856159375
+    }
+   },
+   "relay": {
+    "1": {
+     "fail": 30,
+     "no_answer": 5,
+     "wrong": 25,
+     "rescue_answers": 0,
+     "rescue_wrong": 0,
+     "fail_with_rescue": 30,
+     "mean_passes": 179.90775,
+     "most_passes": 18080,
+     "passes_99": 3300.0999999999976,
+     "passes_999": 18080.0,
+     "against_chip": {
+      "as_built": {
+       "only_first_fails": 173,
+       "only_second_fails": 5,
+       "both_fail": 25,
+       "p": 7.561161409613547e-45
+      },
+      "end_first": {
+       "only_first_fails": 35,
+       "only_second_fails": 11,
+       "both_fail": 19,
+       "p": 0.0005355850721002753
+      },
+      "end_thorough": {
+       "only_first_fails": 31,
+       "only_second_fails": 11,
+       "both_fail": 19,
+       "p": 0.002887247974285856
+      },
+      "early": {
+       "only_first_fails": 91,
+       "only_second_fails": 6,
+       "both_fail": 24,
+       "p": 1.3331565348493778e-20
+      }
+     },
+     "against_bposd": {
+      "only_first_fails": 86,
+      "only_second_fails": 14,
+      "both_fail": 16,
+      "p": 8.284451872080075e-14
+     }
+    },
+    "5": {
+     "fail": 22,
+     "no_answer": 5,
+     "wrong": 17,
+     "rescue_answers": 0,
+     "rescue_wrong": 0,
+     "fail_with_rescue": 22,
+     "mean_passes": 593.905,
+     "most_passes": 18080,
+     "passes_99": 13406.619999999843,
+     "passes_999": 18080.0,
+     "against_chip": {
+      "as_built": {
+       "only_first_fails": 177,
+       "only_second_fails": 1,
+       "both_fail": 21,
+       "p": 9.344235998173887e-52
+      },
+      "end_first": {
+       "only_first_fails": 36,
+       "only_second_fails": 4,
+       "both_fail": 18,
+       "p": 1.8570244719740003e-07
+      },
+      "end_thorough": {
+       "only_first_fails": 32,
+       "only_second_fails": 4,
+       "both_fail": 18,
+       "p": 1.941574737429619e-06
+      },
+      "early": {
+       "only_first_fails": 95,
+       "only_second_fails": 2,
+       "both_fail": 20,
+       "p": 6.000391589473104e-26
+      }
+     },
+     "against_bposd": {
+      "only_first_fails": 86,
+      "only_second_fails": 6,
+      "both_fail": 16,
+      "p": 3.090494990539711e-19
+     }
+    }
+   },
+   "lone_pass_us": 35.820620952380956
+  }
+ ]
+}

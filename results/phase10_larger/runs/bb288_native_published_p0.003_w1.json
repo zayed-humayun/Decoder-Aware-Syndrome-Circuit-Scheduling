@@ -1,0 +1,40 @@
+{
+ "code": "bb288",
+ "layout": "native",
+ "order": "published",
+ "p": 0.003,
+ "idle": 1.0,
+ "shots_per_basis": 4000,
+ "seed": 0,
+ "chunk": 50,
+ "first_passes": 100,
+ "trial_passes": 60,
+ "candidates": 50,
+ "puzzle": {
+  "sx": [
+   null,
+   1,
+   4,
+   3,
+   5,
+   0,
+   2
+  ],
+  "sz": [
+   3,
+   5,
+   0,
+   1,
+   2,
+   4,
+   null
+  ],
+  "rounds": 18,
+  "detectors": 2736,
+  "faults": 26208,
+  "connections": 91584,
+  "edge_classes": 636,
+  "heaviest_row": 35
+ },
+ "wall_seconds": 935
+}

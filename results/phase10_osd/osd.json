@@ -1,0 +1,359 @@
+{
+ "conditions": [
+  {
+   "code": "bb72",
+   "layout": "native",
+   "order": "published",
+   "p": 0.003,
+   "idle": 1.0,
+   "shots_per_basis": 50000,
+   "max_iter": 1000,
+   "osd": "combination sweep of order 7",
+   "runs": 100000,
+   "whole": true,
+   "wall_seconds": 80,
+   "bposd": {
+    "fail": 1792,
+    "heavy_step_runs": 1932,
+    "wrong_after_heavy_step": 888,
+    "mean_passes": 37.97117
+   },
+   "chip": {
+    "as_built": {
+     "fail": 1625,
+     "mean_us": 373.70019308841904,
+     "against_bposd": {
+      "only_chip_fails": 348,
+      "only_bposd_fails": 515,
+      "both_fail": 1277,
+      "p": 1.4463206394893112e-08
+     }
+    },
+    "end_first": {
+     "fail": 1548,
+     "mean_us": 385.88306750544757,
+     "against_bposd": {
+      "only_chip_fails": 310,
+      "only_bposd_fails": 554,
+      "both_fail": 1238,
+      "p": 8.625871446376304e-17
+     }
+    },
+    "end_thorough": {
+     "fail": 1533,
+     "mean_us": 510.46683111351433,
+     "against_bposd": {
+      "only_chip_fails": 302,
+      "only_bposd_fails": 561,
+      "both_fail": 1231,
+      "p": 8.81789647526578e-19
+     }
+    },
+    "early": {
+     "fail": 1841,
+     "mean_us": 365.16651862524765,
+     "against_bposd": {
+      "only_chip_fails": 541,
+      "only_bposd_fails": 492,
+      "both_fail": 1300,
+      "p": 0.13528031549062786
+     }
+    },
+    "both": {
+     "fail": 1839,
+     "mean_us": 367.9022279180095,
+     "against_bposd": {
+      "only_chip_fails": 541,
+      "only_bposd_fails": 494,
+      "both_fail": 1298,
+      "p": 0.15272824100873778
+     }
+    }
+   }
+  },
+  {
+   "code": "bb144",
+   "layout": "native",
+   "order": "published",
+   "p": 0.003,
+   "idle": 1.0,
+   "shots_per_basis": 10000,
+   "max_iter": 1000,
+   "osd": "combination sweep of order 7",
+   "runs": 20000,
+   "whole": true,
+   "wall_seconds": 206,
+   "bposd": {
+    "fail": 50,
+    "heavy_step_runs": 785,
+    "wrong_after_heavy_step": 49,
+    "mean_passes": 85.23505
+   },
+   "chip": {
+    "as_built": {
+     "fail": 68,
+     "mean_us": 2222.7323931937144,
+     "against_bposd": {
+      "only_chip_fails": 46,
+      "only_bposd_fails": 28,
+      "both_fail": 22,
+      "p": 0.04739297550405176
+     }
+    },
+    "end_first": {
+     "fail": 25,
+     "mean_us": 2684.258992355119,
+     "against_bposd": {
+      "only_chip_fails": 13,
+      "only_bposd_fails": 38,
+      "both_fail": 12,
+      "p": 0.0006210434562277101
+     }
+    },
+    "end_thorough": {
+     "fail": 20,
+     "mean_us": 3699.9253074750477,
+     "against_bposd": {
+      "only_chip_fails": 11,
+      "only_bposd_fails": 41,
+      "both_fail": 9,
+      "p": 3.5887916129517805e-05
+     }
+    },
+    "early": {
+     "fail": 49,
+     "mean_us": 2001.2775745727383,
+     "against_bposd": {
+      "only_chip_fails": 28,
+      "only_bposd_fails": 29,
+      "both_fail": 21,
+      "p": 1.0
+     }
+    },
+    "both": {
+     "fail": 28,
+     "mean_us": 2397.897428905786,
+     "against_bposd": {
+      "only_chip_fails": 13,
+      "only_bposd_fails": 35,
+      "both_fail": 15,
+      "p": 0.0020881073339964478
+     }
+    }
+   }
+  },
+  {
+   "code": "bb144",
+   "layout": "native",
+   "order": "published",
+   "p": 0.003,
+   "idle": 1.0,
+   "shots_per_basis": 10000,
+   "max_iter": 10000,
+   "osd": "combination sweep of order 7",
+   "runs": 20000,
+   "whole": true,
+   "wall_seconds": 510,
+   "bposd": {
+    "fail": 43,
+    "heavy_step_runs": 449,
+    "wrong_after_heavy_step": 42,
+    "mean_passes": 326.546
+   },
+   "chip": {
+    "as_built": {
+     "fail": 68,
+     "mean_us": 2222.7323931937144,
+     "against_bposd": {
+      "only_chip_fails": 44,
+      "only_bposd_fails": 19,
+      "both_fail": 24,
+      "p": 0.0022275315109880345
+     }
+    },
+    "end_first": {
+     "fail": 25,
+     "mean_us": 2684.258992355119,
+     "against_bposd": {
+      "only_chip_fails": 13,
+      "only_bposd_fails": 31,
+      "both_fail": 12,
+      "p": 0.009559878856634896
+     }
+    },
+    "end_thorough": {
+     "fail": 20,
+     "mean_us": 3699.9253074750477,
+     "against_bposd": {
+      "only_chip_fails": 10,
+      "only_bposd_fails": 33,
+      "both_fail": 10,
+      "p": 0.0006061066312668117
+     }
+    },
+    "early": {
+     "fail": 49,
+     "mean_us": 2001.2775745727383,
+     "against_bposd": {
+      "only_chip_fails": 27,
+      "only_bposd_fails": 21,
+      "both_fail": 22,
+      "p": 0.470879013621712
+     }
+    },
+    "both": {
+     "fail": 28,
+     "mean_us": 2397.897428905786,
+     "against_bposd": {
+      "only_chip_fails": 15,
+      "only_bposd_fails": 30,
+      "both_fail": 13,
+      "p": 0.035697803555194696
+     }
+    }
+   }
+  },
+  {
+   "code": "bb288",
+   "layout": "native",
+   "order": "published",
+   "p": 0.003,
+   "idle": 1.0,
+   "shots_per_basis": 4000,
+   "max_iter": 1000,
+   "osd": "combination sweep of order 7",
+   "runs": 8000,
+   "whole": true,
+   "wall_seconds": 1580,
+   "bposd": {
+    "fail": 1,
+    "heavy_step_runs": 700,
+    "wrong_after_heavy_step": 1,
+    "mean_passes": 175.424125
+   },
+   "chip": {
+    "as_built": {
+     "fail": 46,
+     "mean_us": 13632.602932297277,
+     "against_bposd": {
+      "only_chip_fails": 46,
+      "only_bposd_fails": 1,
+      "both_fail": 0,
+      "p": 6.821210263296962e-13
+     }
+    },
+    "end_first": {
+     "fail": 0,
+     "mean_us": 14232.559645199775,
+     "against_bposd": {
+      "only_chip_fails": 0,
+      "only_bposd_fails": 1,
+      "both_fail": 0,
+      "p": 1.0
+     }
+    },
+    "end_thorough": {
+     "fail": 0,
+     "mean_us": 21196.47249095557,
+     "against_bposd": {
+      "only_chip_fails": 0,
+      "only_bposd_fails": 1,
+      "both_fail": 0,
+      "p": 1.0
+     }
+    },
+    "early": {
+     "fail": 8,
+     "mean_us": 9453.703599381874,
+     "against_bposd": {
+      "only_chip_fails": 8,
+      "only_bposd_fails": 1,
+      "both_fail": 0,
+      "p": 0.0390625
+     }
+    },
+    "both": {
+     "fail": 0,
+     "mean_us": 9759.083974977973,
+     "against_bposd": {
+      "only_chip_fails": 0,
+      "only_bposd_fails": 1,
+      "both_fail": 0,
+      "p": 1.0
+     }
+    }
+   }
+  },
+  {
+   "code": "bb144",
+   "layout": "native",
+   "order": "published",
+   "p": 0.004,
+   "idle": 1.0,
+   "shots_per_basis": 2000,
+   "max_iter": 1000,
+   "osd": "combination sweep of order 7",
+   "runs": 4000,
+   "whole": true,
+   "wall_seconds": 256,
+   "bposd": {
+    "fail": 102,
+    "heavy_step_runs": 651,
+    "wrong_after_heavy_step": 102,
+    "mean_passes": 241.14425
+   },
+   "chip": {
+    "as_built": {
+     "fail": 198,
+     "mean_us": 10084.877979717263,
+     "against_bposd": {
+      "only_chip_fails": 130,
+      "only_bposd_fails": 34,
+      "both_fail": 68,
+      "p": 1.9801428445937144e-14
+     }
+    },
+    "end_first": {
+     "fail": 54,
+     "mean_us": 17064.92889373667,
+     "against_bposd": {
+      "only_chip_fails": 23,
+      "only_bposd_fails": 71,
+      "both_fail": 31,
+      "p": 7.25436661612308e-07
+     }
+    },
+    "end_thorough": {
+     "fail": 50,
+     "mean_us": 32905.797952805835,
+     "against_bposd": {
+      "only_chip_fails": 20,
+      "only_bposd_fails": 72,
+      "both_fail": 30,
+      "p": 4.606251020832626e-08
+     }
+    },
+    "early": {
+     "fail": 115,
+     "mean_us": 7664.856159375,
+     "against_bposd": {
+      "only_chip_fails": 56,
+      "only_bposd_fails": 43,
+      "both_fail": 59,
+      "p": 0.22762615711004686
+     }
+    },
+    "both": {
+     "fail": 57,
+     "mean_us": 13827.590178339287,
+     "against_bposd": {
+      "only_chip_fails": 24,
+      "only_bposd_fails": 69,
+      "both_fail": 33,
+      "p": 3.3028941070359494e-06
+     }
+    }
+   }
+  }
+ ]
+}

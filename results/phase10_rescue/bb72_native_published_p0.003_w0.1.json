@@ -1,0 +1,9 @@
+{
+ "condition": "bb72_native_published_p0.003_w0.1",
+ "table": "one",
+ "passes": 100,
+ "rounds": 3,
+ "control_retries": 255,
+ "unsolved": 54,
+ "seconds": 16
+}

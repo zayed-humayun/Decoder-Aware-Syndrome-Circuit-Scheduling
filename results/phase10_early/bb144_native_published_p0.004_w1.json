@@ -1,0 +1,12 @@
+{
+ "condition": "bb144_native_published_p0.004_w1",
+ "chip": "spacemit_a100",
+ "limits": [
+  30,
+  60
+ ],
+ "batches": 3,
+ "rounds": 3,
+ "stuck": 1430,
+ "seconds": 234
+}
