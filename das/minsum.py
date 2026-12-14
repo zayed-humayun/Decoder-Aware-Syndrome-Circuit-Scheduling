@@ -11,7 +11,7 @@ compared bit for bit.
   among its *other* faults (with the sign that makes the detector agree with
   what was observed), then every fault adds up what it received.
 * Messages are scaled by 1 - 1/2^pass, done with a shift (the "growing"
-  damping factor that Phase 2 found to work best).
+  damping factor that the decoder scoring found to work best).
 * Before each pass the current guess is tested against the observed
   detectors; decoding stops as soon as it fits.
 """

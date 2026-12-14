@@ -15,8 +15,8 @@ window is trusted when BP solved it by itself within a set number of passes
 
 `WindowPlan` decodes a window with the trusted decoder (BP, then the slow
 clean-up step when BP is stuck). `RetryWindowPlan` is the version the RISC-V
-decoder can run from end to end: the whole-number BP of Phase 4 and, when it
-is stuck, the retries of Phase 6. Nothing else: no clean-up step anywhere.
+decoder can run from end to end: the whole-number BP of the RISC-V decoder study and, when it
+is stuck, the retries of the retry study. Nothing else: no clean-up step anywhere.
 """
 from __future__ import annotations
 
@@ -41,7 +41,7 @@ class WindowPolicy:
     bigger: int | None = None  # window used instead when the first attempt is not trusted
     trust_passes: int = PASS_CAP  # the first attempt is trusted if BP alone solved it within this many passes
     # When BP is stuck but its own guess already explains the window's oldest round, take that guess instead of the
-    # clean-up step's (see RetryRule; off in Phase 8, part 1).
+    # clean-up step's (see RetryRule; off in the window study).
     oldest: bool = False
 
 

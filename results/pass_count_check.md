@@ -1,7 +1,7 @@
-# Effect of the pass-count correction on the stored Phase 2 and 3 numbers
+# Effect of the pass-count correction on the stored numbers of the decoder scoring and the gate-order grading
 
 The `ldpc` decoder returns at once when no detector fired, and its pass counter then still shows the previous
-case. Phases 2 and 3 read that counter for every run, so a run with nothing to decode was counted with the passes
+case. The decoder scoring and the gate-order grading read that counter for every run, so a run with nothing to decode was counted with the passes
 of the run before it. `das/scoring.py` now counts such a run as 0 passes. This table decodes the same runs once and
 counts both ways (72-qubit code, 6 rounds, 100,000 runs per row, X and Z experiments together; BP passes are
 counted up to 100, as in the reports).
@@ -20,7 +20,7 @@ counted up to 100, as in the reports).
 | 0.003 | smaller puzzle, family 1 | 0.01% | 12.28 | 12.28 | 0.767 | 0.767 | 4.277% | 4.277% |
 | 0.003 | smaller puzzle, family 3 | 0.01% | 12.40 | 12.40 | 0.774 | 0.774 | 4.326% | 4.326% |
 
-The stored tables of Phases 2 and 3 were produced before the correction and were not produced again. Only the
+The stored tables of the decoder scoring and the gate-order grading were produced before the correction and were not produced again. Only the
 72-qubit code at error rate 0.001 changes visibly: its average passes are about 4.5% lower than stored, for
 every gate order alike, so the work compared with the published order stays at 0.63. Failure rates do not depend
 on the counter.

@@ -1,6 +1,6 @@
-"""Rescue: an answer for the runs that no retry solves (Phase 10).
+"""Rescue: an answer for the runs that no retry solves (the rescue study).
 
-When BP is stuck and no retry of the table fits either, the decoder of Phase 6 gives up. But every failed run
+When BP is stuck and no retry of the table fits either, the decoder of the retry study gives up. But every failed run
 ends with a guess that explains almost all detectors. The rescue stage uses those guesses. It is "Rescue A:
 residual decoding" of the BP-SF Rescue project (github.com/zayed-humayun/bpsf-rescue), rebuilt here on the
 project's whole-number decoder:

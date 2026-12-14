@@ -1,0 +1,1110 @@
+{
+ "about": "Cycles of each stage of the chip decoder (riscv/minsum_retry.c) for each gate order's own puzzle: instruction logs from Spike, priced per instruction (das/cost.py). Made by scripts/stage_prices.py. Every puzzle was also run under QEMU against the Python reference (mismatches must be 0).",
+ "noise": "p = 0.003, common layout, full-strength waiting errors (the connections of a puzzle do not depend on layout or waiting errors)",
+ "puzzles": {
+  "bb72|published|X": {
+   "rows": 252,
+   "cols": 2232,
+   "edges": 7776,
+   "edge_classes": 216,
+   "matrix_sha1": "182751e6db330ddf",
+   "edge_table_sha1": "a266da6f816d4ec1",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 3,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 14,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 3,
+     "cycles_per_unit": {
+      "first_setup": 2429.07,
+      "first_check": 28468.711,
+      "first_fault": 11908.157,
+      "first_guess": 2086.06,
+      "rank": 19480.4,
+      "spread": 674.56,
+      "batch_setup": 5295.06,
+      "batch_check": 52144.75,
+      "batch_fault": 14236.65,
+      "finish": 5742.1
+     },
+     "cycles_first_pass": 40376.9,
+     "cycles_batch_pass": 66381.4,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 207,
+      "first_passes": 204,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 7,
+      "batch_passes": 5,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 14,
+     "cycles_per_unit": {
+      "first_setup": 1234.12,
+      "first_check": 25940.101,
+      "first_fault": 11896.137,
+      "first_guess": 1382.56,
+      "rank": 19805.28,
+      "spread": 7396.29,
+      "batch_setup": 10153.3,
+      "batch_check": 86708.568,
+      "batch_fault": 27535.89,
+      "finish": 10302.99
+     },
+     "cycles_first_pass": 37836.2,
+     "cycles_batch_pass": 114244.5,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 207,
+      "first_passes": 204,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 6,
+      "batch_passes": 4,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb72|published|Z": {
+   "rows": 252,
+   "cols": 2232,
+   "edges": 7776,
+   "edge_classes": 216,
+   "matrix_sha1": "d3a34db7ab04e863",
+   "edge_table_sha1": "592be7632bd99804",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 3,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 14,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 3,
+     "cycles_per_unit": {
+      "first_setup": 2429.07,
+      "first_check": 28595.184,
+      "first_fault": 11990.356,
+      "first_guess": 2086.06,
+      "rank": 20020.42,
+      "spread": 674.56,
+      "batch_setup": 5392.4,
+      "batch_check": 52367.923,
+      "batch_fault": 14368.47,
+      "finish": 5837.89
+     },
+     "cycles_first_pass": 40585.5,
+     "cycles_batch_pass": 66736.4,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 214,
+      "first_passes": 211,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 10,
+      "batch_passes": 8,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 14,
+     "cycles_per_unit": {
+      "first_setup": 1234.12,
+      "first_check": 26158.974,
+      "first_fault": 12026.456,
+      "first_guess": 1382.56,
+      "rank": 19931.14,
+      "spread": 7396.29,
+      "batch_setup": 12349.34,
+      "batch_check": 87523.284,
+      "batch_fault": 27954.99,
+      "finish": 10373.67
+     },
+     "cycles_first_pass": 38185.4,
+     "cycles_batch_pass": 115478.3,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 214,
+      "first_passes": 211,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 7,
+      "batch_passes": 5,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb72|smaller puzzle|X": {
+   "rows": 252,
+   "cols": 2232,
+   "edges": 7344,
+   "edge_classes": 204,
+   "matrix_sha1": "193d8ba9ea022581",
+   "edge_table_sha1": "6daa9ea90a7a3368",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 3,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 14,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 3,
+     "cycles_per_unit": {
+      "first_setup": 2385.23,
+      "first_check": 26724.626,
+      "first_fault": 11421.196,
+      "first_guess": 2086.06,
+      "rank": 20005.54,
+      "spread": 674.56,
+      "batch_setup": 5313.8,
+      "batch_check": 49041.638,
+      "batch_fault": 13458.75,
+      "finish": 5842.54
+     },
+     "cycles_first_pass": 38145.8,
+     "cycles_batch_pass": 62500.4,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 212,
+      "first_passes": 209,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 12,
+      "batch_passes": 10,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 14,
+     "cycles_per_unit": {
+      "first_setup": 1234.12,
+      "first_check": 24167.936,
+      "first_fault": 11233.016,
+      "first_guess": 1382.56,
+      "rank": 19901.38,
+      "spread": 7396.29,
+      "batch_setup": 12071.495,
+      "batch_check": 80729.636,
+      "batch_fault": 25512.75,
+      "finish": 10359.72
+     },
+     "cycles_first_pass": 35401.0,
+     "cycles_batch_pass": 106242.4,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 212,
+      "first_passes": 209,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 10,
+      "batch_passes": 8,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb72|smaller puzzle|Z": {
+   "rows": 252,
+   "cols": 2232,
+   "edges": 7344,
+   "edge_classes": 204,
+   "matrix_sha1": "87f450a4b26df246",
+   "edge_table_sha1": "491b41089997f365",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 3,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 14,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 3,
+     "cycles_per_unit": {
+      "first_setup": 2385.23,
+      "first_check": 27157.094,
+      "first_fault": 11665.398,
+      "first_guess": 2086.06,
+      "rank": 19828.84,
+      "spread": 674.56,
+      "batch_setup": 5220.8,
+      "batch_check": 49571.186,
+      "batch_fault": 13896.639,
+      "finish": 5837.89
+     },
+     "cycles_first_pass": 38822.5,
+     "cycles_batch_pass": 63467.8,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 226,
+      "first_passes": 223,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 11,
+      "batch_passes": 9,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 14,
+     "cycles_per_unit": {
+      "first_setup": 1234.12,
+      "first_check": 24980.804,
+      "first_fault": 11691.658,
+      "first_guess": 1382.56,
+      "rank": 19869.76,
+      "spread": 7396.29,
+      "batch_setup": 11327.495,
+      "batch_check": 83544.296,
+      "batch_fault": 27101.85,
+      "finish": 10341.12
+     },
+     "cycles_first_pass": 36672.5,
+     "cycles_batch_pass": 110646.1,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 226,
+      "first_passes": 223,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 9,
+      "batch_passes": 7,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb72|repaired|X": {
+   "rows": 252,
+   "cols": 2232,
+   "edges": 7344,
+   "edge_classes": 204,
+   "matrix_sha1": "a39abcb0025dbdb9",
+   "edge_table_sha1": "2009737873058a1b",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 3,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 14,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 16
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 3,
+     "cycles_per_unit": {
+      "first_setup": 2385.23,
+      "first_check": 26700.108,
+      "first_fault": 11393.004,
+      "first_guess": 2086.06,
+      "rank": 19589.21,
+      "spread": 674.56,
+      "batch_setup": 5168.1,
+      "batch_check": 48920.625,
+      "batch_fault": 13428.93,
+      "finish": 5769.07
+     },
+     "cycles_first_pass": 38093.1,
+     "cycles_batch_pass": 62349.6,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 263,
+      "first_passes": 260,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 6,
+      "batch_passes": 4,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 14,
+     "cycles_per_unit": {
+      "first_setup": 1234.12,
+      "first_check": 24147.018,
+      "first_fault": 11212.144,
+      "first_guess": 1382.56,
+      "rank": 19668.57,
+      "spread": 7396.29,
+      "batch_setup": 9846.005,
+      "batch_check": 80567.898,
+      "batch_fault": 25483.65,
+      "finish": 10303.92
+     },
+     "cycles_first_pass": 35359.2,
+     "cycles_batch_pass": 106051.5,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 263,
+      "first_passes": 260,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 6,
+      "batch_passes": 4,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb72|repaired|Z": {
+   "rows": 252,
+   "cols": 2232,
+   "edges": 7344,
+   "edge_classes": 204,
+   "matrix_sha1": "59b28997dcb9192f",
+   "edge_table_sha1": "67dd62770e86017a",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 3,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 15
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 14,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 23,
+     "stuck": 16,
+     "rescued": 15
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 3,
+     "cycles_per_unit": {
+      "first_setup": 2385.23,
+      "first_check": 27181.587,
+      "first_fault": 11693.595,
+      "first_guess": 2086.06,
+      "rank": 19729.02,
+      "spread": 674.56,
+      "batch_setup": 5251.8,
+      "batch_check": 49692.95,
+      "batch_fault": 13926.39,
+      "finish": 5813.71
+     },
+     "cycles_first_pass": 38875.2,
+     "cycles_batch_pass": 63619.3,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 211,
+      "first_passes": 208,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 8,
+      "batch_passes": 6,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 14,
+     "cycles_per_unit": {
+      "first_setup": 1234.12,
+      "first_check": 25001.697,
+      "first_fault": 11712.535,
+      "first_guess": 1382.56,
+      "rank": 19779.24,
+      "spread": 7396.29,
+      "batch_setup": 10934.725,
+      "batch_check": 83664.543,
+      "batch_fault": 27130.95,
+      "finish": 10330.89
+     },
+     "cycles_first_pass": 36714.2,
+     "cycles_batch_pass": 110795.5,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 211,
+      "first_passes": 208,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 7,
+      "batch_passes": 5,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb144|published|X": {
+   "rows": 936,
+   "cols": 8784,
+   "edges": 30672,
+   "edge_classes": 426,
+   "matrix_sha1": "bdfa51918aaeabc6",
+   "edge_table_sha1": "3f842ffbf245b553",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 1,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 10
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 7,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 10
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 1,
+     "cycles_per_unit": {
+      "first_setup": 8639.437,
+      "first_check": 102928.879,
+      "first_fault": 38262.729,
+      "first_guess": 7304.41,
+      "rank": 72695.62,
+      "spread": 1200.88,
+      "batch_setup": 7869.83,
+      "batch_check": 102931.659,
+      "batch_fault": 28255.942,
+      "finish": 7588.4
+     },
+     "cycles_first_pass": 141191.6,
+     "cycles_batch_pass": 131187.6,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 229,
+      "first_passes": 226,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 18,
+      "batch_passes": 16,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 7,
+     "cycles_per_unit": {
+      "first_setup": 2683.343,
+      "first_check": 51526.481,
+      "first_fault": 23655.059,
+      "first_guess": 2672.837,
+      "rank": 72794.2,
+      "spread": 13688.495,
+      "batch_setup": 12468.605,
+      "batch_check": 172147.162,
+      "batch_fault": 55101.777,
+      "finish": 20044.77
+     },
+     "cycles_first_pass": 75181.5,
+     "cycles_batch_pass": 227248.9,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 229,
+      "first_passes": 226,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 17,
+      "batch_passes": 15,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb144|published|Z": {
+   "rows": 936,
+   "cols": 8784,
+   "edges": 30672,
+   "edge_classes": 426,
+   "matrix_sha1": "bf4b53748be601e1",
+   "edge_table_sha1": "602304ef3ef28e2e",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 1,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 10
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 7,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 10
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 1,
+     "cycles_per_unit": {
+      "first_setup": 8639.437,
+      "first_check": 103173.086,
+      "first_fault": 38322.367,
+      "first_guess": 7304.41,
+      "rank": 72679.5,
+      "spread": 1200.88,
+      "batch_setup": 7885.33,
+      "batch_check": 103175.568,
+      "batch_fault": 28315.694,
+      "finish": 7574.45
+     },
+     "cycles_first_pass": 141495.5,
+     "cycles_batch_pass": 131491.3,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 218,
+      "first_passes": 215,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 20,
+      "batch_passes": 18,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 7,
+     "cycles_per_unit": {
+      "first_setup": 2681.707,
+      "first_check": 51568.251,
+      "first_fault": 23696.817,
+      "first_guess": 2672.837,
+      "rank": 72592.08,
+      "spread": 13684.29,
+      "batch_setup": 12166.955,
+      "batch_check": 172385.045,
+      "batch_fault": 55159.839,
+      "finish": 20016.87
+     },
+     "cycles_first_pass": 75265.1,
+     "cycles_batch_pass": 227544.9,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 218,
+      "first_passes": 215,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 11,
+      "batch_passes": 9,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb144|smaller puzzle|X": {
+   "rows": 936,
+   "cols": 8784,
+   "edges": 28944,
+   "edge_classes": 402,
+   "matrix_sha1": "171480cced75af3d",
+   "edge_table_sha1": "35b57e6948ac20fb",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 1,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 8
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 7,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 8
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 1,
+     "cycles_per_unit": {
+      "first_setup": 8508.003,
+      "first_check": 97172.0,
+      "first_fault": 36970.568,
+      "first_guess": 7307.38,
+      "rank": 72629.28,
+      "spread": 1200.88,
+      "batch_setup": 7769.31,
+      "batch_check": 97175.61,
+      "batch_fault": 26963.705,
+      "finish": 7580.03
+     },
+     "cycles_first_pass": 134142.6,
+     "cycles_batch_pass": 124139.3,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 227,
+      "first_passes": 224,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 14,
+      "batch_passes": 12,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 7,
+     "cycles_per_unit": {
+      "first_setup": 2664.253,
+      "first_check": 48419.923,
+      "first_fault": 22589.458,
+      "first_guess": 2673.713,
+      "rank": 72629.28,
+      "spread": 13688.495,
+      "batch_setup": 12168.11,
+      "batch_check": 161735.143,
+      "batch_fault": 51893.49,
+      "finish": 20041.05
+     },
+     "cycles_first_pass": 71009.4,
+     "cycles_batch_pass": 213628.6,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 227,
+      "first_passes": 224,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 11,
+      "batch_passes": 9,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb144|smaller puzzle|Z": {
+   "rows": 936,
+   "cols": 8784,
+   "edges": 28944,
+   "edge_classes": 402,
+   "matrix_sha1": "383b4700fc3b7c79",
+   "edge_table_sha1": "57208337acfe894a",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 1,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 10
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 7,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 10
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 1,
+     "cycles_per_unit": {
+      "first_setup": 8508.003,
+      "first_check": 96723.812,
+      "first_fault": 36706.925,
+      "first_guess": 7304.41,
+      "rank": 72766.3,
+      "spread": 1200.88,
+      "batch_setup": 7753.81,
+      "batch_check": 96725.764,
+      "batch_fault": 26700.26,
+      "finish": 7588.4
+     },
+     "cycles_first_pass": 133430.7,
+     "cycles_batch_pass": 123426.0,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 208,
+      "first_passes": 205,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 25,
+      "batch_passes": 23,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 7,
+     "cycles_per_unit": {
+      "first_setup": 2664.253,
+      "first_check": 47982.18,
+      "first_fault": 22328.815,
+      "first_guess": 2672.837,
+      "rank": 72738.4,
+      "spread": 13684.29,
+      "batch_setup": 12129.96,
+      "batch_check": 160135.402,
+      "batch_fault": 51055.497,
+      "finish": 20044.77
+     },
+     "cycles_first_pass": 70311.0,
+     "cycles_batch_pass": 211190.9,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 208,
+      "first_passes": 205,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 17,
+      "batch_passes": 15,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb144|repaired|X": {
+   "rows": 936,
+   "cols": 8784,
+   "edges": 28944,
+   "edge_classes": 402,
+   "matrix_sha1": "75eacb0a4e55b249",
+   "edge_table_sha1": "502f253124d59f0a",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 1,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 9
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 7,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 9
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 1,
+     "cycles_per_unit": {
+      "first_setup": 8508.003,
+      "first_check": 96275.589,
+      "first_fault": 36443.292,
+      "first_guess": 7304.41,
+      "rank": 72747.7,
+      "spread": 1200.88,
+      "batch_setup": 7753.81,
+      "batch_check": 96278.226,
+      "batch_fault": 26436.525,
+      "finish": 7588.4
+     },
+     "cycles_first_pass": 132718.9,
+     "cycles_batch_pass": 122714.8,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 249,
+      "first_passes": 246,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 19,
+      "batch_passes": 17,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 7,
+     "cycles_per_unit": {
+      "first_setup": 2664.253,
+      "first_check": 47544.387,
+      "first_fault": 22068.182,
+      "first_guess": 2672.837,
+      "rank": 72747.7,
+      "spread": 13684.29,
+      "batch_setup": 11835.46,
+      "batch_check": 158535.802,
+      "batch_fault": 50217.297,
+      "finish": 20044.77
+     },
+     "cycles_first_pass": 69612.6,
+     "cycles_batch_pass": 208753.1,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 249,
+      "first_passes": 246,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 17,
+      "batch_passes": 15,
+      "rescued": 2
+     }
+    }
+   }
+  },
+  "bb144|repaired|Z": {
+   "rows": 936,
+   "cols": 8784,
+   "edges": 28944,
+   "edge_classes": 402,
+   "matrix_sha1": "c3fb8fbdd08c13d2",
+   "edge_table_sha1": "dd0dd7a5f766ff41",
+   "qemu": [
+    {
+     "vector_bits": 256,
+     "blocks": 1,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 10
+    },
+    {
+     "vector_bits": 1024,
+     "blocks": 7,
+     "rule": "mixed",
+     "status": "ok",
+     "mismatches": 0,
+     "tests": 15,
+     "stuck": 10,
+     "rescued": 10
+    }
+   ],
+   "chips": {
+    "spacemit_x60": {
+     "name": "SpacemiT X60",
+     "vector_bits": 256,
+     "clock_ghz": 1.6,
+     "blocks": 1,
+     "cycles_per_unit": {
+      "first_setup": 8508.003,
+      "first_check": 98068.409,
+      "first_fault": 37497.846,
+      "first_guess": 7304.41,
+      "rank": 72693.76,
+      "spread": 1200.88,
+      "batch_setup": 7738.31,
+      "batch_check": 98070.547,
+      "batch_fault": 27491.155,
+      "finish": 7588.4
+     },
+     "cycles_first_pass": 135566.3,
+     "cycles_batch_pass": 125561.7,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 213,
+      "first_passes": 210,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 23,
+      "batch_passes": 21,
+      "rescued": 2
+     }
+    },
+    "spacemit_a100": {
+     "name": "SpacemiT A100",
+     "vector_bits": 1024,
+     "clock_ghz": 2.1,
+     "blocks": 7,
+     "cycles_per_unit": {
+      "first_setup": 2664.253,
+      "first_check": 49295.455,
+      "first_fault": 23110.736,
+      "first_guess": 2672.837,
+      "rank": 72717.94,
+      "spread": 13684.29,
+      "batch_setup": 11974.96,
+      "batch_check": 164936.742,
+      "batch_fault": 53569.952,
+      "finish": 20058.72
+     },
+     "cycles_first_pass": 72406.2,
+     "cycles_batch_pass": 218506.7,
+     "logged_units": {
+      "decodes": 3,
+      "first_sweeps": 213,
+      "first_passes": 210,
+      "stuck": 2,
+      "batches": 2,
+      "batch_sweeps": 12,
+      "batch_passes": 10,
+      "rescued": 2
+     }
+    }
+   }
+  }
+ }
+}

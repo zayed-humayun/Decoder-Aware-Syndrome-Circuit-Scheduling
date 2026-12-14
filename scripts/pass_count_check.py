@@ -1,13 +1,13 @@
-"""How much did the pass-count slip change the stored Phase 2 and Phase 3 numbers?
+"""How much did the pass-count slip change the stored numbers of the decoder scoring and the gate-order grading?
 
 The `ldpc` decoder returns at once when no detector fired, and its pass counter
-then still shows the previous case. Until Phase 6, this project
+then still shows the previous case. Until the retry study, this project
 read that counter for every case, so a run with nothing to decode was counted
 with the passes of the run before it instead of 0. `das/scoring.py` now counts
 such a run as 0 passes.
 
 This script decodes the same runs once and reports the average BP passes both
-ways, for the gate orders graded in Phase 3. It shows where the stored numbers
+ways, for the gate orders graded in the gate-order grading. It shows where the stored numbers
 (produced before the correction) are off and by how much.
 
     python scripts/pass_count_check.py --code bb72 --p 0.001 0.002 0.003
@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 
 from das import PUBLISHED_SX, PUBLISHED_SZ, DecoderSettings, DecodingPuzzle, NoiseModel, get_code, memory_circuit, published_round  # noqa: E402
 from das.scoring import make_decoder  # noqa: E402
-from phase6_retries import order  # noqa: E402
+from retries import order  # noqa: E402
 
 ORDERS = {
     "bb72": {

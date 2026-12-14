@@ -1,7 +1,7 @@
 """Retries instead of the slow clean-up step.
 
 When the cheap message-passing decoder (BP) gets stuck, the trusted decoder
-of Phase 2 runs a slow clean-up step (OSD) that is hard to build in hardware.
+used for scoring runs a slow clean-up step (OSD) that is hard to build in hardware.
 An alternative from Wang, Li and Mueller ("Fully Parallelized BP Decoding for
 Quantum LDPC Codes Can Outperform BP-OSD", HPCA 2026; extended in arXiv
 2610.13879), called BP-SF: look at which faults the stuck decoder kept
@@ -41,7 +41,7 @@ from .native import fast_minsum
 
 @dataclass(frozen=True)
 class RetrySettings:
-    first_passes: int = 100  # the hardware decoder's limit in Phases 4 and 5
+    first_passes: int = 100  # the hardware decoder's limit in the RISC-V decoder study
     trial_passes: int = 60
     candidates: int = 50
     max_weight: int = 10  # a retry assumes between 1 and this many faults

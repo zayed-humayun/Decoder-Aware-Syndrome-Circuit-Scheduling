@@ -1,8 +1,8 @@
-"""Phase 5: a simple time estimate for the RISC-V decoders.
+"""A simple time estimate for the RISC-V decoders.
 
 Every instruction a decoder executes in one BP pass is given a price in processor cycles, taken from
 published per-instruction measurements on real RISC-V processors (data/rvv_timings.json, copied from
-https://github.com/camel-cdr/rvv-bench-results by scripts/phase5_timings.py). The estimate for a pass is
+https://github.com/camel-cdr/rvv-bench-results by scripts/timing_data.py). The estimate for a pass is
 the sum of the prices.
 
 What this is: a first-order estimate. Each price is the instruction's measured throughput when it runs in
@@ -121,7 +121,7 @@ def cycles_per_pass(chip: dict, run: dict, lookup_lanes: dict | None = None, rot
                     plain: float | None = None) -> dict:
     """Estimated cycles in one BP pass, by kind of instruction.
 
-    run: a result of scripts/phase4_profile.profile (its "executed" lists, "passes" and "decodes").
+    run: a result of scripts/riscv_profile.profile (its "executed" lists, "passes" and "decodes").
     lookup_lanes: lanes one sweep loads from memory by index, {"check": ..., "fault": ...}.
     Returns {"cycles": {kind: cycles}, "total": cycles, "unpriced": {instruction: executions per pass}}.
     """

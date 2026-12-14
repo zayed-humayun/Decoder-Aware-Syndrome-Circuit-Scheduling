@@ -4,7 +4,7 @@
 # 1. Build the test program for the puzzle you want. On a computer with clang and the RISC-V
 #    cross libraries (the result is one static program that can be copied to the board):
 #
-#        python scripts/phase6_export.py retry_data.h --code bb72 --p 0.003
+#        python scripts/retries_export.py retry_data.h --code bb72 --p 0.003
 #        clang --target=riscv64-linux-gnu -march=rv64gcv -O2 -static -I riscv -I . \
 #            riscv/bench_retry.c riscv/minsum_retry.c riscv/retry_marks.c -o bench_retry
 #
@@ -14,7 +14,7 @@
 # 2. On the board:      sh board_timing.sh ./bench_retry > measured.txt
 #
 # 3. Back on the computer, compare with the estimate:
-#        python scripts/phase6_board.py measured.txt --puzzle bb72 --chip spacemit_x60 --ghz 1.6
+#        python scripts/board_compare.py measured.txt --puzzle bb72 --chip spacemit_x60 --ghz 1.6
 #
 # Every run first checks all answers against the reference (mismatches=0), so this also tests the
 # decoder on real hardware. Keep the board otherwise idle; pin the program to one core if you can

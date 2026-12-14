@@ -55,7 +55,7 @@ class NoiseModel:
     p_idle: float
     p_prep: float
     p_meas: float
-    # Which waiting qubits pick up the idle error: "all", "data" or "checks". Only Phase 7, part 2 uses the last
+    # Which waiting qubits pick up the idle error: "all", "data" or "checks". Only the PropHunt search uses the last
     # two, to find out where a circuit pays for its waiting.
     idle_on: str = "all"
 

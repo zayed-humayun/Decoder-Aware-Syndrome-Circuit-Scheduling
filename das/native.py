@@ -1,7 +1,7 @@
 """A fast copy of the whole-number decoder for this computer.
 
 `das/minsum.py` is the reference and is slow (a few thousandths of a second
-per pass on the larger puzzles). Phases 6 to 8 run millions of passes,
+per pass on the larger puzzles). The retry and window studies run millions of passes,
 so the same arithmetic is also written in plain C (`das/native/minsum_native.c`),
 compiled on first use with the system C compiler and called from Python.
 

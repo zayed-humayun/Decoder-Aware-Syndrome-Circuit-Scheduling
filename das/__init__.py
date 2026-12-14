@@ -1,11 +1,14 @@
 """Decoder-aware syndrome circuit scheduling.
 
-Phase 1: check circuits and decoding puzzles. Phase 2: scoring (decoder effort and accuracy).
-Phase 3: all same-length gate orders (das.orders) and circuit distance (das.distance).
-Phase 4: the puzzle's repeating pattern as a table (das.pattern) and the hardware decoder's arithmetic (das.minsum).
-Phase 5: the custom "torus rotate" instruction's meaning in Python (das.pattern.torus_rotate).
-Phase 6: retries when BP is stuck (das.retry). Phase 7: PropHunt's circuits (das.prophunt).
-Phase 8: decoding a long experiment one window at a time, with the clean-up step or with BP and retries only (das.window).
+What is in it:
+- codes, check circuits and decoding puzzles (das.codes, das.circuits, das.puzzle)
+- scoring a gate order: decoder effort and accuracy (das.scoring)
+- all same-length gate orders (das.orders) and circuit distance (das.distance)
+- the puzzle's repeating pattern as a table (das.pattern) and the hardware decoder's arithmetic (das.minsum)
+- the custom "torus rotate" instruction's meaning in Python (das.pattern.torus_rotate)
+- retries when BP is stuck (das.retry) and rescue for the runs no retry solves (das.rescue)
+- PropHunt's circuits (das.prophunt)
+- decoding a long experiment one window at a time (das.window)
 """
 from .codes import BBCode, CATALOGUE, get_code
 from .circuits import (

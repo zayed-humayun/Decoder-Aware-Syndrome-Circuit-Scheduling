@@ -3,7 +3,7 @@
 **A simple, fast error decoder for quantum computers, written for small RISC-V vector chips, made accurate by a
 "rescue" step, plus a better gate order that makes it faster.**
 
-![How many mistakes the rescue step removes](results/phase10_rescue.png)
+![How many mistakes the rescue step removes](results/rescue_study.png)
 
 ## The idea in 30 seconds
 
@@ -79,7 +79,7 @@ What this shows:
   288-qubit codes.
 - **0 mistakes in 8,000 runs** does not mean the real rate is zero. It means it is very likely below 4 in 10,000.
 
-Details: `results/phase10_rescue.md`, `results/phase10_larger.md`, `results/phase10_osd.md`, `results/phase10_relay.md`.
+Details: `results/rescue_study.md`, `results/rescue_288.md`, `results/compare_bposd.md`, `results/compare_relay.md`.
 
 ### Result 2: started early, rescue also helps when time is short
 
@@ -100,7 +100,7 @@ Times are estimates for the SpacemiT A100 RISC-V chip.
 - **It does not work on the 72-qubit code.** There, mistakes go up (1,625 to 1,841), because a quick rescue answer
   is wrong about 1 time in 4 on that small code.
 
-Details: `results/phase10_early.md`.
+Details: `results/rescue_early.md`.
 
 ### Result 3: a better gate order makes the decoder 15% faster with the same accuracy
 
@@ -141,7 +141,7 @@ same order, and all Z checks use the same order.
 - **Earlier finding:** with very little time (1 ms per decode on the 144-qubit code), even the plain smaller-puzzle
   order beats IBM's (34.9% of runs late or wrong, against 43.8%).
 
-Details: `results/phase11_search.md`, `results/phase9_link.md`, `results/phase7_search.md`, `results/phase3.md`.
+Details: `results/orders_search_144.md`, `results/time_limits.md`, `results/orders_search.md`, `results/orders_grade.md`.
 
 ### Result 4: the whole decoder runs on a RISC-V vector chip
 
@@ -157,7 +157,7 @@ Details: `results/phase11_search.md`, `results/phase9_link.md`, `results/phase7_
 - **A new instruction idea:** a proposed "torus rotate" instruction would make the decoder 1.6 to 2.2 times faster on
   three of four chips tested. It exists only in the simulator, and its speed is a guess.
 
-Details: `results/phase4.md`, `results/phase5.md`, `results/phase6_riscv.md`, `results/phase10_riscv.md`.
+Details: `results/riscv_decoder.md`, `results/timing.md`, `results/retries_riscv.md`, `results/rescue_riscv.md`.
 
 ## What is new and what is not
 
@@ -219,62 +219,62 @@ python -m pytest -q
 Simulate 20,000 runs of the 144-qubit code with IBM's gate order (about 8 minutes on 4 cores):
 
 ```bash
-python scripts/phase9_link.py run --code bb144 --layout native --orders published --shots 10000
+python scripts/time_limits.py run --code bb144 --layout native --orders published --shots 10000
 ```
 
 Add the rescue stage, at the end and started early:
 
 ```bash
-python scripts/phase10_rescue.py run --code bb144 --orders published
+python scripts/rescue_study.py run --code bb144 --orders published
 ```
 
 ```bash
-python scripts/phase10_early.py run --code bb144 --orders published
+python scripts/rescue_early.py run --code bb144 --orders published
 ```
 
 The 288-qubit code:
 
 ```bash
-python scripts/phase10_larger.py run --shots 4000
+python scripts/rescue_288.py run --shots 4000
 ```
 
 Compare with BP+OSD and with IBM's Relay-BP on the same runs:
 
 ```bash
-python scripts/phase10_osd.py run --code bb144
+python scripts/compare_bposd.py run --code bb144
 ```
 
 ```bash
-python scripts/phase10_relay.py run --code bb144
+python scripts/compare_relay.py run --code bb144
 ```
 
 Test the new gate order (about 8 minutes per 20,000 runs), then write its report:
 
 ```bash
-python scripts/phase11_search.py run --orders "searched 3" --layout native --shots 10000
+python scripts/orders_search_144.py run --orders "searched 3" --layout native --shots 10000
 ```
 
 ```bash
-python scripts/phase11_search.py report
+python scripts/orders_search_144.py report
 ```
 
 The rescue stage on RISC-V: build and export the test cases, check them in QEMU, then time them in Spike. This needs
 clang with the RISC-V target and QEMU; the last step also needs Spike.
 
 ```bash
-python scripts/phase10_riscv.py export --code bb144
+python scripts/rescue_riscv.py export --code bb144
 ```
 
 ```bash
-python scripts/phase10_riscv.py check --code bb144
+python scripts/rescue_riscv.py check --code bb144
 ```
 
 ```bash
-python scripts/phase10_riscv.py price --code bb144 --bits 1024
+python scripts/rescue_riscv.py price --code bb144 --bits 1024
 ```
 
-Each script also has a `report` command that writes its tables to `results/`. `python scripts/phase10_plot.py` draws
-the figure at the top. `docs/history.md` has the commands for every earlier phase.
+Each script lists its commands at the top of the file, and has a `report` command that writes its tables to
+`results/`. `python scripts/rescue_plot.py` draws the figure at the top.
 
 ## What is in each folder
 
@@ -282,9 +282,7 @@ the figure at the top. `docs/history.md` has the commands for every earlier phas
 |---|---|
 | `das/` | The Python library: the codes, check circuits, gate orders, the decoder (`minsum.py`), retries (`retry.py`), rescue (`rescue.py`) and time estimates (`cost.py`) |
 | `riscv/` | The decoder in C with RISC-V vector instructions, its test programs, and the proposed new instruction for the Spike simulator |
-| `scripts/` | One or more scripts per phase of the project; each writes a report to `results/` |
-| `results/` | The reports (`phase*.md`), figures, and the stored runs behind them |
+| `scripts/` | The experiments and their helpers, named by topic (for example `rescue_study.py`); each experiment writes a report to `results/` |
+| `results/` | The reports (`.md`, mostly named after the script that writes them), the figures, and the stored runs behind them |
 | `tests/` | The automated tests |
 | `data/` | Instruction costs measured on real RISC-V chips; circuits from PropHunt |
-| `docs/history.md` | The lab notebook of phases 0 to 8: every table, every command, and the limits of each phase |
-| `archive/` | Earlier parts the final results do not use, kept for the record (`archive/README.md`) |

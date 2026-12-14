@@ -1,7 +1,7 @@
 /* The whole-number min-sum decoder of das/minsum.py in plain C, for this
  * computer (not RISC-V). It exists only to make the Python studies fast; it
  * must give exactly the same guess, the same number of passes and the same
- * flip counts as das/minsum.py (tests/test_phase6_7_8.py compares them).
+ * flip counts as das/minsum.py (tests/test_retries_search_windows.py compares them).
  *
  * Built on demand by das/native.py:  cc -O2 -shared -fPIC minsum_native.c
  */
