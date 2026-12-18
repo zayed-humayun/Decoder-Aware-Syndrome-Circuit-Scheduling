@@ -45,7 +45,7 @@ The decoder has three stages. Most runs finish in stage 1.
 |---|---|---|
 | **1. First try** | Every run | Up to 100 passes of *min-sum belief propagation*. Every number is an 8-bit whole number (from -127 to 127), which a small chip handles easily. It stops as soon as its guess explains every alarm. |
 | **2. Retries** | When stage 1 is stuck (about 1 run in 8 on the 144-qubit code) | Take the mistakes the decoder was least sure about, assume one or a few of them happened, and decode again (up to 60 passes). A fixed list holds 100 such retries of 1 to 10 assumed mistakes (on the 72-qubit code: 50 retries of 1 mistake each). The chip runs several at the same time: 7 on the 144-qubit code. The first retry that explains every alarm is the answer. |
-| **3. Rescue** | When every retry failed | Each failed attempt still has a guess that explains almost every alarm. On the 144-qubit code a failed guess usually leaves only about 20 of 936 alarms unexplained. Rescue decodes just those leftover alarms again. If that works, the failed guess plus the fix explain everything, and that is the answer. |
+| **3. Rescue** | When every retry failed | Each failed attempt still has a guess that explains almost every alarm. On the 144-qubit code a failed guess usually leaves only about 20 of 936 alarms unexplained. Rescue decodes just those leftover alarms again (up to 3 times). If that works, the failed guess plus the fix explain everything, and that is the answer. Rescue stops at the first fix that works. Trying every fix and keeping the most likely one makes slightly fewer mistakes but takes 3 to 11 times longer, so the results below use the first fix. |
 
 - **Where each stage comes from:** stage 1 is standard. Stage 2 follows BP-SF (Wang, Li and Mueller,
   arXiv:2507.00254), built again from scratch here. Stage 3 is the "Rescue A" idea from
@@ -72,7 +72,8 @@ What this shows:
 
 - **Rescue cuts mistakes:** 68 down to 25 on the 144-qubit code, and 46 down to 0 on the 288-qubit code.
 - **It beats simply doing more retries** on the bigger codes (25 against 33, and 0 against 18). On the 72-qubit
-  code it does not: there, rescue's answers are often wrong (132 of its 224 answers).
+  code it does not (1,548 against 1,532). There, 224 runs got stuck. Rescue answered all 224, but only 77 answers
+  were right and 147 were wrong.
 - **It beats BP+OSD** on the 144-qubit code (25 against 50) and ties on the 288-qubit code (0 against 1).
   On the 72-qubit code our BP+OSD scored a bit worse than the published BP+OSD figure, so no win is claimed there.
 - **IBM's Relay-BP is still better on the 144-qubit code** (11 against 25). It ties with ours on the 72- and
